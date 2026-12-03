@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Regalo Etro: come si legge la scala dei prezzi | LuxCurate Reviews</title>
+    <meta name="description" content="Dal panettone da 75 euro alla borsa da 2.590: la guida ai regali Etro per fasce di spesa, tra Holiday Collection, taglie uniche e saldi.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        :root {
+            --black-deep: #110F17; --black-light: #1A1722; --gold: #D4AF37; --gold-light: #E8CB88;
+            --cream: #F8F5F0; --gray: #77727A; --shadow: 0 8px 24px rgba(0,0,0,0.25);
+            --transition: all 0.35s ease; --radius: 10px;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background: var(--black-deep);
+            color: var(--cream);
+            line-height: 1.8;
+            background-image: radial-gradient(rgba(212,175,55,0.04) 1px, transparent 1px);
+            background-size: 30px 30px;
+        }
+        h1, h2, h3, h4 {
+            font-family: 'Playfair Display', serif;
+            font-weight: 500;
+        }
+        .container {
+            max-width: 1260px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 999;
+            background: rgba(17,15,23,0.92);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(212,175,55,0.12);
+        }
+        .nav-wrap {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 76px;
+        }
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 24px;
+            color: var(--gold);
+            text-decoration: none;
+        }
+        .nav-links a {
+            color: var(--cream);
+            text-decoration: none;
+            margin-left: 32px;
+            font-size: 15px;
+            transition: var(--transition);
+        }
+        .nav-links a:hover {
+            color: var(--gold);
+        }
+        .article-wrap {
+            max-width: 840px;
+            margin: 60px auto;
+        }
+        .breadcrumb {
+            color: var(--gray);
+            font-size: 13px;
+            margin-bottom: 16px;
+        }
+        .breadcrumb a {
+            color: var(--gray);
+            text-decoration: none;
+        }
+        .breadcrumb a:hover {
+            color: var(--gold);
+        }
+        .post-meta {
+            color: var(--gold);
+            font-size: 14px;
+            margin-bottom: 20px;
+            display: flex;
+            gap: 16px;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+        .post-meta .date {
+            color: var(--gray);
+        }
+        .post-hero {
+            width: 100%;
+            border-radius: var(--radius);
+            overflow: hidden;
+            margin-bottom: 40px;
+            position: relative;
+            background: linear-gradient(135deg, #2A2435 0%, #1F1B28 50%, #252030 100%);
+            height: 340px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .post-hero-inner {
+            text-align: center;
+            z-index: 1;
+        }
+        .post-hero-inner .brand-tag {
+            font-size: 13px;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: var(--gold);
+            margin-bottom: 12px;
+            font-family: 'Inter', sans-serif;
+            font-weight: 600;
+        }
+        .post-hero-inner h1 {
+            font-size: 36px;
+            color: #fff;
+            line-height: 1.25;
+            max-width: 620px;
+            margin: 0 auto;
+        }
+        .post-hero::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(ellipse at center, transparent 30%, var(--black-deep) 100%);
+        }
+        .post-body h2 {
+            font-size: 28px;
+            margin: 44px 0 18px;
+            color: var(--gold);
+        }
+        .post-body h3 {
+            font-size: 22px;
+            margin: 32px 0 14px;
+            color: #fff;
+        }
+        .post-body p {
+            color: var(--cream);
+            margin-bottom: 18px;
+            font-size: 16px;
+        }
+        .post-body ul, .post-body ol {
+            margin: 0 0 22px 20px;
+            color: var(--cream);
+        }
+        .post-body li {
+            margin-bottom: 10px;
+        }
+        .post-body li strong, .post-body p strong {
+            color: var(--gold);
+        }
+        .post-body a:not(.btn-gold) {
+            color: var(--gold-light);
+        }
+        .callout {
+            background: rgba(212,175,55,0.08);
+            border-left: 3px solid var(--gold);
+            padding: 22px 26px;
+            margin: 32px 0;
+            border-radius: 0 var(--radius) var(--radius) 0;
+        }
+        .callout p {
+            margin-bottom: 0;
+            color: var(--cream);
+        }
+        .callout strong {
+            color: var(--gold);
+        }
+        .verdict {
+            background: var(--black-light);
+            border: 1px solid rgba(212,175,55,0.2);
+            border-radius: var(--radius);
+            padding: 32px;
+            margin: 40px 0;
+            text-align: center;
+        }
+        .verdict h3 {
+            color: var(--gold);
+            margin-bottom: 12px;
+        }
+        .verdict .score {
+            font-size: 48px;
+            font-weight: 600;
+            background: var(--gold-light);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin: 12px 0;
+        }
+        .verdict p {
+            font-size: 15px;
+        }
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+            margin: 28px 0;
+        }
+        .product-card {
+            background: var(--black-light);
+            border: 1px solid rgba(212,175,55,0.12);
+            border-radius: var(--radius);
+            padding: 22px;
+            transition: var(--transition);
+        }
+        .product-card:hover {
+            border-color: var(--gold);
+            transform: translateY(-4px);
+        }
+        .product-card h4 {
+            color: #fff;
+            font-size: 17px;
+            margin-bottom: 8px;
+        }
+        .product-card .price {
+            color: var(--gold);
+            font-size: 18px;
+            font-weight: 600;
+            margin-bottom: 6px;
+        }
+        .product-card .price .was {
+            color: var(--gray);
+            text-decoration: line-through;
+            font-size: 14px;
+            margin-right: 8px;
+            font-weight: 400;
+        }
+        .product-card .off {
+            display: inline-block;
+            font-size: 11px;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            color: var(--black-deep);
+            background: var(--gold);
+            border-radius: 3px;
+            padding: 2px 8px;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+        .product-card p {
+            color: var(--gray);
+            font-size: 14px;
+        }
+        .product-card a {
+            color: var(--gold);
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 600;
+            display: inline-block;
+            margin-top: 10px;
+        }
+        .product-card a:hover {
+            color: var(--gold-light);
+        }
+        .deal-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 15px;
+            margin: 26px 0;
+        }
+        .deal-table th {
+            text-align: left;
+            font-size: 11px;
+            letter-spacing: 1.4px;
+            text-transform: uppercase;
+            color: var(--gold);
+            border-bottom: 1px solid rgba(212,175,55,0.25);
+            padding: 10px 12px;
+            font-weight: 600;
+        }
+        .deal-table td {
+            padding: 12px;
+            border-bottom: 1px solid rgba(212,175,55,0.1);
+            color: var(--cream);
+        }
+        .deal-table td.num {
+            color: var(--gold);
+            font-weight: 600;
+            white-space: nowrap;
+        }
+        .deal-table td .strike {
+            color: var(--gray);
+            text-decoration: line-through;
+            margin-right: 6px;
+            font-weight: 400;
+        }
+        .section-divider {
+            width: 80px;
+            height: 2px;
+            background: var(--gold-light);
+            margin: 48px auto;
+            border-radius: 2px;
+        }
+        .cta-box {
+            background: linear-gradient(135deg, #241E2E, #1A1722);
+            border: 1px solid rgba(212,175,55,0.25);
+            border-radius: var(--radius);
+            padding: 34px;
+            text-align: center;
+            margin: 40px 0;
+        }
+        .cta-box h3 {
+            color: #fff;
+            margin-bottom: 10px;
+            font-size: 24px;
+        }
+        .cta-box p {
+            color: var(--gray);
+            font-size: 15px;
+            margin-bottom: 22px;
+        }
+        .btn-gold {
+            display: inline-block;
+            background: var(--gold);
+            color: var(--black-deep);
+            padding: 14px 34px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 14px;
+            letter-spacing: 0.6px;
+            transition: var(--transition);
+        }
+        .btn-gold:hover {
+            background: var(--gold-light);
+            transform: translateY(-2px);
+            box-shadow: var(--shadow);
+        }
+        footer {
+            border-top: 1px solid rgba(212,175,55,0.12);
+            padding: 48px 0;
+            text-align: center;
+            color: var(--gray);
+            font-size: 14px;
+        }
+        footer a {
+            color: var(--gold);
+            text-decoration: none;
+        }
+        @media(max-width: 768px) {
+            .product-grid { grid-template-columns: 1fr; }
+            .post-hero-inner h1 { font-size: 26px; }
+            .post-hero { height: 300px; padding: 0 22px; }
+            .deal-table { font-size: 13px; }
+            .deal-table th, .deal-table td { padding: 8px 6px; }
+            .verdict, .cta-box { padding: 24px 20px; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">LuxCurate</a>
+        <nav class="nav-links">
+            <a href="../index.html#featured">Reviews</a>
+            <a href="../index.html#categories">Categories</a>
+            <a href="../index.html#subscribe">Subscribe</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="breadcrumb"><a href="../index.html">Home</a> &mdash; <a href="../index.html#featured">Lifestyle</a> &mdash; Etro</div>
+
+    <div class="post-hero">
+        <div class="post-hero-inner">
+            <div class="brand-tag">Etro</div>
+            <h1>Regalo Etro: come si legge la scala dei prezzi</h1>
+        </div>
+    </div>
+
+    <div class="post-meta">
+        <span class="rating">&#9733;&#9733;&#9733;&#9733;&#9734;</span>
+        <span class="cat">Lifestyle</span>
+        <span class="date">September 26, 2026 &middot; 7 min read</span>
+    </div>
+
+    <div class="post-body">
+        <p>La pagina dei regali Etro non si apre con un prodotto, si apre con una domanda: per chi è. Il menu del sito divide già tutto in REGALI PER LEI, REGALI PER LUI e REGALI ETRO, cioè casa, decoro e profumi, e solo dopo arriva la scala dei prezzi. Iniziare dalla persona e non dalla cifra è l'unico modo per non comprare un oggetto giusto al destinatario sbagliato.</p>
+        <h2>La scala vera, dal basso verso l'alto</h2>
+        <p>Nella Holiday Collection i prezzi effettivi tracciano cinque gradini molto distinti: 75 € per il panettone al caramello, fior di sale e arancia; 290 € per il colletto in ecopelliccia con interno jacquard; 350 € per lo scialle in lana, cashmere e seta con motivo paisley floreale; 650 € per i pantaloni straight leg in velluto di cotone con motivo Arnica; 690 € per la collana con paisley e fiori. Sopra i 1.900 € si entra in un altro discorso, quello dei capi e della pelletteria, dove la giacca monopetto in velluto costa 1.990 €, l'abito lungo jacquard in ciniglia 2.190 € e la borsa Vela Blossom piccola in suede con borchie gioiello 2.590 €.</p>
+        <table class="deal-table">
+            <thead><tr><th>Fascia di prezzo</th><th>Pezzo da considerare</th><th>A chi si regala</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>75 €</td><td>Panettone al caramello, fior di sale e arancia</td><td>Regalo di cortesia, ospite, colleghi, cestino di Natale.</td></tr>
+            <tr>
+            <td>290 €</td><td>Colletto in ecopelliccia con interno jacquard, taglia unica</td><td>Chi ha già tutto: si indossa sopra il cappotto, non richiede misura.</td></tr>
+            <tr>
+            <td>350 €</td><td>Scialle in lana, cashmere e seta con motivo paisley floreale</td><td>Regalo importante ma senza taglia, adatto a più generazioni.</td></tr>
+            <tr>
+            <td>650–690 €</td><td>Pantaloni in velluto Arnica oppure collana con paisley e fiori</td><td>Chi segue la collezione: qui si sceglie la taglia o si resta sul gioiello.</td></tr>
+            <tr>
+            <td>1.990–2.190 €</td><td>Giacca monopetto in velluto (52–62) o abito lungo jacquard (36–50)</td><td>Regalo condiviso o per una persona di cui si conosce la taglia esatta.</td></tr>
+            <tr>
+            <td>2.590 €</td><td>Borsa Vela Blossom piccola in suede con borchie gioiello</td><td>Il regalo importante per eccellenza, e quello in cui il gusto conta più del prezzo.</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=4b7813WVc_be2jfcQu3vpkf9HGVhbPixowP_br_bcrnFRMZZJyUTsdJN37qjRfdqB0FrDwkXrKfhqCTcajYgdg1WbH7ORCZpAH1S6MrYg_c_c&new=https%3A%2F%2Fwww.etro.com" target="_blank" rel="sponsored nofollow noopener">Shop Etro</a>.</p>
+        <h2>La taglia è il vero discrimine</h2>
+        <p>Guardando le schede si nota un dettaglio che cambia il modo di fare regali: l'abito lungo jacquard è disponibile dalla 36 alla 50, la giacca monopetto dal 52 al 62, e il colletto in ecopelliccia è in taglia unica. Le due scale di taglie non si sovrappongono, quindi un capo pensato per una persona può semplicemente non esistere per un'altra. Il colletto e lo scialle, entrambi senza taglia, sono gli unici regali davvero a prova di errore; tutto ciò che richiede una misura va scelto con la persona davanti o con un cambio reso semplice.</p>
+        <p>C'è poi un dettaglio di collezione che pochi notano: il motivo Arnica compare su due pezzi diversi, la giacca monopetto in velluto di cotone a 1.990 € e i pantaloni straight leg a 650 €. Prendere entrambi significa spendere 2.640 € per un completo coordinato, ed è una cifra che ha senso solo se il destinatario indossa davvero giacca e pantaloni della stessa fantasia. Da soli, i pantaloni restano il pezzo più versatile dei due, perché si abbinano a un maglione neutro senza trasformare la fantasia in un tema.</p>
+        <h2>Casa e profumi: la terza porta</h2>
+        <p>Il sito si presenta come Collezioni Donna, Uomo, Casa e Profumi, e questa quarta voce è la più sottovalutata quando si cerca un regalo. Un profumo o un oggetto per la casa non hanno taglia, non hanno stagione e non richiedono di indovinare un gusto vestiario. Chi non conosce bene il destinatario dovrebbe partire da qui, e usare l'abito o la borsa solo quando è sicuro del destinatario. Vale anche in senso opposto: chi vuole un regalo che duri anni resta sul capo o sull'accessorio, chi vuole un pensiero ben confezionato trova nella casa la soluzione più rapida.</p>
+        <h2>Le collaborazioni valgono un capitolo a parte</h2>
+        <p>In home page compaiono due operazioni che non sono semplici prodotti: ETRO X AIMO E NADIA, da cui arriva il panettone, e BIRKENSTOCK BY ETRO, disponibile in versione donna e uomo. Sono regali con una storia precisa, e funzionano meglio con chi apprezza il lato milanese del marchio o con chi colleziona collaborazioni. Vanno però scelti per quello che sono: un panettone si consuma in una settimana, un paio di sabot firmati si indossa per anni, e le due cose non si sostituiscono a vicenda nemmeno se il budget è lo stesso.</p>
+        <h2>Saldi e Black Friday: come usarli senza sbagliare</h2>
+        <p>Il sito italiano gira con due promozioni di saldo, una al 30% e una al 40%, e la differenza tra le due è tutta nella selezione. Il consiglio pratico è di non partire mai dal reparto saldi: si sceglie prima il pezzo, poi si verifica se quel pezzo è in promozione. Comprare un capo perché è scontato del 40% è il modo più rapido per spendere 600 € in qualcosa che non si sarebbe mai scelto a prezzo pieno, e in una scala che parte da 75 € questo errore pesa. Un buon uso del saldo è invece il secondo pezzo: prima il regalo principale a prezzo pieno, poi il contorno approfittando della selezione.</p>
+        <h2>Tre errori ricorrenti</h2>
+        <ul>
+            <li>Comprare un abito senza conoscere la taglia: la scala 36–50 dell'abito jacquard non copre chi porta la 52, che trova invece la giacca monopetto.</li>
+            <li>Scegliere la borsa come regalo di default: è il pezzo più costoso della selezione e il più legato al gusto personale.</li>
+            <li>Dimenticare il contorno: un panettone da 75 € o un colletto da 290 € accanto a un regalo importante fanno una confezione, non due regali separati.</li>
+        </ul>
+        <blockquote><p>Il regalo giusto non è quello che costa di più: è quello che non richiede di indovinare una taglia.</p></blockquote>
+        <h2>La sequenza giusta, in quattro passaggi</h2>
+        <p>Primo: scegliere la persona, cioè lei, lui o la casa. Secondo: fissare la fascia, sapendo che 290–350 € è la zona in cui il regalo è importante ma non impegnativo. Terzo: eliminare tutto ciò che richiede una taglia, a meno di conoscerla. Quarto: verificare se il pezzo scelto è nella selezione in saldo, e solo allora decidere se spostare il budget su un gradino superiore. In una selezione che va da 75 € a 2.590 €, la disciplina vale più dello sconto.</p>
+        <div class="cta-box">
+            <p><a class="btn-gold" href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=4b7813WVc_be2jfcQu3vpkf9HGVhbPixowP_br_bcrnFRMZZJyUTsdJN37qjRfdqB0FrDwkXrKfhqCTcajYgdg1WbH7ORCZpAH1S6MrYg_c_c&new=https%3A%2F%2Fwww.etro.com" target="_blank" rel="sponsored nofollow noopener">Scopri i regali Etro</a></p>
+        </div>
+        <p>La Holiday Collection è organizzata per destinatario e per momento, non per prezzo, e proprio per questo conviene leggerla al contrario: prima la persona, poi la fascia, poi il controllo delle taglie disponibili. Fatto questo, la scelta si riduce a due o tre pezzi, e il resto della pagina diventa quello che dovrebbe essere, cioè un catalogo da guardare con calma.</p>
+        <p style="font-size:13px;color:#888;">Etro 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=4b7813WVc_be2jfcQu3vpkf9HGVhbPixowP_br_bcrnFRMZZJyUTsdJN37qjRfdqB0FrDwkXrKfhqCTcajYgdg1WbH7ORCZpAH1S6MrYg_c_c&new=https%3A%2F%2Fwww.etro.com" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer>
+    <div class="container">
+        <p><a href="../index.html">LuxCurate Reviews</a> &mdash; Independent reviews of premium lifestyle goods. &copy; 2026</p>
+    </div>
+</footer>
+
+</body>
+</html>

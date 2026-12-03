@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Frederick's of Hollywood: build the drawer, not the single set | LuxCurate Reviews</title>
+    <meta name="description" content="Thirty per cent off sitewide is the headline, but the bundle prices decide the cart. How to use the 2-for-$60 bras and the 10-for-$35 panties.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        :root {
+            --black-deep: #110F17; --black-light: #1A1722; --gold: #D4AF37; --gold-light: #E8CB88;
+            --cream: #F8F5F0; --gray: #77727A; --shadow: 0 8px 24px rgba(0,0,0,0.25);
+            --transition: all 0.35s ease; --radius: 10px;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background: var(--black-deep);
+            color: var(--cream);
+            line-height: 1.8;
+            background-image: radial-gradient(rgba(212,175,55,0.04) 1px, transparent 1px);
+            background-size: 30px 30px;
+        }
+        h1, h2, h3, h4 {
+            font-family: 'Playfair Display', serif;
+            font-weight: 500;
+        }
+        .container {
+            max-width: 1260px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 999;
+            background: rgba(17,15,23,0.92);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(212,175,55,0.12);
+        }
+        .nav-wrap {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 76px;
+        }
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 24px;
+            color: var(--gold);
+            text-decoration: none;
+        }
+        .nav-links a {
+            color: var(--cream);
+            text-decoration: none;
+            margin-left: 32px;
+            font-size: 15px;
+            transition: var(--transition);
+        }
+        .nav-links a:hover {
+            color: var(--gold);
+        }
+        .article-wrap {
+            max-width: 840px;
+            margin: 60px auto;
+        }
+        .breadcrumb {
+            color: var(--gray);
+            font-size: 13px;
+            margin-bottom: 16px;
+        }
+        .breadcrumb a {
+            color: var(--gray);
+            text-decoration: none;
+        }
+        .breadcrumb a:hover {
+            color: var(--gold);
+        }
+        .post-meta {
+            color: var(--gold);
+            font-size: 14px;
+            margin-bottom: 20px;
+            display: flex;
+            gap: 16px;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+        .post-meta .date {
+            color: var(--gray);
+        }
+        .post-hero {
+            width: 100%;
+            border-radius: var(--radius);
+            overflow: hidden;
+            margin-bottom: 40px;
+            position: relative;
+            background: linear-gradient(135deg, #2A2435 0%, #1F1B28 50%, #252030 100%);
+            height: 340px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .post-hero-inner {
+            text-align: center;
+            z-index: 1;
+        }
+        .post-hero-inner .brand-tag {
+            font-size: 13px;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: var(--gold);
+            margin-bottom: 12px;
+            font-family: 'Inter', sans-serif;
+            font-weight: 600;
+        }
+        .post-hero-inner h1 {
+            font-size: 36px;
+            color: #fff;
+            line-height: 1.25;
+            max-width: 620px;
+            margin: 0 auto;
+        }
+        .post-hero::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(ellipse at center, transparent 30%, var(--black-deep) 100%);
+        }
+        .post-body h2 {
+            font-size: 28px;
+            margin: 44px 0 18px;
+            color: var(--gold);
+        }
+        .post-body h3 {
+            font-size: 22px;
+            margin: 32px 0 14px;
+            color: #fff;
+        }
+        .post-body p {
+            color: var(--cream);
+            margin-bottom: 18px;
+            font-size: 16px;
+        }
+        .post-body ul, .post-body ol {
+            margin: 0 0 22px 20px;
+            color: var(--cream);
+        }
+        .post-body li {
+            margin-bottom: 10px;
+        }
+        .post-body li strong, .post-body p strong {
+            color: var(--gold);
+        }
+        .post-body a:not(.btn-gold) {
+            color: var(--gold-light);
+        }
+        .callout {
+            background: rgba(212,175,55,0.08);
+            border-left: 3px solid var(--gold);
+            padding: 22px 26px;
+            margin: 32px 0;
+            border-radius: 0 var(--radius) var(--radius) 0;
+        }
+        .callout p {
+            margin-bottom: 0;
+            color: var(--cream);
+        }
+        .callout strong {
+            color: var(--gold);
+        }
+        .verdict {
+            background: var(--black-light);
+            border: 1px solid rgba(212,175,55,0.2);
+            border-radius: var(--radius);
+            padding: 32px;
+            margin: 40px 0;
+            text-align: center;
+        }
+        .verdict h3 {
+            color: var(--gold);
+            margin-bottom: 12px;
+        }
+        .verdict .score {
+            font-size: 48px;
+            font-weight: 600;
+            background: var(--gold-light);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin: 12px 0;
+        }
+        .verdict p {
+            font-size: 15px;
+        }
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+            margin: 28px 0;
+        }
+        .product-card {
+            background: var(--black-light);
+            border: 1px solid rgba(212,175,55,0.12);
+            border-radius: var(--radius);
+            padding: 22px;
+            transition: var(--transition);
+        }
+        .product-card:hover {
+            border-color: var(--gold);
+            transform: translateY(-4px);
+        }
+        .product-card h4 {
+            color: #fff;
+            font-size: 17px;
+            margin-bottom: 8px;
+        }
+        .product-card .price {
+            color: var(--gold);
+            font-size: 18px;
+            font-weight: 600;
+            margin-bottom: 6px;
+        }
+        .product-card .price .was {
+            color: var(--gray);
+            text-decoration: line-through;
+            font-size: 14px;
+            margin-right: 8px;
+            font-weight: 400;
+        }
+        .product-card .off {
+            display: inline-block;
+            font-size: 11px;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            color: var(--black-deep);
+            background: var(--gold);
+            border-radius: 3px;
+            padding: 2px 8px;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+        .product-card p {
+            color: var(--gray);
+            font-size: 14px;
+        }
+        .product-card a {
+            color: var(--gold);
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 600;
+            display: inline-block;
+            margin-top: 10px;
+        }
+        .product-card a:hover {
+            color: var(--gold-light);
+        }
+        .deal-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 15px;
+            margin: 26px 0;
+        }
+        .deal-table th {
+            text-align: left;
+            font-size: 11px;
+            letter-spacing: 1.4px;
+            text-transform: uppercase;
+            color: var(--gold);
+            border-bottom: 1px solid rgba(212,175,55,0.25);
+            padding: 10px 12px;
+            font-weight: 600;
+        }
+        .deal-table td {
+            padding: 12px;
+            border-bottom: 1px solid rgba(212,175,55,0.1);
+            color: var(--cream);
+        }
+        .deal-table td.num {
+            color: var(--gold);
+            font-weight: 600;
+            white-space: nowrap;
+        }
+        .deal-table td .strike {
+            color: var(--gray);
+            text-decoration: line-through;
+            margin-right: 6px;
+            font-weight: 400;
+        }
+        .section-divider {
+            width: 80px;
+            height: 2px;
+            background: var(--gold-light);
+            margin: 48px auto;
+            border-radius: 2px;
+        }
+        .cta-box {
+            background: linear-gradient(135deg, #241E2E, #1A1722);
+            border: 1px solid rgba(212,175,55,0.25);
+            border-radius: var(--radius);
+            padding: 34px;
+            text-align: center;
+            margin: 40px 0;
+        }
+        .cta-box h3 {
+            color: #fff;
+            margin-bottom: 10px;
+            font-size: 24px;
+        }
+        .cta-box p {
+            color: var(--gray);
+            font-size: 15px;
+            margin-bottom: 22px;
+        }
+        .btn-gold {
+            display: inline-block;
+            background: var(--gold);
+            color: var(--black-deep);
+            padding: 14px 34px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 14px;
+            letter-spacing: 0.6px;
+            transition: var(--transition);
+        }
+        .btn-gold:hover {
+            background: var(--gold-light);
+            transform: translateY(-2px);
+            box-shadow: var(--shadow);
+        }
+        footer {
+            border-top: 1px solid rgba(212,175,55,0.12);
+            padding: 48px 0;
+            text-align: center;
+            color: var(--gray);
+            font-size: 14px;
+        }
+        footer a {
+            color: var(--gold);
+            text-decoration: none;
+        }
+        @media(max-width: 768px) {
+            .product-grid { grid-template-columns: 1fr; }
+            .post-hero-inner h1 { font-size: 26px; }
+            .post-hero { height: 300px; padding: 0 22px; }
+            .deal-table { font-size: 13px; }
+            .deal-table th, .deal-table td { padding: 8px 6px; }
+            .verdict, .cta-box { padding: 24px 20px; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">LuxCurate</a>
+        <nav class="nav-links">
+            <a href="../index.html#featured">Reviews</a>
+            <a href="../index.html#categories">Categories</a>
+            <a href="../index.html#subscribe">Subscribe</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="breadcrumb"><a href="../index.html">Home</a> &mdash; <a href="../index.html#featured">Lifestyle</a> &mdash; Fredericks</div>
+
+    <div class="post-hero">
+        <div class="post-hero-inner">
+            <div class="brand-tag">Fredericks</div>
+            <h1>Frederick's of Hollywood: build the drawer, not the single set</h1>
+        </div>
+    </div>
+
+    <div class="post-meta">
+        <span class="rating">&#9733;&#9733;&#9733;&#9733;&#9734;</span>
+        <span class="cat">Lifestyle</span>
+        <span class="date">August 1, 2026 &middot; 7 min read</span>
+    </div>
+
+    <div class="post-body">
+        <p>Lingerie is the one category where the offer changes what you buy rather than how much you pay. A single set bought at thirty per cent off is a discount. A drawer built across two offers is a wardrobe. Frederick's of Hollywood runs several at once — a sitewide reduction, a bra bundle, a panty bundle, free shipping with membership — and they reward completely different baskets. Reading them in the right order is worth more than waiting for a bigger percentage.</p>
+        <h2>Four offers, four different jobs</h2>
+        <table class="deal-table">
+            <thead><tr><th>Offer</th><th>What it does</th><th>Best used for</th><th>The trap</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>30% off sitewide</td><td>Cuts the price of one item or a full basket</td><td>The single piece you actually want, in your size</td><td>A discount is a bad reason to try an untested shape</td></tr>
+            <tr>
+            <td>2 for $60 bras</td><td>Fixes the price of two bras</td><td>A second bra once the first has been worn for an evening</td><td>Two bras in the same shape cover one outfit, not two</td></tr>
+            <tr>
+            <td>10 for $35 sale panties</td><td>Builds the everyday layer cheaply</td><td>The base layer under everything, in one size</td><td>Ten identical pairs is a stock, not a rotation</td></tr>
+            <tr>
+            <td>Free shipping with membership</td><td>Removes the shipping line</td><td>A small order where shipping would swallow the saving</td><td>Membership is worth it only if you order more than once</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=fb48sXOJoot4kk8l68EbMh4POJIBeLH7F_bATTtWH7nWNDEae2ifiTyTdM0jKtIXJBEyhYfbcRcmKOVHRXG5TC1RiHwlhIoR_a4Dav8g_c_c&new=https%3A%2F%2Fwww.fredericks.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Fredericks</a>.</p>
+        <p>The table is ordered by how much each offer is worth to a first-time buyer, and that order is not the order the page presents. The sitewide discount is the loudest; the panty bundle is usually the best value; the bra bundle is the one that needs a fitting first.</p>
+        <h2>The two-for-sixty is a fit bet</h2>
+        <p>Buying two bras at once is only sensible if the first one has already been worn. A bra is sized at the band and the cup, the band carries the weight, and a shape that fits standing up can still cut in after four hours. So the useful sequence is: one bra at the sitewide discount, worn for a real evening, then the bundle in the same size and a different shape — a demi and a plunge, or a lace piece and a satin one. Two bras of the same shape at the bundle price is the most common wasted purchase here, because they answer the same need twice.</p>
+        <h2>Ten for thirty-five solves the layer everyone forgets</h2>
+        <p>The panty bundle is the least glamorous line on the site and the one that changes how often the good pieces get worn. A set is only wearable if there is a clean bottom to go with it, and most wardrobes fail there rather than at the bra. Ten pairs at $35 makes the everyday layer disposable in the practical sense: it can be washed hard, replaced without guilt, and it stops the lace pieces from doing work they were not designed for. The trap is buying ten identical pairs; split the order across a thong, a tanga and a brief so the rotation has a reason to exist.</p>
+        <h2>Membership is about shipping, not about taste</h2>
+        <p>Free shipping with membership is advertised on the cart, and the sensible way to read it is as a shipping decision rather than a loyalty one. If you order once, the membership buys you nothing; if you are building a drawer across two or three orders because you are testing sizes, it removes the line that punishes small baskets. The same basket logic applies to the sitewide thirty per cent: it is worth taking on a piece you have already decided to buy, and it is worth almost nothing on a piece you are buying because it is reduced.</p>
+        <h2>The Marilyn collection and the Petra satin</h2>
+        <p>The <strong>Marilyn Monroe</strong> pieces — lace and satin, a demi bra, a thong, a short robe with a g-string, a halter babydoll, a skirted garter belt and a pearl teddy — are the vintage-inspired line, and they reward buying two pieces rather than five. A bra plus a bottom reads as a set; the robe is the third piece that makes it a morning as well as an evening. The <strong>Petra</strong> satin pieces and the <strong>Rising Star</strong> bra are the modern, more structured side, in coral and bright satin, and they are the ones to buy in the exact bra size, because structured satin has almost no give.</p>
+        <h2>Costume pieces: last, and deliberately</h2>
+        <p>The <strong>Nadya</strong> range — liquid satin and rope, an openable cup bra, a crotchless teddy, a thigh wrap garter belt — and the <strong>Ziggy Rhinestone Cone and Dangle Pasties</strong> are theatre. They are excellent at what they do and they are the wrong first order, because they depend on a base that already fits: a garter belt needs a hip measurement, stockings need a thigh measurement, and pasties need tape and a plan. Buy them once the bra size is settled, not as the piece that tests it. A rope harness ordered to hide a sizing problem never does: it moves where the band moves, and the evening is spent adjusting it.</p>
+        <h2>Returns, sizes and the price band</h2>
+        <p>Pieces run from about $15 to $100 as marked on the page, and the store advertises easy returns and an online size guide, which matters more here than in most categories: the fit is the product. The house has been selling provocative lingerie since 1947 and claims the push-up bra among its inventions, and the current edit leans on that history — stage-worn bras, tassel pasties, a Marilyn collection. None of that helps at checkout. What helps is one number taken with a tape measure, one piece bought in it, and a second order placed once that piece has been worn for an evening.</p>
+        <ul>
+            <li>Take the band, the hip and the thigh measurements before browsing.</li>
+            <li>Buy one bra at the sitewide discount; use the 2-for-$60 on the second, in a different shape.</li>
+            <li>Use the 10-for-$35 bundle for the base layer, split across three styles.</li>
+            <li>Treat membership as a shipping decision, not a loyalty one.</li>
+            <li>Put the Nadya rope and the rhinestone pasties in the second order.</li>
+            <li>Check the size guide against a measurement, never against a size remembered from another shop.</li>
+        </ul>
+        <blockquote><p>The bundle is not a discount on two bras. It is a discount on the second bra, once the first one has proved the size.</p></blockquote>
+        <div class="cta-box">
+            <p><a class="btn-gold" href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=fb48sXOJoot4kk8l68EbMh4POJIBeLH7F_bATTtWH7nWNDEae2ifiTyTdM0jKtIXJBEyhYfbcRcmKOVHRXG5TC1RiHwlhIoR_a4Dav8g_c_c&new=https%3A%2F%2Fwww.fredericks.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Frederick's of Hollywood</a></p>
+        </div>
+        <p>Prices, bundles and shipping terms are those advertised on the store at the time of writing and change with each event; confirm the current offer and the return window before ordering.</p>
+        <p style="font-size:13px;color:#888;">Fredericks 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=fb48sXOJoot4kk8l68EbMh4POJIBeLH7F_bATTtWH7nWNDEae2ifiTyTdM0jKtIXJBEyhYfbcRcmKOVHRXG5TC1RiHwlhIoR_a4Dav8g_c_c&new=https%3A%2F%2Fwww.fredericks.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer>
+    <div class="container">
+        <p><a href="../index.html">LuxCurate Reviews</a> &mdash; Independent reviews of premium lifestyle goods. &copy; 2026</p>
+    </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Felina: Pick the Cup, Then Pick the Cut for the Occasion | LuxCurate Reviews</title>
+    <meta name="description" content="Felina covers bras to 44H and underwear to 3X, so size is rarely the problem. How to choose by occasion: T-shirt bra, convertible, cotton packs, lace.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        :root {
+            --black-deep: #110F17; --black-light: #1A1722; --gold: #D4AF37; --gold-light: #E8CB88;
+            --cream: #F8F5F0; --gray: #77727A; --shadow: 0 8px 24px rgba(0,0,0,0.25);
+            --transition: all 0.35s ease; --radius: 10px;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background: var(--black-deep);
+            color: var(--cream);
+            line-height: 1.8;
+            background-image: radial-gradient(rgba(212,175,55,0.04) 1px, transparent 1px);
+            background-size: 30px 30px;
+        }
+        h1, h2, h3, h4 {
+            font-family: 'Playfair Display', serif;
+            font-weight: 500;
+        }
+        .container {
+            max-width: 1260px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 999;
+            background: rgba(17,15,23,0.92);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(212,175,55,0.12);
+        }
+        .nav-wrap {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 76px;
+        }
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 24px;
+            color: var(--gold);
+            text-decoration: none;
+        }
+        .nav-links a {
+            color: var(--cream);
+            text-decoration: none;
+            margin-left: 32px;
+            font-size: 15px;
+            transition: var(--transition);
+        }
+        .nav-links a:hover {
+            color: var(--gold);
+        }
+        .article-wrap {
+            max-width: 840px;
+            margin: 60px auto;
+        }
+        .breadcrumb {
+            color: var(--gray);
+            font-size: 13px;
+            margin-bottom: 16px;
+        }
+        .breadcrumb a {
+            color: var(--gray);
+            text-decoration: none;
+        }
+        .breadcrumb a:hover {
+            color: var(--gold);
+        }
+        .post-meta {
+            color: var(--gold);
+            font-size: 14px;
+            margin-bottom: 20px;
+            display: flex;
+            gap: 16px;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+        .post-meta .date {
+            color: var(--gray);
+        }
+        .post-hero {
+            width: 100%;
+            border-radius: var(--radius);
+            overflow: hidden;
+            margin-bottom: 40px;
+            position: relative;
+            background: linear-gradient(135deg, #2A2435 0%, #1F1B28 50%, #252030 100%);
+            height: 340px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .post-hero-inner {
+            text-align: center;
+            z-index: 1;
+        }
+        .post-hero-inner .brand-tag {
+            font-size: 13px;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: var(--gold);
+            margin-bottom: 12px;
+            font-family: 'Inter', sans-serif;
+            font-weight: 600;
+        }
+        .post-hero-inner h1 {
+            font-size: 36px;
+            color: #fff;
+            line-height: 1.25;
+            max-width: 620px;
+            margin: 0 auto;
+        }
+        .post-hero::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(ellipse at center, transparent 30%, var(--black-deep) 100%);
+        }
+        .post-body h2 {
+            font-size: 28px;
+            margin: 44px 0 18px;
+            color: var(--gold);
+        }
+        .post-body h3 {
+            font-size: 22px;
+            margin: 32px 0 14px;
+            color: #fff;
+        }
+        .post-body p {
+            color: var(--cream);
+            margin-bottom: 18px;
+            font-size: 16px;
+        }
+        .post-body ul, .post-body ol {
+            margin: 0 0 22px 20px;
+            color: var(--cream);
+        }
+        .post-body li {
+            margin-bottom: 10px;
+        }
+        .post-body li strong, .post-body p strong {
+            color: var(--gold);
+        }
+        .post-body a:not(.btn-gold) {
+            color: var(--gold-light);
+        }
+        .callout {
+            background: rgba(212,175,55,0.08);
+            border-left: 3px solid var(--gold);
+            padding: 22px 26px;
+            margin: 32px 0;
+            border-radius: 0 var(--radius) var(--radius) 0;
+        }
+        .callout p {
+            margin-bottom: 0;
+            color: var(--cream);
+        }
+        .callout strong {
+            color: var(--gold);
+        }
+        .verdict {
+            background: var(--black-light);
+            border: 1px solid rgba(212,175,55,0.2);
+            border-radius: var(--radius);
+            padding: 32px;
+            margin: 40px 0;
+            text-align: center;
+        }
+        .verdict h3 {
+            color: var(--gold);
+            margin-bottom: 12px;
+        }
+        .verdict .score {
+            font-size: 48px;
+            font-weight: 600;
+            background: var(--gold-light);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin: 12px 0;
+        }
+        .verdict p {
+            font-size: 15px;
+        }
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+            margin: 28px 0;
+        }
+        .product-card {
+            background: var(--black-light);
+            border: 1px solid rgba(212,175,55,0.12);
+            border-radius: var(--radius);
+            padding: 22px;
+            transition: var(--transition);
+        }
+        .product-card:hover {
+            border-color: var(--gold);
+            transform: translateY(-4px);
+        }
+        .product-card h4 {
+            color: #fff;
+            font-size: 17px;
+            margin-bottom: 8px;
+        }
+        .product-card .price {
+            color: var(--gold);
+            font-size: 18px;
+            font-weight: 600;
+            margin-bottom: 6px;
+        }
+        .product-card .price .was {
+            color: var(--gray);
+            text-decoration: line-through;
+            font-size: 14px;
+            margin-right: 8px;
+            font-weight: 400;
+        }
+        .product-card .off {
+            display: inline-block;
+            font-size: 11px;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            color: var(--black-deep);
+            background: var(--gold);
+            border-radius: 3px;
+            padding: 2px 8px;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+        .product-card p {
+            color: var(--gray);
+            font-size: 14px;
+        }
+        .product-card a {
+            color: var(--gold);
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 600;
+            display: inline-block;
+            margin-top: 10px;
+        }
+        .product-card a:hover {
+            color: var(--gold-light);
+        }
+        .deal-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 15px;
+            margin: 26px 0;
+        }
+        .deal-table th {
+            text-align: left;
+            font-size: 11px;
+            letter-spacing: 1.4px;
+            text-transform: uppercase;
+            color: var(--gold);
+            border-bottom: 1px solid rgba(212,175,55,0.25);
+            padding: 10px 12px;
+            font-weight: 600;
+        }
+        .deal-table td {
+            padding: 12px;
+            border-bottom: 1px solid rgba(212,175,55,0.1);
+            color: var(--cream);
+        }
+        .deal-table td.num {
+            color: var(--gold);
+            font-weight: 600;
+            white-space: nowrap;
+        }
+        .deal-table td .strike {
+            color: var(--gray);
+            text-decoration: line-through;
+            margin-right: 6px;
+            font-weight: 400;
+        }
+        .section-divider {
+            width: 80px;
+            height: 2px;
+            background: var(--gold-light);
+            margin: 48px auto;
+            border-radius: 2px;
+        }
+        .cta-box {
+            background: linear-gradient(135deg, #241E2E, #1A1722);
+            border: 1px solid rgba(212,175,55,0.25);
+            border-radius: var(--radius);
+            padding: 34px;
+            text-align: center;
+            margin: 40px 0;
+        }
+        .cta-box h3 {
+            color: #fff;
+            margin-bottom: 10px;
+            font-size: 24px;
+        }
+        .cta-box p {
+            color: var(--gray);
+            font-size: 15px;
+            margin-bottom: 22px;
+        }
+        .btn-gold {
+            display: inline-block;
+            background: var(--gold);
+            color: var(--black-deep);
+            padding: 14px 34px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 14px;
+            letter-spacing: 0.6px;
+            transition: var(--transition);
+        }
+        .btn-gold:hover {
+            background: var(--gold-light);
+            transform: translateY(-2px);
+            box-shadow: var(--shadow);
+        }
+        footer {
+            border-top: 1px solid rgba(212,175,55,0.12);
+            padding: 48px 0;
+            text-align: center;
+            color: var(--gray);
+            font-size: 14px;
+        }
+        footer a {
+            color: var(--gold);
+            text-decoration: none;
+        }
+        @media(max-width: 768px) {
+            .product-grid { grid-template-columns: 1fr; }
+            .post-hero-inner h1 { font-size: 26px; }
+            .post-hero { height: 300px; padding: 0 22px; }
+            .deal-table { font-size: 13px; }
+            .deal-table th, .deal-table td { padding: 8px 6px; }
+            .verdict, .cta-box { padding: 24px 20px; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">LuxCurate</a>
+        <nav class="nav-links">
+            <a href="../index.html#featured">Reviews</a>
+            <a href="../index.html#categories">Categories</a>
+            <a href="../index.html#subscribe">Subscribe</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="breadcrumb"><a href="../index.html">Home</a> &mdash; <a href="../index.html#featured">Lingerie</a> &mdash; Felina</div>
+
+    <div class="post-hero">
+        <div class="post-hero-inner">
+            <div class="brand-tag">Felina</div>
+            <h1>Felina: Pick the Cup, Then Pick the Cut for the Occasion</h1>
+        </div>
+    </div>
+
+    <div class="post-meta">
+        <span class="rating">&#9733;&#9733;&#9733;&#9733;&#9734;</span>
+        <span class="cat">Lingerie</span>
+        <span class="date">November 11, 2026 &middot; 7 min read</span>
+    </div>
+
+    <div class="post-body">
+        <p>Most bra shopping fails on the second question. The first — what size am I — has an answer that a tape measure can give you. The second — what is this bra for — decides whether the thing gets worn at all, and no size chart answers it. Felina's range makes that second question easier to ask, because one site covers a front-close racerback, a convertible T-shirt bra, cotton hipsters by the five-pack and lace by the five-pack.</p>
+        <h2>The Range Is Wide; the Choice Is Narrow</h2>
+        <p>Felina offers bras up to 44H and underwear up to 3X, which means the range itself is unlikely to be the constraint. That changes the job. Instead of hunting for a size that exists, you are choosing between cuts that all exist in your size, and the method becomes simple: name the outfit or the occasion first, pick the one piece built for it, and buy a second only when the first is genuinely worn out.</p>
+        <h2>A Bra for Each Job</h2>
+        <table class="deal-table">
+            <thead><tr><th>Occasion</th><th>Piece on the site</th><th>Why it fits the job</th><th>Price</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>A workday under a T-shirt</td><td>Utopia Front-Close Racerback T-Shirt Bra</td><td>front closure, racerback straps, smooth under a crew neck</td><td>$52.00</td></tr>
+            <tr>
+            <td>Straps that have to move</td><td>Lustre Convertible T-Shirt Bra</td><td>convertible straps for crossed, halter or regular wear</td><td>see the product page</td></tr>
+            <tr>
+            <td>Everyday cotton rotation</td><td>Pima Cotton Stretch Hipster 5-Pack</td><td>five pairs of breathable cotton for the working week</td><td>$45.00</td></tr>
+            <tr>
+            <td>Under leggings and thin knits</td><td>No-Show Bamboo Socks 10-Pack</td><td>no-show socks that keep the ankle line clean</td><td>$40.00</td></tr>
+            <tr>
+            <td>Evenings, with lace</td><td>Lace Top Bikini Underwear 5-Pack</td><td>lace detail without giving up the multi-pack price</td><td>$35.00</td></tr>
+            <tr>
+            <td>Warm-weather basics</td><td>Organic Cotton Stretch Bikini 6-Pack</td><td>organic cotton, six pairs, the lightest option here</td><td>$50.00</td></tr>
+            <tr>
+            <td>Layering and lounge</td><td>Velvety Soft Lightweight Leggings 2-Pack</td><td>lightweight leggings for under a dress or on a sofa</td><td>$34.95</td></tr>
+            <tr>
+            <td>A hipster that stays put</td><td>Stay In Place Hipster 5-Pack</td><td>named for the one thing a hipster has to do</td><td>$40.00</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=6371M0Q_aCajaBodicAwy2WBMxX0C59KEGf0twLVJ4VfAccpTPKC5uFhjIZoweVooUdE3v68PkYmCtW4ZBDVXPtMZyyV_bl7O5gjkr5g_c_c&new=https%3A%2F%2Fwww.felina.com" target="_blank" rel="sponsored nofollow noopener">Shop Felina</a>.</p>
+        <p>Start with the table as a list of jobs rather than a list of favourites. The Lustre convertible is the one piece whose price is not printed in the listing, so it is the one to open and check before you build an order around it. The rest are priced on the page, which makes the pack maths in the next section worth doing.</p>
+        <h2>Cup, Band and the Neckline</h2>
+        <p>Cup size tells you the volume; the neckline tells you the cut. A T-shirt bra is the default because a smooth cup under a smooth fabric is the only combination that never shows a seam, and the front-close racerback version adds two practical things: a closure you can work in front of you rather than behind, and straps that sit inside the shoulder line of a racerback top. If your tops are cut away at the back, the convertible bra is the one to look at, because the straps move rather than the bra.</p>
+        <p>Below the waist the question is coverage and line rather than size. A bikini under a fitted skirt, a hipster under trousers, a no-show sock under a trainer — each is chosen for what it does not show. Lace is the exception, because it is chosen for the two hours when it is meant to be seen.</p>
+        <h2>What the Multipacks Are Actually For</h2>
+        <p>A five-pack is not a bulk discount, it is a laundry cycle. Five pairs is one working week with one spare, and that is why the packs priced per piece read so well: the Pima cotton hipster five-pack at $45 works out at $9 a pair, the lace-top bikini five-pack at $35 at $7, the organic cotton six-pack at $50 at a little over $8. Two packs of the same style is usually a mistake; one pack of cotton and one of lace is not.</p>
+        <p>The same logic covers socks and leggings. A ten-pack of no-show socks answers a different problem — the drawer that never has a clean pair — and a two-pack of leggings is a rotation, not a stockpile.</p>
+        <h2>The 25 Percent and the $75 Threshold</h2>
+        <p>Two offers decide the total. Free shipping applies to purchases over $75, so a single $52 bra does not clear it while a bra plus a five-pack does. A 25% discount is advertised on the site; on a $52 bra that is $13, and on a $50 six-pack it is $12.50. Together they give a simple rule: buy the pieces you need in one order, and do not add a third pack to reach a threshold you have already passed.</p>
+        <p>There is also a markdown price of $19.97 on the page. That is the number to compare against the pack maths, not against the full price of a single piece.</p>
+        <h2>Sizing, Returns and the One Real Risk</h2>
+        <p>The range goes to 44H and 3X, and returns and exchanges run for 30 days, which covers the one real risk in buying intimates online: the band. Cups are more predictable than bands, because a band that is too loose rides up at the back and one that is too tight leaves a mark, and neither shows up until you have worn it for an hour. If you are between bands, the 30-day window is the reason to try rather than to wait.</p>
+        <ul>
+            <li>Name the outfit first, then pick the bra: T-shirt, racerback, cut-away back or lace.</li>
+            <li>Buy the bra you will wear weekly before the one you will wear twice a year.</li>
+            <li>Replace packs by rotation, not by stockpile: one cotton pack and one lace pack is a wardrobe.</li>
+            <li>Clear the $75 free-shipping threshold with pieces you need, not with a third pack.</li>
+            <li>Use the 30-day returns window to test the band, and keep the tags until you have.</li>
+        </ul>
+        <blockquote><p>A bra is a fit problem and a wardrobe problem at the same time. Solve the fit with the size chart, then solve the wardrobe by naming the outfit before you order.</p></blockquote>
+        <h2>What Not to Buy</h2>
+        <p>Do not buy a lace set as your everyday rotation; lace is the piece you reach for when it is the point, and it will not take the same washing as cotton. Do not buy three packs of one style in a single order, however good the price, because the third pack is a storage problem rather than a saving. And do not size up to fix a band that rides up — the cup is usually the part that is wrong.</p>
+        <div class="cta-box">
+            <p><a class="btn-gold" href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=6371M0Q_aCajaBodicAwy2WBMxX0C59KEGf0twLVJ4VfAccpTPKC5uFhjIZoweVooUdE3v68PkYmCtW4ZBDVXPtMZyyV_bl7O5gjkr5g_c_c&new=https%3A%2F%2Fwww.felina.com" target="_blank" rel="sponsored nofollow noopener">Shop Felina</a></p>
+        </div>
+        <p>Styles, pack sizes and prices above were read from the store's own listings. Promotions and stock change, so confirm the current price and the size chart on the product page before ordering.</p>
+        <p style="font-size:13px;color:#888;">Felina 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=6371M0Q_aCajaBodicAwy2WBMxX0C59KEGf0twLVJ4VfAccpTPKC5uFhjIZoweVooUdE3v68PkYmCtW4ZBDVXPtMZyyV_bl7O5gjkr5g_c_c&new=https%3A%2F%2Fwww.felina.com" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer>
+    <div class="container">
+        <p><a href="../index.html">LuxCurate Reviews</a> &mdash; Independent reviews of premium lifestyle goods. &copy; 2026</p>
+    </div>
+</footer>
+
+</body>
+</html>

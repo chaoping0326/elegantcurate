@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ocean Hotels all inclusive: which resort fits which holiday | LuxCurate Reviews</title>
+    <meta name="description" content="Riviera Maya, Costa Mujeres or Punta Cana: how to read Ocean Hotels' all inclusive offer, the two promo codes and the transfer line before booking.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        :root {
+            --black-deep: #110F17; --black-light: #1A1722; --gold: #D4AF37; --gold-light: #E8CB88;
+            --cream: #F8F5F0; --gray: #77727A; --shadow: 0 8px 24px rgba(0,0,0,0.25);
+            --transition: all 0.35s ease; --radius: 10px;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background: var(--black-deep);
+            color: var(--cream);
+            line-height: 1.8;
+            background-image: radial-gradient(rgba(212,175,55,0.04) 1px, transparent 1px);
+            background-size: 30px 30px;
+        }
+        h1, h2, h3, h4 {
+            font-family: 'Playfair Display', serif;
+            font-weight: 500;
+        }
+        .container {
+            max-width: 1260px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 999;
+            background: rgba(17,15,23,0.92);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(212,175,55,0.12);
+        }
+        .nav-wrap {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 76px;
+        }
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 24px;
+            color: var(--gold);
+            text-decoration: none;
+        }
+        .nav-links a {
+            color: var(--cream);
+            text-decoration: none;
+            margin-left: 32px;
+            font-size: 15px;
+            transition: var(--transition);
+        }
+        .nav-links a:hover {
+            color: var(--gold);
+        }
+        .article-wrap {
+            max-width: 840px;
+            margin: 60px auto;
+        }
+        .breadcrumb {
+            color: var(--gray);
+            font-size: 13px;
+            margin-bottom: 16px;
+        }
+        .breadcrumb a {
+            color: var(--gray);
+            text-decoration: none;
+        }
+        .breadcrumb a:hover {
+            color: var(--gold);
+        }
+        .post-meta {
+            color: var(--gold);
+            font-size: 14px;
+            margin-bottom: 20px;
+            display: flex;
+            gap: 16px;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+        .post-meta .date {
+            color: var(--gray);
+        }
+        .post-hero {
+            width: 100%;
+            border-radius: var(--radius);
+            overflow: hidden;
+            margin-bottom: 40px;
+            position: relative;
+            background: linear-gradient(135deg, #2A2435 0%, #1F1B28 50%, #252030 100%);
+            height: 340px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .post-hero-inner {
+            text-align: center;
+            z-index: 1;
+        }
+        .post-hero-inner .brand-tag {
+            font-size: 13px;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: var(--gold);
+            margin-bottom: 12px;
+            font-family: 'Inter', sans-serif;
+            font-weight: 600;
+        }
+        .post-hero-inner h1 {
+            font-size: 36px;
+            color: #fff;
+            line-height: 1.25;
+            max-width: 620px;
+            margin: 0 auto;
+        }
+        .post-hero::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(ellipse at center, transparent 30%, var(--black-deep) 100%);
+        }
+        .post-body h2 {
+            font-size: 28px;
+            margin: 44px 0 18px;
+            color: var(--gold);
+        }
+        .post-body h3 {
+            font-size: 22px;
+            margin: 32px 0 14px;
+            color: #fff;
+        }
+        .post-body p {
+            color: var(--cream);
+            margin-bottom: 18px;
+            font-size: 16px;
+        }
+        .post-body ul, .post-body ol {
+            margin: 0 0 22px 20px;
+            color: var(--cream);
+        }
+        .post-body li {
+            margin-bottom: 10px;
+        }
+        .post-body li strong, .post-body p strong {
+            color: var(--gold);
+        }
+        .post-body a:not(.btn-gold) {
+            color: var(--gold-light);
+        }
+        .callout {
+            background: rgba(212,175,55,0.08);
+            border-left: 3px solid var(--gold);
+            padding: 22px 26px;
+            margin: 32px 0;
+            border-radius: 0 var(--radius) var(--radius) 0;
+        }
+        .callout p {
+            margin-bottom: 0;
+            color: var(--cream);
+        }
+        .callout strong {
+            color: var(--gold);
+        }
+        .verdict {
+            background: var(--black-light);
+            border: 1px solid rgba(212,175,55,0.2);
+            border-radius: var(--radius);
+            padding: 32px;
+            margin: 40px 0;
+            text-align: center;
+        }
+        .verdict h3 {
+            color: var(--gold);
+            margin-bottom: 12px;
+        }
+        .verdict .score {
+            font-size: 48px;
+            font-weight: 600;
+            background: var(--gold-light);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin: 12px 0;
+        }
+        .verdict p {
+            font-size: 15px;
+        }
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+            margin: 28px 0;
+        }
+        .product-card {
+            background: var(--black-light);
+            border: 1px solid rgba(212,175,55,0.12);
+            border-radius: var(--radius);
+            padding: 22px;
+            transition: var(--transition);
+        }
+        .product-card:hover {
+            border-color: var(--gold);
+            transform: translateY(-4px);
+        }
+        .product-card h4 {
+            color: #fff;
+            font-size: 17px;
+            margin-bottom: 8px;
+        }
+        .product-card .price {
+            color: var(--gold);
+            font-size: 18px;
+            font-weight: 600;
+            margin-bottom: 6px;
+        }
+        .product-card .price .was {
+            color: var(--gray);
+            text-decoration: line-through;
+            font-size: 14px;
+            margin-right: 8px;
+            font-weight: 400;
+        }
+        .product-card .off {
+            display: inline-block;
+            font-size: 11px;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            color: var(--black-deep);
+            background: var(--gold);
+            border-radius: 3px;
+            padding: 2px 8px;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+        .product-card p {
+            color: var(--gray);
+            font-size: 14px;
+        }
+        .product-card a {
+            color: var(--gold);
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 600;
+            display: inline-block;
+            margin-top: 10px;
+        }
+        .product-card a:hover {
+            color: var(--gold-light);
+        }
+        .deal-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 15px;
+            margin: 26px 0;
+        }
+        .deal-table th {
+            text-align: left;
+            font-size: 11px;
+            letter-spacing: 1.4px;
+            text-transform: uppercase;
+            color: var(--gold);
+            border-bottom: 1px solid rgba(212,175,55,0.25);
+            padding: 10px 12px;
+            font-weight: 600;
+        }
+        .deal-table td {
+            padding: 12px;
+            border-bottom: 1px solid rgba(212,175,55,0.1);
+            color: var(--cream);
+        }
+        .deal-table td.num {
+            color: var(--gold);
+            font-weight: 600;
+            white-space: nowrap;
+        }
+        .deal-table td .strike {
+            color: var(--gray);
+            text-decoration: line-through;
+            margin-right: 6px;
+            font-weight: 400;
+        }
+        .section-divider {
+            width: 80px;
+            height: 2px;
+            background: var(--gold-light);
+            margin: 48px auto;
+            border-radius: 2px;
+        }
+        .cta-box {
+            background: linear-gradient(135deg, #241E2E, #1A1722);
+            border: 1px solid rgba(212,175,55,0.25);
+            border-radius: var(--radius);
+            padding: 34px;
+            text-align: center;
+            margin: 40px 0;
+        }
+        .cta-box h3 {
+            color: #fff;
+            margin-bottom: 10px;
+            font-size: 24px;
+        }
+        .cta-box p {
+            color: var(--gray);
+            font-size: 15px;
+            margin-bottom: 22px;
+        }
+        .btn-gold {
+            display: inline-block;
+            background: var(--gold);
+            color: var(--black-deep);
+            padding: 14px 34px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 14px;
+            letter-spacing: 0.6px;
+            transition: var(--transition);
+        }
+        .btn-gold:hover {
+            background: var(--gold-light);
+            transform: translateY(-2px);
+            box-shadow: var(--shadow);
+        }
+        footer {
+            border-top: 1px solid rgba(212,175,55,0.12);
+            padding: 48px 0;
+            text-align: center;
+            color: var(--gray);
+            font-size: 14px;
+        }
+        footer a {
+            color: var(--gold);
+            text-decoration: none;
+        }
+        @media(max-width: 768px) {
+            .product-grid { grid-template-columns: 1fr; }
+            .post-hero-inner h1 { font-size: 26px; }
+            .post-hero { height: 300px; padding: 0 22px; }
+            .deal-table { font-size: 13px; }
+            .deal-table th, .deal-table td { padding: 8px 6px; }
+            .verdict, .cta-box { padding: 24px 20px; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">LuxCurate</a>
+        <nav class="nav-links">
+            <a href="../index.html#featured">Reviews</a>
+            <a href="../index.html#categories">Categories</a>
+            <a href="../index.html#subscribe">Subscribe</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="breadcrumb"><a href="../index.html">Home</a> &mdash; <a href="../index.html#featured">Lifestyle</a> &mdash; Oceanhotels</div>
+
+    <div class="post-hero">
+        <div class="post-hero-inner">
+            <div class="brand-tag">Oceanhotels</div>
+            <h1>Ocean Hotels all inclusive: which resort fits which holiday</h1>
+        </div>
+    </div>
+
+    <div class="post-meta">
+        <span class="rating">&#9733;&#9733;&#9733;&#9733;&#9734;</span>
+        <span class="cat">Lifestyle</span>
+        <span class="date">July 6, 2026 &middot; 7 min read</span>
+    </div>
+
+    <div class="post-body">
+        <p>Three destination names, four resorts and one loaded phrase, all inclusive, do most of the selling on the Ocean Hotels site. For a booker in Australia the useful work is narrower: decide which of the three destinations matches the holiday you actually take, then confirm which offer applies. The site runs two promotions with different codes, and they do not cover the same ground. Getting that order right changes the trip more than the discount does.</p>
+        <h2>Choose the coast before the code</h2>
+        <p>The page groups its properties under the Ocean Signature Resorts label and lists Mexico and the Dominican Republic as the two countries in play. Within Mexico it names Riviera Maya and Costa Mujeres; in the Dominican Republic it names Punta Cana. Those are three different coastlines with three different reasons to pick them. The seasonal promotion, up to 25% off plus free transfers, is described as applying to warm oceanfront getaways, while the promotion at up to 40% off is tied to Riviera Maya, Costa Mujeres and Punta Cana with transfers included. Read as an itinerary decision, that is the clearest signal on the page.</p>
+        <h2>What all inclusive covers</h2>
+        <p>The site sells the board basis rather than a room. Under a full range of dining experiences it lists an international buffet, pools and beach bars, dinner theatres and Mike's Coffee. That is a specific promise and a limited one: a buffet, bars beside the water, evening entertainment with a meal, and a coffee stop. It is not a licence to assume every venue and every drink is included, and the page never says so. Guests who treat all inclusive as an unlimited pass are the ones surprised by a bill at the end, because the phrase describes the structure of the day, not an open tab.</p>
+        <h2>The two offers side by side</h2>
+        <table class="deal-table">
+            <thead><tr><th>Offer</th><th>What it states</th><th>Where it applies</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Mexico and Dominican Republic promo</td><td>Up to 40% off, transfers included, code BUENFIN26</td><td>Riviera Maya, Costa Mujeres, Punta Cana</td></tr>
+            <tr>
+            <td>Exclusive Seasonal Offer</td><td>Up to 25% off plus free transfers, code OCEANHOTELS</td><td>Warm oceanfront getaways</td></tr>
+            <tr>
+            <td>Exclusive offers and free nights</td><td>Exclusive promotions and free nights on selected stays</td><td>Offers area of the site</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=e657m3XugB6lpFGtDSt_bYUAuPofuJicbXDDy_aeczhsED43WHD2PTzDLkmwZ1_auGCQNiR6ELCUqz_aukhz_aizmBa_bMqF3MJy_ah5V_aItA_c_c&new=https%3A%2F%2Fwww.oceanhotels.com" target="_blank" rel="sponsored nofollow noopener">Shop Oceanhotels</a>.</p>
+        <p>Two things stand out. Both offers include transfers, so the transfer is not a tiebreaker between them; the percentage is. And the destination-specific promotion is the larger one and the more tightly defined, which usually means it is capacity-driven rather than permanent. A 40% headline on a specific coast in a specific season is an invitation to check dates, not a standing rate.</p>
+        <h2>Transfers: the line worth reading twice</h2>
+        <p>Transfers included sounds like a small courtesy until you price a private transfer from an airport to a resort on the Riviera Maya coast, and then it sounds like the most valuable sentence on the page. The saving is real but conditional: it depends on the booking being made inside the offer, on the airport matching the resort, and on the arrival details being supplied correctly. Bookers who arrange flights separately should confirm the transfer still applies, because a package price and a room-only price are not the same product even when the code works on both.</p>
+        <h2>Free nights and the fine print</h2>
+        <p>Alongside the percentages the site advertises exclusive promotions and free nights. Free nights are the offer type most often misread, because the value depends on stay length rather than on the nightly rate: a fourth night free on seven nights is a different saving from a fourth night free on four. Price the same dates twice, once inside the offer and once outside it, and check whether the free night is deducted from the total or applied as a credit after arrival. The booking flow is the only place that answers this.</p>
+        <h2>Four checks before you pay</h2>
+        <ul>
+            <li>Match the destination to the offer: Riviera Maya, Costa Mujeres and Punta Cana sit under the larger promotion.</li>
+            <li>Confirm which airport the included transfer serves before booking flights separately.</li>
+            <li>Read what all inclusive covers at that property, starting with the buffet, beach bars, dinner theatres and coffee stop.</li>
+            <li>Price the same dates with and without the free nights offer to see which is cheaper.</li>
+        </ul>
+        <h2>Stay Green and H10 Rewards</h2>
+        <p>Two other items deserve a look before checkout. Stay Green is presented as a programme rather than a badge, which suggests commitments attached to how the resorts operate; if environmental criteria affect your choice, that page is where to test the claim rather than assuming it from the photography. H10 Rewards is described as the place to belong, with a member structure behind it, and programmes of that kind usually pay out on repeat stays rather than on the first booking. A one-off holiday will not earn much there; a second stay will.</p>
+        <h2>A booking order that works</h2>
+        <p>Coast, then property, then offer, then transfer, then extras. Booking directly at Ocean Signature Resorts is the route the site promotes, and it is also the route on which the codes are honoured and the transfer is attached to the reservation. Booking a room through an intermediary and asking for the code later is the sequence that produces the complaints, because the two systems do not talk to each other. Once the reservation exists, add what actually changes the holiday: the dining venues you want, and any excursion that leaves from the resort rather than from a town an hour away.</p>
+        <blockquote><p>The percentage is what the page wants you to compare. The transfer, the board basis and the free night are what decide whether the trip was good value.</p></blockquote>
+        <p>One last test before you confirm: write down what the holiday includes in your own words, without the marketing language. If the list reads as buffet, beach bar, evening show, coffee and a ride from the airport, you have understood the offer. If it reads as everything, re-read the dining section, because the site never promised everything.</p>
+        <div class="cta-box">
+            <p><a class="btn-gold" href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=e657m3XugB6lpFGtDSt_bYUAuPofuJicbXDDy_aeczhsED43WHD2PTzDLkmwZ1_auGCQNiR6ELCUqz_aukhz_aizmBa_bMqF3MJy_ah5V_aItA_c_c&new=https%3A%2F%2Fwww.oceanhotels.com" target="_blank" rel="sponsored nofollow noopener">Book at Ocean Hotels</a></p>
+        </div>
+        <p>Do the arithmetic on the two codes against your own dates, keep the transfer question in the same conversation as the flight booking, and treat free nights as a second price rather than a bonus. That is enough to book one of these three coasts without surprises.</p>
+        <p style="font-size:13px;color:#888;">Oceanhotels 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=e657m3XugB6lpFGtDSt_bYUAuPofuJicbXDDy_aeczhsED43WHD2PTzDLkmwZ1_auGCQNiR6ELCUqz_aukhz_aizmBa_bMqF3MJy_ah5V_aItA_c_c&new=https%3A%2F%2Fwww.oceanhotels.com" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer>
+    <div class="container">
+        <p><a href="../index.html">LuxCurate Reviews</a> &mdash; Independent reviews of premium lifestyle goods. &copy; 2026</p>
+    </div>
+</footer>
+
+</body>
+</html>

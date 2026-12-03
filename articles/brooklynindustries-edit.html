@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brooklyn Industries: Build the Basket Around the $75 Line | LuxCurate Reviews</title>
+    <meta name="description" content="The free-shipping threshold at $75 shapes every Brooklyn Industries order more than the sale banner does. How to clear it with a real piece, not a filler.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        :root {
+            --black-deep: #110F17; --black-light: #1A1722; --gold: #D4AF37; --gold-light: #E8CB88;
+            --cream: #F8F5F0; --gray: #77727A; --shadow: 0 8px 24px rgba(0,0,0,0.25);
+            --transition: all 0.35s ease; --radius: 10px;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background: var(--black-deep);
+            color: var(--cream);
+            line-height: 1.8;
+            background-image: radial-gradient(rgba(212,175,55,0.04) 1px, transparent 1px);
+            background-size: 30px 30px;
+        }
+        h1, h2, h3, h4 {
+            font-family: 'Playfair Display', serif;
+            font-weight: 500;
+        }
+        .container {
+            max-width: 1260px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 999;
+            background: rgba(17,15,23,0.92);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(212,175,55,0.12);
+        }
+        .nav-wrap {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 76px;
+        }
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 24px;
+            color: var(--gold);
+            text-decoration: none;
+        }
+        .nav-links a {
+            color: var(--cream);
+            text-decoration: none;
+            margin-left: 32px;
+            font-size: 15px;
+            transition: var(--transition);
+        }
+        .nav-links a:hover {
+            color: var(--gold);
+        }
+        .article-wrap {
+            max-width: 840px;
+            margin: 60px auto;
+        }
+        .breadcrumb {
+            color: var(--gray);
+            font-size: 13px;
+            margin-bottom: 16px;
+        }
+        .breadcrumb a {
+            color: var(--gray);
+            text-decoration: none;
+        }
+        .breadcrumb a:hover {
+            color: var(--gold);
+        }
+        .post-meta {
+            color: var(--gold);
+            font-size: 14px;
+            margin-bottom: 20px;
+            display: flex;
+            gap: 16px;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+        .post-meta .date {
+            color: var(--gray);
+        }
+        .post-hero {
+            width: 100%;
+            border-radius: var(--radius);
+            overflow: hidden;
+            margin-bottom: 40px;
+            position: relative;
+            background: linear-gradient(135deg, #2A2435 0%, #1F1B28 50%, #252030 100%);
+            height: 340px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .post-hero-inner {
+            text-align: center;
+            z-index: 1;
+        }
+        .post-hero-inner .brand-tag {
+            font-size: 13px;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: var(--gold);
+            margin-bottom: 12px;
+            font-family: 'Inter', sans-serif;
+            font-weight: 600;
+        }
+        .post-hero-inner h1 {
+            font-size: 36px;
+            color: #fff;
+            line-height: 1.25;
+            max-width: 620px;
+            margin: 0 auto;
+        }
+        .post-hero::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(ellipse at center, transparent 30%, var(--black-deep) 100%);
+        }
+        .post-body h2 {
+            font-size: 28px;
+            margin: 44px 0 18px;
+            color: var(--gold);
+        }
+        .post-body h3 {
+            font-size: 22px;
+            margin: 32px 0 14px;
+            color: #fff;
+        }
+        .post-body p {
+            color: var(--cream);
+            margin-bottom: 18px;
+            font-size: 16px;
+        }
+        .post-body ul, .post-body ol {
+            margin: 0 0 22px 20px;
+            color: var(--cream);
+        }
+        .post-body li {
+            margin-bottom: 10px;
+        }
+        .post-body li strong, .post-body p strong {
+            color: var(--gold);
+        }
+        .post-body a:not(.btn-gold) {
+            color: var(--gold-light);
+        }
+        .callout {
+            background: rgba(212,175,55,0.08);
+            border-left: 3px solid var(--gold);
+            padding: 22px 26px;
+            margin: 32px 0;
+            border-radius: 0 var(--radius) var(--radius) 0;
+        }
+        .callout p {
+            margin-bottom: 0;
+            color: var(--cream);
+        }
+        .callout strong {
+            color: var(--gold);
+        }
+        .verdict {
+            background: var(--black-light);
+            border: 1px solid rgba(212,175,55,0.2);
+            border-radius: var(--radius);
+            padding: 32px;
+            margin: 40px 0;
+            text-align: center;
+        }
+        .verdict h3 {
+            color: var(--gold);
+            margin-bottom: 12px;
+        }
+        .verdict .score {
+            font-size: 48px;
+            font-weight: 600;
+            background: var(--gold-light);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin: 12px 0;
+        }
+        .verdict p {
+            font-size: 15px;
+        }
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+            margin: 28px 0;
+        }
+        .product-card {
+            background: var(--black-light);
+            border: 1px solid rgba(212,175,55,0.12);
+            border-radius: var(--radius);
+            padding: 22px;
+            transition: var(--transition);
+        }
+        .product-card:hover {
+            border-color: var(--gold);
+            transform: translateY(-4px);
+        }
+        .product-card h4 {
+            color: #fff;
+            font-size: 17px;
+            margin-bottom: 8px;
+        }
+        .product-card .price {
+            color: var(--gold);
+            font-size: 18px;
+            font-weight: 600;
+            margin-bottom: 6px;
+        }
+        .product-card .price .was {
+            color: var(--gray);
+            text-decoration: line-through;
+            font-size: 14px;
+            margin-right: 8px;
+            font-weight: 400;
+        }
+        .product-card .off {
+            display: inline-block;
+            font-size: 11px;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            color: var(--black-deep);
+            background: var(--gold);
+            border-radius: 3px;
+            padding: 2px 8px;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+        .product-card p {
+            color: var(--gray);
+            font-size: 14px;
+        }
+        .product-card a {
+            color: var(--gold);
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 600;
+            display: inline-block;
+            margin-top: 10px;
+        }
+        .product-card a:hover {
+            color: var(--gold-light);
+        }
+        .deal-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 15px;
+            margin: 26px 0;
+        }
+        .deal-table th {
+            text-align: left;
+            font-size: 11px;
+            letter-spacing: 1.4px;
+            text-transform: uppercase;
+            color: var(--gold);
+            border-bottom: 1px solid rgba(212,175,55,0.25);
+            padding: 10px 12px;
+            font-weight: 600;
+        }
+        .deal-table td {
+            padding: 12px;
+            border-bottom: 1px solid rgba(212,175,55,0.1);
+            color: var(--cream);
+        }
+        .deal-table td.num {
+            color: var(--gold);
+            font-weight: 600;
+            white-space: nowrap;
+        }
+        .deal-table td .strike {
+            color: var(--gray);
+            text-decoration: line-through;
+            margin-right: 6px;
+            font-weight: 400;
+        }
+        .section-divider {
+            width: 80px;
+            height: 2px;
+            background: var(--gold-light);
+            margin: 48px auto;
+            border-radius: 2px;
+        }
+        .cta-box {
+            background: linear-gradient(135deg, #241E2E, #1A1722);
+            border: 1px solid rgba(212,175,55,0.25);
+            border-radius: var(--radius);
+            padding: 34px;
+            text-align: center;
+            margin: 40px 0;
+        }
+        .cta-box h3 {
+            color: #fff;
+            margin-bottom: 10px;
+            font-size: 24px;
+        }
+        .cta-box p {
+            color: var(--gray);
+            font-size: 15px;
+            margin-bottom: 22px;
+        }
+        .btn-gold {
+            display: inline-block;
+            background: var(--gold);
+            color: var(--black-deep);
+            padding: 14px 34px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 14px;
+            letter-spacing: 0.6px;
+            transition: var(--transition);
+        }
+        .btn-gold:hover {
+            background: var(--gold-light);
+            transform: translateY(-2px);
+            box-shadow: var(--shadow);
+        }
+        footer {
+            border-top: 1px solid rgba(212,175,55,0.12);
+            padding: 48px 0;
+            text-align: center;
+            color: var(--gray);
+            font-size: 14px;
+        }
+        footer a {
+            color: var(--gold);
+            text-decoration: none;
+        }
+        @media(max-width: 768px) {
+            .product-grid { grid-template-columns: 1fr; }
+            .post-hero-inner h1 { font-size: 26px; }
+            .post-hero { height: 300px; padding: 0 22px; }
+            .deal-table { font-size: 13px; }
+            .deal-table th, .deal-table td { padding: 8px 6px; }
+            .verdict, .cta-box { padding: 24px 20px; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">LuxCurate</a>
+        <nav class="nav-links">
+            <a href="../index.html#featured">Reviews</a>
+            <a href="../index.html#categories">Categories</a>
+            <a href="../index.html#subscribe">Subscribe</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="breadcrumb"><a href="../index.html">Home</a> &mdash; <a href="../index.html#featured">Lifestyle</a> &mdash; Brooklynindustries</div>
+
+    <div class="post-hero">
+        <div class="post-hero-inner">
+            <div class="brand-tag">Brooklynindustries</div>
+            <h1>Brooklyn Industries: Build the Basket Around the $75 Line</h1>
+        </div>
+    </div>
+
+    <div class="post-meta">
+        <span class="rating">&#9733;&#9733;&#9733;&#9733;&#9734;</span>
+        <span class="cat">Lifestyle</span>
+        <span class="date">October 2, 2026 &middot; 7 min read</span>
+    </div>
+
+    <div class="post-body">
+        <p>The number that decides a Brooklyn Industries order is not the 30% on the banner. It is the <strong>$75</strong> free-shipping line sitting underneath it, because almost nothing in the store costs exactly that. The range is priced so a single piece lands below the line and two pieces land above it, which means the shop is quietly pushing you toward a second item. The fix is not a filler; it is deciding what job the order has to do before you look at a product. Get that right and the basket clears $75 because it was going to anyway.</p>
+        <h2>The $75 Line Is the Real Anchor</h2>
+        <p>Read the prices as three bands rather than as one long list. The entry band runs from <strong>$55.96</strong> to <strong>$69.96</strong> and holds the pieces you buy in twos; the middle band runs from <strong>$75</strong> to <strong>$99.95</strong> and holds anything with a collar, a hood or a lining; the top band runs from <strong>$129.95</strong> to <strong>$139.95</strong> and holds outerwear and the heavier layers. That structure explains the threshold: one top-band piece clears shipping on its own, one entry-band piece does not, and two entry-band pieces clear it with room to spare.</p>
+        <h2>Live, Work, Create Is the Site's Own Filing System</h2>
+        <p>The store labels itself <strong>LIVE · WORK · CREATE</strong>, and those three words are the most useful filter on the site because they describe occasions rather than departments. Live is the part of the range you wear on a Saturday; work is the part that has to survive an office or a commute; create is the part that behaves like a studio uniform. Shopping one piece per register is what turns a two-item order into a week of outfits, and it is also the cheapest way to clear the $75 line without buying something you will not wear.</p>
+        <table class="deal-table">
+            <thead><tr><th>Register</th><th>What belongs there</th><th>Price band</th><th>Why it earns its place</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Live</td><td>Weekend tops and mid-weight layers</td><td>$55.96 – $69.96</td><td>The pieces that pair with everything already in the drawer</td></tr>
+            <tr>
+            <td>Work</td><td>Collared shirts, hoodies with structure, trousers</td><td>$75 – $99.95</td><td>Holds a shape through a full day, so it is worn twice a week</td></tr>
+            <tr>
+            <td>Create</td><td>Heavier layers and outerwear</td><td>$129.95 – $139.95</td><td>One purchase that replaces the jacket you keep re-buying</td></tr>
+            <tr>
+            <td>Gift</td><td>The holiday edit, one size risk</td><td>$55.96 – $99.95</td><td>Cheaper than guessing a size in outerwear</td></tr>
+            <tr>
+            <td>Sale rack</td><td>Winter pieces already marked down</td><td>varies</td><td>Extra 30% comes off sale styles, not full-price ones</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=5215MVUVsESKkFFjzUlsoMoznHs3Gbp_aRE4gPqB7JL1o_arUS20bTsABHM6bJL44PV_aLRCsx1ZR3THyFHiQOBEkOXrKy2pUYgfO2BgA_c_c&new=https%3A%2F%2Fbrooklynindustries.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Brooklynindustries</a>.</p>
+        <h2>What the Winter Edit Actually Adds</h2>
+        <p>The Winter Edit is not a fourth category; it is the middle and top bands filtered for cold weather. That matters because the pieces in it are the ones that justify the top band: a coat or a heavy layer at <strong>$129.95</strong> to <strong>$139.95</strong> is expensive against a <strong>$55.96</strong> top, but it is the only thing in the order that will be worn daily from November to March. If you are choosing between three mid-weight pieces and one proper winter layer, take the layer and let the tops wait for the sale.</p>
+        <h2>The Gift Guide Is a Price Map</h2>
+        <p>The Holiday Gift Guide is more useful read backwards. Sorted by price, it shows that the site's own gift logic lives in the <strong>$55.96</strong> to <strong>$99.95</strong> stretch, which is precisely the zone where you can buy two things and still clear the free-shipping line. That combination — two gifts, one order, no shipping charge — is the single best use of this store in December, and it is cheaper than picking one <strong>$139.95</strong> present that might be the wrong size.</p>
+        <h2>Do the Discount Arithmetic at Checkout</h2>
+        <p>The Black Friday terms are specific: <strong>30% off sitewide</strong>, plus an <strong>extra 30% off sale styles</strong>. Those are two different discounts on two different pools of stock, so the deepest saving is on a piece that is already reduced, not on a full-price item. Checkout states plainly that taxes, discounts and shipping are calculated there, which means the cart total is the only honest number — the sticker price on a product page is not. Put the sale item in first, then a full-price piece to clear $75, and the order does two jobs at once.</p>
+        <h2>See It in Person Before the Second Order</h2>
+        <p>The site tells you to visit in person — the <strong>Visit us IRL</strong> block — and that is worth taking literally for a brand whose range is divided by occasion rather than by size chart. Try the work register in a shop if you can, because that is where fit matters most and where a return costs the most time. The <strong>Honest Reviews</strong> section is the second-best substitute: read the ones that mention height or fit rather than the ones that mention delivery speed.</p>
+        <h2>The Order That Covers a Season</h2>
+        <ul>
+            <li>One entry-band top at $55.96 to $69.96 for the live register, in a colour you already own.</li>
+            <li>One work piece between $75 and $99.95 — a collared shirt or a structured hoodie — that clears the shipping line by itself.</li>
+            <li>One create layer at $129.95 to $139.95 if the winter is the problem, and skip it if a coat you own still works.</li>
+            <li>Two gifts from the holiday edit instead of one, so the $75 line is cleared without a filler.</li>
+            <li>Any sale-rack piece first: it takes the sitewide 30% and the extra 30%, and full-price pieces do not.</li>
+        </ul>
+        <blockquote><p>Shop the register, not the banner. A $139.95 layer clear of shipping beats a $55.96 top plus a filler you did not want.</p></blockquote>
+        <h2>What Not to Buy in the Sale</h2>
+        <p>The risk in a 30%-plus-30% event is buying the wrong band because the percentage is loud. Three things are usually mistakes here. A second outerwear piece when the first has not been worn through a winter yet. An entry-band top bought only to push the cart over $75 — that is the filler the threshold was designed to catch. And a gift in outerwear, where the size is the whole purchase and the return is the whole cost. A top in the gift band is the safer present, and it keeps the order in the zone where two purchases still make sense.</p>
+        <h2>The Short Version</h2>
+        <p>Start at <strong>$75</strong>, not at 30%. Choose one piece from each of live, work and create, let the work piece clear the shipping line, and treat the Winter Edit as the only justification for the top band. Buy sale styles first, because the extra discount only stacks there, and confirm the real total at checkout where taxes, discounts and shipping are finally applied.</p>
+        <div class="cta-box">
+            <p><a class="btn-gold" href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=5215MVUVsESKkFFjzUlsoMoznHs3Gbp_aRE4gPqB7JL1o_arUS20bTsABHM6bJL44PV_aLRCsx1ZR3THyFHiQOBEkOXrKy2pUYgfO2BgA_c_c&new=https%3A%2F%2Fbrooklynindustries.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Brooklyn Industries</a></p>
+        </div>
+        <p>Prices and promotion terms were read from the store at the time of checking: the sitewide and sale-rack discounts, the $75 shipping threshold and the Winter Edit change with the season, so confirm the cart total before ordering.</p>
+        <p style="font-size:13px;color:#888;">Brooklynindustries 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=5215MVUVsESKkFFjzUlsoMoznHs3Gbp_aRE4gPqB7JL1o_arUS20bTsABHM6bJL44PV_aLRCsx1ZR3THyFHiQOBEkOXrKy2pUYgfO2BgA_c_c&new=https%3A%2F%2Fbrooklynindustries.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer>
+    <div class="container">
+        <p><a href="../index.html">LuxCurate Reviews</a> &mdash; Independent reviews of premium lifestyle goods. &copy; 2026</p>
+    </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Citadium : composer une tenue d'hiver streetwear par budget | LuxCurate Reviews</title>
+    <meta name="description" content="Doudoune à 530 € ou 200 €, sneakers à 180 €, bonnet à 50 € : comment répartir un budget streetwear chez Citadium et quelles pièces acheter en promo.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        :root {
+            --black-deep: #110F17; --black-light: #1A1722; --gold: #D4AF37; --gold-light: #E8CB88;
+            --cream: #F8F5F0; --gray: #77727A; --shadow: 0 8px 24px rgba(0,0,0,0.25);
+            --transition: all 0.35s ease; --radius: 10px;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background: var(--black-deep);
+            color: var(--cream);
+            line-height: 1.8;
+            background-image: radial-gradient(rgba(212,175,55,0.04) 1px, transparent 1px);
+            background-size: 30px 30px;
+        }
+        h1, h2, h3, h4 {
+            font-family: 'Playfair Display', serif;
+            font-weight: 500;
+        }
+        .container {
+            max-width: 1260px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 999;
+            background: rgba(17,15,23,0.92);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(212,175,55,0.12);
+        }
+        .nav-wrap {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 76px;
+        }
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 24px;
+            color: var(--gold);
+            text-decoration: none;
+        }
+        .nav-links a {
+            color: var(--cream);
+            text-decoration: none;
+            margin-left: 32px;
+            font-size: 15px;
+            transition: var(--transition);
+        }
+        .nav-links a:hover {
+            color: var(--gold);
+        }
+        .article-wrap {
+            max-width: 840px;
+            margin: 60px auto;
+        }
+        .breadcrumb {
+            color: var(--gray);
+            font-size: 13px;
+            margin-bottom: 16px;
+        }
+        .breadcrumb a {
+            color: var(--gray);
+            text-decoration: none;
+        }
+        .breadcrumb a:hover {
+            color: var(--gold);
+        }
+        .post-meta {
+            color: var(--gold);
+            font-size: 14px;
+            margin-bottom: 20px;
+            display: flex;
+            gap: 16px;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+        .post-meta .date {
+            color: var(--gray);
+        }
+        .post-hero {
+            width: 100%;
+            border-radius: var(--radius);
+            overflow: hidden;
+            margin-bottom: 40px;
+            position: relative;
+            background: linear-gradient(135deg, #2A2435 0%, #1F1B28 50%, #252030 100%);
+            height: 340px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .post-hero-inner {
+            text-align: center;
+            z-index: 1;
+        }
+        .post-hero-inner .brand-tag {
+            font-size: 13px;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: var(--gold);
+            margin-bottom: 12px;
+            font-family: 'Inter', sans-serif;
+            font-weight: 600;
+        }
+        .post-hero-inner h1 {
+            font-size: 36px;
+            color: #fff;
+            line-height: 1.25;
+            max-width: 620px;
+            margin: 0 auto;
+        }
+        .post-hero::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(ellipse at center, transparent 30%, var(--black-deep) 100%);
+        }
+        .post-body h2 {
+            font-size: 28px;
+            margin: 44px 0 18px;
+            color: var(--gold);
+        }
+        .post-body h3 {
+            font-size: 22px;
+            margin: 32px 0 14px;
+            color: #fff;
+        }
+        .post-body p {
+            color: var(--cream);
+            margin-bottom: 18px;
+            font-size: 16px;
+        }
+        .post-body ul, .post-body ol {
+            margin: 0 0 22px 20px;
+            color: var(--cream);
+        }
+        .post-body li {
+            margin-bottom: 10px;
+        }
+        .post-body li strong, .post-body p strong {
+            color: var(--gold);
+        }
+        .post-body a:not(.btn-gold) {
+            color: var(--gold-light);
+        }
+        .callout {
+            background: rgba(212,175,55,0.08);
+            border-left: 3px solid var(--gold);
+            padding: 22px 26px;
+            margin: 32px 0;
+            border-radius: 0 var(--radius) var(--radius) 0;
+        }
+        .callout p {
+            margin-bottom: 0;
+            color: var(--cream);
+        }
+        .callout strong {
+            color: var(--gold);
+        }
+        .verdict {
+            background: var(--black-light);
+            border: 1px solid rgba(212,175,55,0.2);
+            border-radius: var(--radius);
+            padding: 32px;
+            margin: 40px 0;
+            text-align: center;
+        }
+        .verdict h3 {
+            color: var(--gold);
+            margin-bottom: 12px;
+        }
+        .verdict .score {
+            font-size: 48px;
+            font-weight: 600;
+            background: var(--gold-light);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin: 12px 0;
+        }
+        .verdict p {
+            font-size: 15px;
+        }
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+            margin: 28px 0;
+        }
+        .product-card {
+            background: var(--black-light);
+            border: 1px solid rgba(212,175,55,0.12);
+            border-radius: var(--radius);
+            padding: 22px;
+            transition: var(--transition);
+        }
+        .product-card:hover {
+            border-color: var(--gold);
+            transform: translateY(-4px);
+        }
+        .product-card h4 {
+            color: #fff;
+            font-size: 17px;
+            margin-bottom: 8px;
+        }
+        .product-card .price {
+            color: var(--gold);
+            font-size: 18px;
+            font-weight: 600;
+            margin-bottom: 6px;
+        }
+        .product-card .price .was {
+            color: var(--gray);
+            text-decoration: line-through;
+            font-size: 14px;
+            margin-right: 8px;
+            font-weight: 400;
+        }
+        .product-card .off {
+            display: inline-block;
+            font-size: 11px;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            color: var(--black-deep);
+            background: var(--gold);
+            border-radius: 3px;
+            padding: 2px 8px;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+        .product-card p {
+            color: var(--gray);
+            font-size: 14px;
+        }
+        .product-card a {
+            color: var(--gold);
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 600;
+            display: inline-block;
+            margin-top: 10px;
+        }
+        .product-card a:hover {
+            color: var(--gold-light);
+        }
+        .deal-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 15px;
+            margin: 26px 0;
+        }
+        .deal-table th {
+            text-align: left;
+            font-size: 11px;
+            letter-spacing: 1.4px;
+            text-transform: uppercase;
+            color: var(--gold);
+            border-bottom: 1px solid rgba(212,175,55,0.25);
+            padding: 10px 12px;
+            font-weight: 600;
+        }
+        .deal-table td {
+            padding: 12px;
+            border-bottom: 1px solid rgba(212,175,55,0.1);
+            color: var(--cream);
+        }
+        .deal-table td.num {
+            color: var(--gold);
+            font-weight: 600;
+            white-space: nowrap;
+        }
+        .deal-table td .strike {
+            color: var(--gray);
+            text-decoration: line-through;
+            margin-right: 6px;
+            font-weight: 400;
+        }
+        .section-divider {
+            width: 80px;
+            height: 2px;
+            background: var(--gold-light);
+            margin: 48px auto;
+            border-radius: 2px;
+        }
+        .cta-box {
+            background: linear-gradient(135deg, #241E2E, #1A1722);
+            border: 1px solid rgba(212,175,55,0.25);
+            border-radius: var(--radius);
+            padding: 34px;
+            text-align: center;
+            margin: 40px 0;
+        }
+        .cta-box h3 {
+            color: #fff;
+            margin-bottom: 10px;
+            font-size: 24px;
+        }
+        .cta-box p {
+            color: var(--gray);
+            font-size: 15px;
+            margin-bottom: 22px;
+        }
+        .btn-gold {
+            display: inline-block;
+            background: var(--gold);
+            color: var(--black-deep);
+            padding: 14px 34px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 14px;
+            letter-spacing: 0.6px;
+            transition: var(--transition);
+        }
+        .btn-gold:hover {
+            background: var(--gold-light);
+            transform: translateY(-2px);
+            box-shadow: var(--shadow);
+        }
+        footer {
+            border-top: 1px solid rgba(212,175,55,0.12);
+            padding: 48px 0;
+            text-align: center;
+            color: var(--gray);
+            font-size: 14px;
+        }
+        footer a {
+            color: var(--gold);
+            text-decoration: none;
+        }
+        @media(max-width: 768px) {
+            .product-grid { grid-template-columns: 1fr; }
+            .post-hero-inner h1 { font-size: 26px; }
+            .post-hero { height: 300px; padding: 0 22px; }
+            .deal-table { font-size: 13px; }
+            .deal-table th, .deal-table td { padding: 8px 6px; }
+            .verdict, .cta-box { padding: 24px 20px; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">LuxCurate</a>
+        <nav class="nav-links">
+            <a href="../index.html#featured">Reviews</a>
+            <a href="../index.html#categories">Categories</a>
+            <a href="../index.html#subscribe">Subscribe</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="breadcrumb"><a href="../index.html">Home</a> &mdash; <a href="../index.html#featured">Lifestyle</a> &mdash; Citadium</div>
+
+    <div class="post-hero">
+        <div class="post-hero-inner">
+            <div class="brand-tag">Citadium</div>
+            <h1>Citadium : composer une tenue d'hiver streetwear par budget</h1>
+        </div>
+    </div>
+
+    <div class="post-meta">
+        <span class="rating">&#9733;&#9733;&#9733;&#9733;&#9734;</span>
+        <span class="cat">Lifestyle</span>
+        <span class="date">September 8, 2026 &middot; 7 min read</span>
+    </div>
+
+    <div class="post-body">
+        <p>Une tenue d'hiver streetwear se joue sur trois postes, et le déséquilibre entre eux explique la plupart des achats ratés : la pièce extérieure, les chaussures, et les accessoires. Chez Citadium, l'écart est visible dès la page d'accueil : une doudoune PYRENEX à 530 € côtoie une doudoune MELLOW CLO à 200 €, des Salomon à 180 €, un cache-col The North Face à 35 € et un bonnet DIME à 50 €. Le budget ne se répartit donc pas à parts égales, il se répartit selon ce que vous portez le plus souvent.</p>
+        <h2>La pièce extérieure mérite le plus gros poste</h2>
+        <p>Sur cinq mois d'hiver, la doudoune est portée tous les jours : c'est la pièce où l'écart de prix se justifie le plus. Deux logiques s'affrontent. La première consiste à mettre 530 € dans une PYRENEX et à garder le reste modeste. La seconde consiste à prendre la MELLOW CLO à 200 € et à répartir la différence sur les chaussures et les accessoires. Aucune n'est meilleure dans l'absolu : la première donne une pièce qui tient plusieurs hivers, la seconde donne une silhouette complète tout de suite.</p>
+        <h2>Les chaussures : le poste qui décide du confort</h2>
+        <p>À 180 €, les Salomon noires sont dans la fourchette haute du rayon baskets, et c'est cohérent : une paire portée six jours sur sept use sa semelle avant sa mode. La question à se poser n'est pas « streetwear ou running » mais « combien d'heures debout par jour ». Si la réponse dépasse trois heures, la paire à 180 € est un investissement ; si c'est une paire d'appoint pour le week-end, une paire moins chère et une paire de boots feront mieux le travail. Les marques du rayon – Nike, Adidas, New Balance, Vans, Salomon – couvrent ces trois usages.</p>
+        <table class="deal-table">
+            <thead><tr><th>Poste</th><th>Exemple repéré</th><th>Prix affiché</th><th>Arbitrage</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Doudoune, portée tous les jours</td><td>PYRENEX doudoune marron, femme</td><td>530 €</td><td>Le poste principal, à garder plusieurs hivers</td></tr>
+            <tr>
+            <td>Doudoune, budget serré</td><td>MELLOW CLO doudoune verte, homme</td><td>200 €</td><td>Libère 330 € pour le reste de la tenue</td></tr>
+            <tr>
+            <td>Baskets quotidiennes</td><td>SALOMON baskets noires, femme</td><td>180 €</td><td>Justifié si vous marchez plus de trois heures par jour</td></tr>
+            <tr>
+            <td>Jean, pièce de base</td><td>CALVIN KLEIN jean bleu, femme</td><td>150 € → 105 €</td><td>Baisse de prix réelle, à prendre en priorité</td></tr>
+            <tr>
+            <td>Haut, couleur d'accent</td><td>BILLIONAIRE BOYS CLUB top kaki, homme</td><td>150 € → 105 €</td><td>Deuxième pièce en promotion, pas la première</td></tr>
+            <tr>
+            <td>Pull mi-saison</td><td>ADIDAS pull beige, femme</td><td>70 €</td><td>La couche intermédiaire la plus rentable</td></tr>
+            <tr>
+            <td>Cou et tête</td><td>The North Face cache-col, DIME bonnet</td><td>35 € et 50 €</td><td>Le bonnet à 50 € se justifie s'il tient vraiment chaud</td></tr>
+            <tr>
+            <td>Accessoire utile</td><td>YETI gourde bleue</td><td>40 €</td><td>Pas de la mode, mais porté tous les jours</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=b6f2eqESM4qZKw8ADbZFgweKrcz1xc6F2OzLtMstmWNhJ7GvYKfoTtdx29LirvRB7fAdes_b9s2sKsK_a06xFOo9twVQ13JSu4ReHOOw_c_c&new=https%3A%2F%2Fwww.citadium.com%2Ffr%2Ffr" target="_blank" rel="sponsored nofollow noopener">Shop Citadium</a>.</p>
+        <h2>Black Friday : trier avant de cliquer</h2>
+        <p>La période affichée sur le site annonce jusqu'à -40 % sur une sélection, et les remises visibles sur la page d'accueil sont plus modestes : un jean et un top Calvin Klein et Billionaire Boys Club passent de 150 € à 105 €, soit -30 %. Autrement dit, le -40 % concerne une sélection, pas tout le catalogue. La bonne méthode consiste à repérer les pièces à l'avance, à noter leur prix, puis à vérifier le jour J si la remise est réelle : un prix barré n'est une économie que si vous connaissiez le prix d'avant.</p>
+        <h2>Femme et homme : deux entrées, un seul vestiaire</h2>
+        <p>Le site sépare Femme et Homme dès l'accueil, mais les pièces se répondent : la doudoune PYRENEX est classée femme, le cache-col The North Face homme, et les deux se portent ensemble. Si vous achetez pour deux personnes, c'est l'occasion de mutualiser les accessoires – un bonnet, un cache-col, une gourde – et de concentrer le budget sur les pièces extérieures. Les catégories du rayon – chaussures, vestes, sacs, chemises, jeans, polaires – sont les mêmes de chaque côté avec des coupes différentes.</p>
+        <h2>Les marques comme repères de style</h2>
+        <p>Carhartt WIP, Adidas, New Era, Ice Cream, Nike, Salomon, Polo Ralph Lauren, New Balance, Vans, Kangol : cette liste mélange du workwear, du sportswear, du streetwear historique et des casquettes. Elle sert surtout à situer une silhouette. Si vous cherchez du workwear, partez de Carhartt WIP ; du sportswear, d'Adidas ou de Nike ; de la basket technique, de Salomon ; de l'accessoire, de Kangol ou New Era. Choisir la marque avant la pièce est l'erreur la plus fréquente.</p>
+        <h2>Tailles et coupes : la question à régler avant le prix</h2>
+        <p>Une doudoune à 530 € qui ne se ferme pas par-dessus un pull ne vaut rien, et une doudoune à 200 € trop juste ne vaut pas mieux. Avant de comparer les prix, réglez trois points : la longueur (mi-hanche ou mi-cuisse, selon que vous portez surtout un jean ou un survêtement), la place pour la couche intermédiaire, et la couleur par rapport au reste du vestiaire. Les coupes femme et homme ne se lisent pas de la même façon, et la même taille ne correspond pas d'une marque à l'autre – c'est la raison pour laquelle le guide des tailles de chaque fiche produit compte plus que l'étiquette.</p>
+        <h2>Ce qu'il ne faut pas acheter en promo</h2>
+        <p>Trois catégories se retrouvent souvent en promotion et servent rarement : la pièce très habillée achetée pour une soirée, la paire de baskets dans une couleur qui ne va avec rien, et l'accessoire gadget qui ne sort jamais du tiroir. La gourde YETI à 40 € est l'exemple inverse : ce n'est pas de la mode, mais elle sert tous les jours. La règle est simple : une promotion ne crée pas un usage.</p>
+        <ul>
+            <li>Décider d'abord le budget de la pièce extérieure, ensuite le reste.</li>
+            <li>Acheter les pièces en promotion qui font partie des basiques, pas celles qui font envie.</li>
+            <li>Vérifier la remise réelle en comparant avec le prix noté la semaine d'avant.</li>
+            <li>Choisir la basket selon les heures debout, pas selon la couleur.</li>
+            <li>Mutualiser les accessoires quand on achète pour deux.</li>
+            <li>Partir de la pièce, pas de la marque.</li>
+        </ul>
+        <blockquote><p>Un budget streetwear réussi n'est pas une tenue chère : c'est une tenue dont chaque pièce est portée plus de trente fois.</p></blockquote>
+        <h2>La composition la plus efficace</h2>
+        <p>Pour un budget moyen, la combinaison la plus solide reste une doudoune à 200 €, un jean à 105 € en promotion, un pull à 70 € et des baskets à 180 € : environ 555 € pour une tenue complète qui couvre tout l'hiver. Avec la doudoune à 530 €, le même total dépasse 800 €. Si vous hésitez, prenez la version à 200 € et gardez la différence pour une seconde paire de chaussures, plus utile qu'une étiquette sur le col.</p>
+        <div class="cta-box">
+            <p><a class="btn-gold" href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=b6f2eqESM4qZKw8ADbZFgweKrcz1xc6F2OzLtMstmWNhJ7GvYKfoTtdx29LirvRB7fAdes_b9s2sKsK_a06xFOo9twVQ13JSu4ReHOOw_c_c&new=https%3A%2F%2Fwww.citadium.com%2Ffr%2Ffr" target="_blank" rel="sponsored nofollow noopener">Voir la boutique Citadium</a></p>
+        </div>
+        <p>Les prix cités sont ceux affichés sur le site au moment de la consultation et changent avec les sélections, les tailles disponibles et les opérations commerciales. Vérifiez le prix et la disponibilité de la taille avant de valider le panier, sachant que les articles sont réservés un temps limité.</p>
+        <p style="font-size:13px;color:#888;">Citadium 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=b6f2eqESM4qZKw8ADbZFgweKrcz1xc6F2OzLtMstmWNhJ7GvYKfoTtdx29LirvRB7fAdes_b9s2sKsK_a06xFOo9twVQ13JSu4ReHOOw_c_c&new=https%3A%2F%2Fwww.citadium.com%2Ffr%2Ffr" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer>
+    <div class="container">
+        <p><a href="../index.html">LuxCurate Reviews</a> &mdash; Independent reviews of premium lifestyle goods. &copy; 2026</p>
+    </div>
+</footer>
+
+</body>
+</html>

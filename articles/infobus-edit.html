@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>INFOBUS: как выбрать автобус или поезд и не переплатить | LuxCurate Reviews</title>
+    <meta name="description" content="Практический разбор покупки билета на INFOBUS: как сравнивать автобус и поезд, зачем читать отзывы о перевозчиках и что проверить до оплаты.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        :root {
+            --black-deep: #110F17; --black-light: #1A1722; --gold: #D4AF37; --gold-light: #E8CB88;
+            --cream: #F8F5F0; --gray: #77727A; --shadow: 0 8px 24px rgba(0,0,0,0.25);
+            --transition: all 0.35s ease; --radius: 10px;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background: var(--black-deep);
+            color: var(--cream);
+            line-height: 1.8;
+            background-image: radial-gradient(rgba(212,175,55,0.04) 1px, transparent 1px);
+            background-size: 30px 30px;
+        }
+        h1, h2, h3, h4 {
+            font-family: 'Playfair Display', serif;
+            font-weight: 500;
+        }
+        .container {
+            max-width: 1260px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 999;
+            background: rgba(17,15,23,0.92);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(212,175,55,0.12);
+        }
+        .nav-wrap {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 76px;
+        }
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 24px;
+            color: var(--gold);
+            text-decoration: none;
+        }
+        .nav-links a {
+            color: var(--cream);
+            text-decoration: none;
+            margin-left: 32px;
+            font-size: 15px;
+            transition: var(--transition);
+        }
+        .nav-links a:hover {
+            color: var(--gold);
+        }
+        .article-wrap {
+            max-width: 840px;
+            margin: 60px auto;
+        }
+        .breadcrumb {
+            color: var(--gray);
+            font-size: 13px;
+            margin-bottom: 16px;
+        }
+        .breadcrumb a {
+            color: var(--gray);
+            text-decoration: none;
+        }
+        .breadcrumb a:hover {
+            color: var(--gold);
+        }
+        .post-meta {
+            color: var(--gold);
+            font-size: 14px;
+            margin-bottom: 20px;
+            display: flex;
+            gap: 16px;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+        .post-meta .date {
+            color: var(--gray);
+        }
+        .post-hero {
+            width: 100%;
+            border-radius: var(--radius);
+            overflow: hidden;
+            margin-bottom: 40px;
+            position: relative;
+            background: linear-gradient(135deg, #2A2435 0%, #1F1B28 50%, #252030 100%);
+            height: 340px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .post-hero-inner {
+            text-align: center;
+            z-index: 1;
+        }
+        .post-hero-inner .brand-tag {
+            font-size: 13px;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: var(--gold);
+            margin-bottom: 12px;
+            font-family: 'Inter', sans-serif;
+            font-weight: 600;
+        }
+        .post-hero-inner h1 {
+            font-size: 36px;
+            color: #fff;
+            line-height: 1.25;
+            max-width: 620px;
+            margin: 0 auto;
+        }
+        .post-hero::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(ellipse at center, transparent 30%, var(--black-deep) 100%);
+        }
+        .post-body h2 {
+            font-size: 28px;
+            margin: 44px 0 18px;
+            color: var(--gold);
+        }
+        .post-body h3 {
+            font-size: 22px;
+            margin: 32px 0 14px;
+            color: #fff;
+        }
+        .post-body p {
+            color: var(--cream);
+            margin-bottom: 18px;
+            font-size: 16px;
+        }
+        .post-body ul, .post-body ol {
+            margin: 0 0 22px 20px;
+            color: var(--cream);
+        }
+        .post-body li {
+            margin-bottom: 10px;
+        }
+        .post-body li strong, .post-body p strong {
+            color: var(--gold);
+        }
+        .post-body a:not(.btn-gold) {
+            color: var(--gold-light);
+        }
+        .callout {
+            background: rgba(212,175,55,0.08);
+            border-left: 3px solid var(--gold);
+            padding: 22px 26px;
+            margin: 32px 0;
+            border-radius: 0 var(--radius) var(--radius) 0;
+        }
+        .callout p {
+            margin-bottom: 0;
+            color: var(--cream);
+        }
+        .callout strong {
+            color: var(--gold);
+        }
+        .verdict {
+            background: var(--black-light);
+            border: 1px solid rgba(212,175,55,0.2);
+            border-radius: var(--radius);
+            padding: 32px;
+            margin: 40px 0;
+            text-align: center;
+        }
+        .verdict h3 {
+            color: var(--gold);
+            margin-bottom: 12px;
+        }
+        .verdict .score {
+            font-size: 48px;
+            font-weight: 600;
+            background: var(--gold-light);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin: 12px 0;
+        }
+        .verdict p {
+            font-size: 15px;
+        }
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+            margin: 28px 0;
+        }
+        .product-card {
+            background: var(--black-light);
+            border: 1px solid rgba(212,175,55,0.12);
+            border-radius: var(--radius);
+            padding: 22px;
+            transition: var(--transition);
+        }
+        .product-card:hover {
+            border-color: var(--gold);
+            transform: translateY(-4px);
+        }
+        .product-card h4 {
+            color: #fff;
+            font-size: 17px;
+            margin-bottom: 8px;
+        }
+        .product-card .price {
+            color: var(--gold);
+            font-size: 18px;
+            font-weight: 600;
+            margin-bottom: 6px;
+        }
+        .product-card .price .was {
+            color: var(--gray);
+            text-decoration: line-through;
+            font-size: 14px;
+            margin-right: 8px;
+            font-weight: 400;
+        }
+        .product-card .off {
+            display: inline-block;
+            font-size: 11px;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            color: var(--black-deep);
+            background: var(--gold);
+            border-radius: 3px;
+            padding: 2px 8px;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+        .product-card p {
+            color: var(--gray);
+            font-size: 14px;
+        }
+        .product-card a {
+            color: var(--gold);
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 600;
+            display: inline-block;
+            margin-top: 10px;
+        }
+        .product-card a:hover {
+            color: var(--gold-light);
+        }
+        .deal-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 15px;
+            margin: 26px 0;
+        }
+        .deal-table th {
+            text-align: left;
+            font-size: 11px;
+            letter-spacing: 1.4px;
+            text-transform: uppercase;
+            color: var(--gold);
+            border-bottom: 1px solid rgba(212,175,55,0.25);
+            padding: 10px 12px;
+            font-weight: 600;
+        }
+        .deal-table td {
+            padding: 12px;
+            border-bottom: 1px solid rgba(212,175,55,0.1);
+            color: var(--cream);
+        }
+        .deal-table td.num {
+            color: var(--gold);
+            font-weight: 600;
+            white-space: nowrap;
+        }
+        .deal-table td .strike {
+            color: var(--gray);
+            text-decoration: line-through;
+            margin-right: 6px;
+            font-weight: 400;
+        }
+        .section-divider {
+            width: 80px;
+            height: 2px;
+            background: var(--gold-light);
+            margin: 48px auto;
+            border-radius: 2px;
+        }
+        .cta-box {
+            background: linear-gradient(135deg, #241E2E, #1A1722);
+            border: 1px solid rgba(212,175,55,0.25);
+            border-radius: var(--radius);
+            padding: 34px;
+            text-align: center;
+            margin: 40px 0;
+        }
+        .cta-box h3 {
+            color: #fff;
+            margin-bottom: 10px;
+            font-size: 24px;
+        }
+        .cta-box p {
+            color: var(--gray);
+            font-size: 15px;
+            margin-bottom: 22px;
+        }
+        .btn-gold {
+            display: inline-block;
+            background: var(--gold);
+            color: var(--black-deep);
+            padding: 14px 34px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 14px;
+            letter-spacing: 0.6px;
+            transition: var(--transition);
+        }
+        .btn-gold:hover {
+            background: var(--gold-light);
+            transform: translateY(-2px);
+            box-shadow: var(--shadow);
+        }
+        footer {
+            border-top: 1px solid rgba(212,175,55,0.12);
+            padding: 48px 0;
+            text-align: center;
+            color: var(--gray);
+            font-size: 14px;
+        }
+        footer a {
+            color: var(--gold);
+            text-decoration: none;
+        }
+        @media(max-width: 768px) {
+            .product-grid { grid-template-columns: 1fr; }
+            .post-hero-inner h1 { font-size: 26px; }
+            .post-hero { height: 300px; padding: 0 22px; }
+            .deal-table { font-size: 13px; }
+            .deal-table th, .deal-table td { padding: 8px 6px; }
+            .verdict, .cta-box { padding: 24px 20px; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">LuxCurate</a>
+        <nav class="nav-links">
+            <a href="../index.html#featured">Reviews</a>
+            <a href="../index.html#categories">Categories</a>
+            <a href="../index.html#subscribe">Subscribe</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="breadcrumb"><a href="../index.html">Home</a> &mdash; <a href="../index.html#featured">Travel</a> &mdash; Infobus</div>
+
+    <div class="post-hero">
+        <div class="post-hero-inner">
+            <div class="brand-tag">Infobus</div>
+            <h1>INFOBUS: как выбрать автобус или поезд и не переплатить</h1>
+        </div>
+    </div>
+
+    <div class="post-meta">
+        <span class="rating">&#9733;&#9733;&#9733;&#9733;&#9734;</span>
+        <span class="cat">Travel</span>
+        <span class="date">June 22, 2026 &middot; 7 min read</span>
+    </div>
+
+    <div class="post-body">
+        <p>Билет на автобус покупают за минуту, а едут по нему шесть часов, и всё, что случится в эти шесть часов, решается в момент выбора рейса. INFOBUS продаёт билеты на автобус и поезд, и его главная страница собрана вокруг покупки: как купить билет, преимущества сервиса, мобильное приложение, отзывы пассажиров о перевозчиках. Читать её стоит не как витрину, а как чек-лист: направление, вид транспорта, время, перевозчик, точка отправления.</p>
+        <h2>Сначала вид транспорта, потом дата</h2>
+        <p>Один и тот же маршрут может быть автобусным и железнодорожным, и это не взаимозаменяемые варианты. Автобус идёт по дороге и зависит от трафика, погоды и очереди на границе. Поезд идёт по расписанию и почти не зависит от пробок, но точек отправления у него меньше. Поэтому порядок такой: сначала поймите, откуда вы физически можете уехать, затем выберите вид транспорта, и только потом смотрите время.</p>
+        <p>Обратная последовательность — сначала дата, потом всё остальное — обычно заканчивается покупкой дешёвого рейса из точки, до которой ещё нужно добраться. Дорогу до автовокзала почти никогда не считают в сравнении, а она часто съедает всю разницу в цене билета.</p>
+        <h2>Порядок покупки, который экономит время</h2>
+        <p>Форма поиска спрашивает дату и направление, но решений в ней больше, чем полей. Билет покупается в один клик, а переносится и возвращается по правилам перевозчика, поэтому проверять условия нужно до оплаты, а не после. Порядок ниже — это порядок проверок, а не порядок полей в форме.</p>
+        <ul>
+            <li>Сверьте время в пути, а не время отправления: рейс на два часа позже может приехать раньше, если у него нет пересадки.</li>
+            <li>Найдите точный адрес отправления и посмотрите, как до него добраться утром — автовокзалы часто стоят на окраине.</li>
+            <li>Прочитайте, что входит в багаж, и сколько стоит место сверх нормы: доплата на месте обычно дороже, чем при покупке.</li>
+            <li>Уточните условия возврата и обмена до оплаты: они зависят от перевозчика, а не от сервиса.</li>
+            <li>Проверьте, нужен ли документ при посадке и в каком виде показывать билет — на экране телефона или распечатанным.</li>
+        </ul>
+        <h2>Как читать результаты поиска</h2>
+        <p>Список рейсов на длинном направлении выглядит однообразно: одинаковые города, одинаковые даты, разные цены. Различаются они тремя вещами, которые стоит смотреть по очереди. Время в пути — первое: рейс с пересадкой может стоить дешевле, но прибавить два часа. Точка отправления — второе: два рейса из одного города могут уходить с разных концов города. Перевозчик — третье, и именно его чаще всего не смотрят.</p>
+        <p>Есть и четвёртая переменная, которую замечают уже в дороге: количество остановок. Рейс с пятью остановками на трассе идёт не медленнее, но каждая остановка — это шанс опоздать на десять минут. Если вы едете на встречу или на самолёт, выбирайте вариант с меньшим числом остановок, даже если он стоит немного дороже.</p>
+        <h2>Перевозчик важнее расписания</h2>
+        <p>На одном и том же маршруте в одно и то же время едут разные перевозчики, и разница между ними не в цене билета, а в том, как проходит поездка: состояние салона, остановки в дороге, поведение водителя при задержке. Расписание вы получите в любом случае, а вот качество рейса — нет.</p>
+        <p>Именно для этого на сайте есть раздел с отзывами пассажиров о перевозчиках. Читать его стоит не по средней оценке, а по повторяющимся жалобам: если у компании в трёх отзывах подряд упоминают опоздание на границе, это уже не случайность. И наоборот, редкие восторженные отзывы без деталей говорят меньше, чем один спокойный отзыв с описанием маршрута.</p>
+        <h2>Что проверить перед оплатой</h2>
+        <table class="deal-table">
+            <thead><tr><th>Пункт</th><th>Почему это важно</th><th>Как проверить</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Точка отправления</td><td>Автовокзал и остановка у метро — разные вещи, и ошибка стоит пропущенного рейса</td><td>Сверьте адрес в карточке рейса с картой, а не с названием города</td></tr>
+            <tr>
+            <td>Время в пути</td><td>Отправление и прибытие считаются по разным часовым поясам на международных рейсах</td><td>Смотрите на длительность рейса, а не только на часы отправления</td></tr>
+            <tr>
+            <td>Пересадки</td><td>Одна пересадка добавляет риск опоздания на второй рейс</td><td>Ищите прямые варианты и отдельно смотрите рейсы с пересадкой</td></tr>
+            <tr>
+            <td>Багаж</td><td>Норма и доплата за место различаются у перевозчиков</td><td>Читайте условия тарифа до оплаты, а не на посадке</td></tr>
+            <tr>
+            <td>Возврат</td><td>Правила принадлежат перевозчику, а не сайту</td><td>Откройте условия тарифа и сохраните их до поездки</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=89a9GSOgcc_bWzx_atM6M705Zq2el1uxFQYjZWqDJuO_amQ9uqlCdisAwPxJt71CZ3CUEkIuKiBaBxFLZn2ybN_atMPsqb3HjjUK9fNtTg_c_c&new=https%3A%2F%2Finfobus.by%2F" target="_blank" rel="sponsored nofollow noopener">Shop Infobus</a>.</p>
+        <h2>Приложение и веб-версия</h2>
+        <p>Мобильное приложение INFOBUS.BY вынесено на главную отдельным блоком, и это подсказка о том, для кого сделан сервис. Приложение удобно тем, кто ездит по одному и тому же маршруту регулярно: билет и история поездок остаются под рукой, а покупка повторного рейса занимает меньше времени, чем поиск с нуля.</p>
+        <p>Для разовой поездки в незнакомое место веб-версия полезнее: на большом экране проще сравнить несколько рейсов, прочитать отзывы и разобраться в условиях тарифа. На телефоне люди чаще выбирают первый подходящий вариант — а на длинном маршруте первый вариант редко лучший.</p>
+        <h2>«Дешевле» — это не всегда другой рейс</h2>
+        <p>На сайте есть раздел о том, как путешествовать дешевле, и логика экономии здесь обычная для транспорта: гибкая дата, раннее бронирование, отказ от пятничного вечера и воскресного возвращения. Но у билета на автобус есть особенность, которой нет у авиабилета: цена почти не зависит от того, насколько заранее вы купили место, зато сильно зависит от времени суток и дня недели.</p>
+        <p>Поэтому сравнение стоит строить вокруг двух вопросов. Первый: могу ли я сдвинуть поездку на день вперёд или назад. Второй: готов ли я ехать ночью, чтобы не платить за лишнюю ночь в городе. Если оба ответа «нет», дешёвый вариант, скорее всего, окажется дороже по сумме расходов — просто эта разница не видна в строке с ценой билета.</p>
+        <h2>Если планы изменились</h2>
+        <p>Самая частая ошибка при покупке — считать билет возвратным по умолчанию. Условия возврата и обмена зависят от тарифа перевозчика, поэтому перед оплатой откройте их и сохраните: скриншот или письмо с подтверждением пригодится, если рейс перенесут. И держите в запасе запас времени на пересадку — не полчаса, а хотя бы час, если едете с пересадкой или пересекаете границу.</p>
+        <p>Обратный билет стоит покупать сразу, если дата возвращения уже известна: на многих направлениях утренние рейсы разбирают раньше, а вечерние остаются свободными до последнего дня. Но если дата плавающая, покупайте только туда. Билет «туда и обратно» на неизвестную дату — это не экономия, а ещё одна задача, которую придётся решать через обмен.</p>
+        <blockquote><p>Вы выбираете не билет, а шесть часов своей жизни. Относитесь к выбору соответственно.</p></blockquote>
+        <h2>Коротко</h2>
+        <p>Определите точку отправления, сравните автобус и поезд по времени в пути, прочитайте отзывы о перевозчике и только потом платите. Условия багажа и возврата проверяйте до покупки: они принадлежат перевозчику, а не сервису. Цены и наличие мест указаны в карточке рейса, поэтому финальную сумму сверяйте на странице перед оплатой.</p>
+        <div class="cta-box">
+            <p><a class="btn-gold" href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=89a9GSOgcc_bWzx_atM6M705Zq2el1uxFQYjZWqDJuO_amQ9uqlCdisAwPxJt71CZ3CUEkIuKiBaBxFLZn2ybN_atMPsqb3HjjUK9fNtTg_c_c&new=https%3A%2F%2Finfobus.by%2F" target="_blank" rel="sponsored nofollow noopener">Перейти в INFOBUS</a></p>
+        </div>
+        <p>Названия разделов, функции и условия, упомянутые выше, взяты со страниц сервиса. Расписания, тарифы и правила перевозчиков меняются, поэтому проверяйте актуальные данные в карточке рейса перед покупкой.</p>
+        <p style="font-size:13px;color:#888;">Infobus 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=89a9GSOgcc_bWzx_atM6M705Zq2el1uxFQYjZWqDJuO_amQ9uqlCdisAwPxJt71CZ3CUEkIuKiBaBxFLZn2ybN_atMPsqb3HjjUK9fNtTg_c_c&new=https%3A%2F%2Finfobus.by%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer>
+    <div class="container">
+        <p><a href="../index.html">LuxCurate Reviews</a> &mdash; Independent reviews of premium lifestyle goods. &copy; 2026</p>
+    </div>
+</footer>
+
+</body>
+</html>

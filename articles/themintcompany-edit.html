@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Mint Company: comprar moda y sneakers sin fallar la talla | LuxCurate Reviews</title>
+    <meta name="description" content="Mujer, hombre y sneakers, con precios de 99,90 a 450 euros y tiendas físicas: cómo usar la tienda para acertar la talla antes de pedir.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        :root {
+            --black-deep: #110F17; --black-light: #1A1722; --gold: #D4AF37; --gold-light: #E8CB88;
+            --cream: #F8F5F0; --gray: #77727A; --shadow: 0 8px 24px rgba(0,0,0,0.25);
+            --transition: all 0.35s ease; --radius: 10px;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background: var(--black-deep);
+            color: var(--cream);
+            line-height: 1.8;
+            background-image: radial-gradient(rgba(212,175,55,0.04) 1px, transparent 1px);
+            background-size: 30px 30px;
+        }
+        h1, h2, h3, h4 {
+            font-family: 'Playfair Display', serif;
+            font-weight: 500;
+        }
+        .container {
+            max-width: 1260px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 999;
+            background: rgba(17,15,23,0.92);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(212,175,55,0.12);
+        }
+        .nav-wrap {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 76px;
+        }
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 24px;
+            color: var(--gold);
+            text-decoration: none;
+        }
+        .nav-links a {
+            color: var(--cream);
+            text-decoration: none;
+            margin-left: 32px;
+            font-size: 15px;
+            transition: var(--transition);
+        }
+        .nav-links a:hover {
+            color: var(--gold);
+        }
+        .article-wrap {
+            max-width: 840px;
+            margin: 60px auto;
+        }
+        .breadcrumb {
+            color: var(--gray);
+            font-size: 13px;
+            margin-bottom: 16px;
+        }
+        .breadcrumb a {
+            color: var(--gray);
+            text-decoration: none;
+        }
+        .breadcrumb a:hover {
+            color: var(--gold);
+        }
+        .post-meta {
+            color: var(--gold);
+            font-size: 14px;
+            margin-bottom: 20px;
+            display: flex;
+            gap: 16px;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+        .post-meta .date {
+            color: var(--gray);
+        }
+        .post-hero {
+            width: 100%;
+            border-radius: var(--radius);
+            overflow: hidden;
+            margin-bottom: 40px;
+            position: relative;
+            background: linear-gradient(135deg, #2A2435 0%, #1F1B28 50%, #252030 100%);
+            height: 340px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .post-hero-inner {
+            text-align: center;
+            z-index: 1;
+        }
+        .post-hero-inner .brand-tag {
+            font-size: 13px;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: var(--gold);
+            margin-bottom: 12px;
+            font-family: 'Inter', sans-serif;
+            font-weight: 600;
+        }
+        .post-hero-inner h1 {
+            font-size: 36px;
+            color: #fff;
+            line-height: 1.25;
+            max-width: 620px;
+            margin: 0 auto;
+        }
+        .post-hero::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(ellipse at center, transparent 30%, var(--black-deep) 100%);
+        }
+        .post-body h2 {
+            font-size: 28px;
+            margin: 44px 0 18px;
+            color: var(--gold);
+        }
+        .post-body h3 {
+            font-size: 22px;
+            margin: 32px 0 14px;
+            color: #fff;
+        }
+        .post-body p {
+            color: var(--cream);
+            margin-bottom: 18px;
+            font-size: 16px;
+        }
+        .post-body ul, .post-body ol {
+            margin: 0 0 22px 20px;
+            color: var(--cream);
+        }
+        .post-body li {
+            margin-bottom: 10px;
+        }
+        .post-body li strong, .post-body p strong {
+            color: var(--gold);
+        }
+        .post-body a:not(.btn-gold) {
+            color: var(--gold-light);
+        }
+        .callout {
+            background: rgba(212,175,55,0.08);
+            border-left: 3px solid var(--gold);
+            padding: 22px 26px;
+            margin: 32px 0;
+            border-radius: 0 var(--radius) var(--radius) 0;
+        }
+        .callout p {
+            margin-bottom: 0;
+            color: var(--cream);
+        }
+        .callout strong {
+            color: var(--gold);
+        }
+        .verdict {
+            background: var(--black-light);
+            border: 1px solid rgba(212,175,55,0.2);
+            border-radius: var(--radius);
+            padding: 32px;
+            margin: 40px 0;
+            text-align: center;
+        }
+        .verdict h3 {
+            color: var(--gold);
+            margin-bottom: 12px;
+        }
+        .verdict .score {
+            font-size: 48px;
+            font-weight: 600;
+            background: var(--gold-light);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin: 12px 0;
+        }
+        .verdict p {
+            font-size: 15px;
+        }
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+            margin: 28px 0;
+        }
+        .product-card {
+            background: var(--black-light);
+            border: 1px solid rgba(212,175,55,0.12);
+            border-radius: var(--radius);
+            padding: 22px;
+            transition: var(--transition);
+        }
+        .product-card:hover {
+            border-color: var(--gold);
+            transform: translateY(-4px);
+        }
+        .product-card h4 {
+            color: #fff;
+            font-size: 17px;
+            margin-bottom: 8px;
+        }
+        .product-card .price {
+            color: var(--gold);
+            font-size: 18px;
+            font-weight: 600;
+            margin-bottom: 6px;
+        }
+        .product-card .price .was {
+            color: var(--gray);
+            text-decoration: line-through;
+            font-size: 14px;
+            margin-right: 8px;
+            font-weight: 400;
+        }
+        .product-card .off {
+            display: inline-block;
+            font-size: 11px;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            color: var(--black-deep);
+            background: var(--gold);
+            border-radius: 3px;
+            padding: 2px 8px;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+        .product-card p {
+            color: var(--gray);
+            font-size: 14px;
+        }
+        .product-card a {
+            color: var(--gold);
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 600;
+            display: inline-block;
+            margin-top: 10px;
+        }
+        .product-card a:hover {
+            color: var(--gold-light);
+        }
+        .deal-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 15px;
+            margin: 26px 0;
+        }
+        .deal-table th {
+            text-align: left;
+            font-size: 11px;
+            letter-spacing: 1.4px;
+            text-transform: uppercase;
+            color: var(--gold);
+            border-bottom: 1px solid rgba(212,175,55,0.25);
+            padding: 10px 12px;
+            font-weight: 600;
+        }
+        .deal-table td {
+            padding: 12px;
+            border-bottom: 1px solid rgba(212,175,55,0.1);
+            color: var(--cream);
+        }
+        .deal-table td.num {
+            color: var(--gold);
+            font-weight: 600;
+            white-space: nowrap;
+        }
+        .deal-table td .strike {
+            color: var(--gray);
+            text-decoration: line-through;
+            margin-right: 6px;
+            font-weight: 400;
+        }
+        .section-divider {
+            width: 80px;
+            height: 2px;
+            background: var(--gold-light);
+            margin: 48px auto;
+            border-radius: 2px;
+        }
+        .cta-box {
+            background: linear-gradient(135deg, #241E2E, #1A1722);
+            border: 1px solid rgba(212,175,55,0.25);
+            border-radius: var(--radius);
+            padding: 34px;
+            text-align: center;
+            margin: 40px 0;
+        }
+        .cta-box h3 {
+            color: #fff;
+            margin-bottom: 10px;
+            font-size: 24px;
+        }
+        .cta-box p {
+            color: var(--gray);
+            font-size: 15px;
+            margin-bottom: 22px;
+        }
+        .btn-gold {
+            display: inline-block;
+            background: var(--gold);
+            color: var(--black-deep);
+            padding: 14px 34px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 14px;
+            letter-spacing: 0.6px;
+            transition: var(--transition);
+        }
+        .btn-gold:hover {
+            background: var(--gold-light);
+            transform: translateY(-2px);
+            box-shadow: var(--shadow);
+        }
+        footer {
+            border-top: 1px solid rgba(212,175,55,0.12);
+            padding: 48px 0;
+            text-align: center;
+            color: var(--gray);
+            font-size: 14px;
+        }
+        footer a {
+            color: var(--gold);
+            text-decoration: none;
+        }
+        @media(max-width: 768px) {
+            .product-grid { grid-template-columns: 1fr; }
+            .post-hero-inner h1 { font-size: 26px; }
+            .post-hero { height: 300px; padding: 0 22px; }
+            .deal-table { font-size: 13px; }
+            .deal-table th, .deal-table td { padding: 8px 6px; }
+            .verdict, .cta-box { padding: 24px 20px; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">LuxCurate</a>
+        <nav class="nav-links">
+            <a href="../index.html#featured">Reviews</a>
+            <a href="../index.html#categories">Categories</a>
+            <a href="../index.html#subscribe">Subscribe</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="breadcrumb"><a href="../index.html">Home</a> &mdash; <a href="../index.html#featured">Lifestyle</a> &mdash; Themintcompany</div>
+
+    <div class="post-hero">
+        <div class="post-hero-inner">
+            <div class="brand-tag">Themintcompany</div>
+            <h1>The Mint Company: comprar moda y sneakers sin fallar la talla</h1>
+        </div>
+    </div>
+
+    <div class="post-meta">
+        <span class="rating">&#9733;&#9733;&#9733;&#9733;&#9734;</span>
+        <span class="cat">Lifestyle</span>
+        <span class="date">May 29, 2026 &middot; 7 min read</span>
+    </div>
+
+    <div class="post-body">
+        <p>The Mint Company no es una marca, es una tienda multimarca, y eso cambia la primera regla de compra: la talla que usas no existe, existen las tallas de cada marca que la tienda distribuye. En una misma cesta puedes tener una sudadera que talla grande, unos vaqueros que tallan justo y unas sneakers que tallan pequeño. Antes de pedir, averigua qué marcas hay y qué talla usas en cada una. Si ya has comprado alguna de esas marcas antes, ese dato vale más que cualquier tabla genérica de conversión.</p>
+        <h2>Tres puertas: mujer, hombre y sneakers</h2>
+        <p>La web se ordena en <strong>Women</strong>, <strong>Man</strong> y una sección propia de <strong>Sneakers</strong>. Que el calzado deportivo tenga entrada independiente dice mucho de dónde está el volumen de la tienda: es la categoría que más gente busca y la que más devoluciones genera. Si tu compra mezcla ropa y calzado, hazlo en dos pasos: primero resuelve la talla del calzado, porque es la que menos margen de ajuste tiene, y después la ropa, que admite más tolerancia.</p>
+        <table class="deal-table">
+            <thead><tr><th>Decisión</th><th>Qué comprobar</th><th>Por qué importa</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Talla de calzado</td><td>Talla de la marca, no la tuya habitual</td><td>Cada marca calza distinto</td></tr>
+            <tr>
+            <td>Talla de ropa</td><td>Medidas de la ficha, contorno de pecho y cadera</td><td>La etiqueta engaña entre marcas</td></tr>
+            <tr>
+            <td>Modelo</td><td>Si la ficha indica talla grande o pequeña</td><td>Ahorra una devolución</td></tr>
+            <tr>
+            <td>Precio</td><td>Tramo en el que estás comprando</td><td>De 99,90 a 450 euros hay mucha diferencia</td></tr>
+            <tr>
+            <td>Tienda física</td><td>Si el modelo está expuesto</td><td>Probar resuelve la duda en cinco minutos</td></tr>
+            <tr>
+            <td>Devolución</td><td>Plazo y condiciones</td><td>Decide cuánto puedes arriesgar</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=c7b3TLHa6bbku4Q61_bdZYGtyLVUrYOMgPF_aMflrN2cCRGzDf0Btcf6xpI7gnwkglv0pNMz1jVLSTF_abqYFbI5mdmFu1EIfgUB9DjAQ_c_c&new=https%3A%2F%2Fwww.themintcompany.com%2Fes%2F" target="_blank" rel="sponsored nofollow noopener">Shop Themintcompany</a>.</p>
+        <h2>Las sneakers se compran con el pie medido</h2>
+        <p>Para el calzado, mide el pie en centímetros y compara con la tabla de la marca concreta. Dos tallas nominales iguales pueden diferir medio número real, y en Sneakers la diferencia se nota al caminar, no al probar de pie. Si estás entre dos tallas, elige la mayor solo si vas a usar calcetín grueso; si no, la menor. Y revisa la forma de la horma: una puntera redonda perdona más que una afilada cuando el pie es ancho.</p>
+        <h2>El precio de la web abarca tramos muy distintos</h2>
+        <p>Los precios que aparecen en la página van de <strong>99,90 €</strong> a <strong>450 €</strong>, con piezas alrededor de <strong>160 €</strong>, <strong>220 €</strong>, <strong>285 €</strong> y <strong>340 €</strong>. Esa amplitud significa que la tienda no compite por precio, compite por selección. Por eso el orden correcto es: decide qué prenda necesitas, mira qué marcas la tienen, y solo entonces compara precios. Empezar por el precio en una multimarca te lleva a comprar la prenda que está rebajada, no la que te falta.</p>
+        <h2>La tienda física es la ventaja real</h2>
+        <p>La página se titula <strong>Visit our stores</strong>, y ahí está la información más útil de todo el sitio. Si tienes una tienda cerca, ve a probar la marca que te interesa y luego compra con la talla confirmada. Si no la tienes, escribe o llama y pregunta por las medidas reales del modelo: una tienda multimarca suele responder con datos concretos porque vive de la venta asistida. Ese correo cuesta dos minutos y evita una devolución de una semana.</p>
+        <h2>La newsletter no es un descuento permanente</h2>
+        <p>El formulario de suscripción promete novedades, ofertas exclusivas e inspiración. Trátalo como un canal de avisos, no como un cupón que vayas a tener siempre: las ofertas llegan cuando llegan, y las novedades suelen entrar a precio completo. Si te suscribes esperando un descuento inmediato, probablemente te decepcione. Si te suscribes porque quieres enterarte de cuándo entran rebajas o nuevas marcas, tiene sentido. Decide cuál de las dos cosas buscas antes de dar tu correo.</p>
+        <h2>La ficha de producto: qué mirar y en qué orden</h2>
+        <p>Una ficha útil responde a cuatro preguntas antes de que mires la foto: composición, medidas, talla recomendada y cuidados. Si falta alguna, pídela. La composición te dice si la prenda va a dar de sí o a encoger; las medidas te dicen si la talla nominal sirve; los cuidados te dicen si el precio real incluye tintorería. En calzado, añade la horma y el tipo de suela, porque son los dos datos que explican por qué dos personas con el mismo número no usan la misma talla.</p>
+        <h2>Cómo se construye un fondo de armario aquí</h2>
+        <p>En una multimarca conviene comprar pocas piezas y muy pensadas, porque el riesgo de talla es mayor y el precio medio también. La secuencia que funciona: una prenda base que ya sabes que usas, una pieza de temporada que combine con lo que tienes, y las sneakers al final, cuando ya has confirmado la talla. Si compras tres piezas nuevas a la vez, prueba todas el mismo día y decide rápido, porque el plazo de devolución corre desde la entrega, no desde que te las pruebes.</p>
+        <h2>Errores que cuestan una devolución</h2>
+        <ul>
+            <li>Comprar tu talla habitual en una marca que nunca has usado.</li>
+            <li>Elegir sneakers por la talla nominal y no por centímetros de pie.</li>
+            <li>Empezar la búsqueda por el precio y no por la prenda que necesitas.</li>
+            <li>Ignorar que hay tienda física y comprar a ciegas.</li>
+            <li>Dejar la prueba para el último día del plazo de devolución.</li>
+            <li>Suponer que la newsletter incluye un descuento inmediato.</li>
+        </ul>
+        <blockquote><p>En una multimarca la talla no es tuya, es de la marca: comprobar cuál es antes de pedir es el único paso que no se puede saltar.</p></blockquote>
+        <h2>Antes de pagar, tres comprobaciones</h2>
+        <p>Primero, que la talla elegida sea la de esa marca y no la tuya de siempre. Segundo, que el precio del carrito coincida con el de la ficha, porque en multimarca hay referencias que no entran en la misma promoción. Tercero, que sepas cuántos días tienes para devolver y quién paga el envío de vuelta. Con esas tres respuestas claras, la compra deja de ser una apuesta. Los precios y la disponibilidad cambian con las campañas, así que el total del carrito es el dato que manda.</p>
+        <div class="cta-box">
+            <p><a class="btn-gold" href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=c7b3TLHa6bbku4Q61_bdZYGtyLVUrYOMgPF_aMflrN2cCRGzDf0Btcf6xpI7gnwkglv0pNMz1jVLSTF_abqYFbI5mdmFu1EIfgUB9DjAQ_c_c&new=https%3A%2F%2Fwww.themintcompany.com%2Fes%2F" target="_blank" rel="sponsored nofollow noopener">Ver la tienda The Mint Company</a></p>
+        </div>
+        <p>En resumen: resuelve primero la talla del calzado, compra por prenda y no por precio, usa la tienda física o pregunta las medidas por escrito, y lee el plazo de devolución antes de confirmar. La selección cambia cada temporada, así que la ficha del día de la compra es la que vale.</p>
+        <p style="font-size:13px;color:#888;">Themintcompany 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=c7b3TLHa6bbku4Q61_bdZYGtyLVUrYOMgPF_aMflrN2cCRGzDf0Btcf6xpI7gnwkglv0pNMz1jVLSTF_abqYFbI5mdmFu1EIfgUB9DjAQ_c_c&new=https%3A%2F%2Fwww.themintcompany.com%2Fes%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer>
+    <div class="container">
+        <p><a href="../index.html">LuxCurate Reviews</a> &mdash; Independent reviews of premium lifestyle goods. &copy; 2026</p>
+    </div>
+</footer>
+
+</body>
+</html>

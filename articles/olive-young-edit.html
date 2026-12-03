@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Olive Young Global: The Order to Buy Sets and Singles | LuxCurate Reviews</title>
+    <meta name="description" content="Olive Young Global sells routines as much as products. A step-by-step buying order by skin type, with the sets worth the upgrade and prices seen on the page.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        :root {
+            --black-deep: #110F17; --black-light: #1A1722; --gold: #D4AF37; --gold-light: #E8CB88;
+            --cream: #F8F5F0; --gray: #77727A; --shadow: 0 8px 24px rgba(0,0,0,0.25);
+            --transition: all 0.35s ease; --radius: 10px;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background: var(--black-deep);
+            color: var(--cream);
+            line-height: 1.8;
+            background-image: radial-gradient(rgba(212,175,55,0.04) 1px, transparent 1px);
+            background-size: 30px 30px;
+        }
+        h1, h2, h3, h4 {
+            font-family: 'Playfair Display', serif;
+            font-weight: 500;
+        }
+        .container {
+            max-width: 1260px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 999;
+            background: rgba(17,15,23,0.92);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(212,175,55,0.12);
+        }
+        .nav-wrap {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 76px;
+        }
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 24px;
+            color: var(--gold);
+            text-decoration: none;
+        }
+        .nav-links a {
+            color: var(--cream);
+            text-decoration: none;
+            margin-left: 32px;
+            font-size: 15px;
+            transition: var(--transition);
+        }
+        .nav-links a:hover {
+            color: var(--gold);
+        }
+        .article-wrap {
+            max-width: 840px;
+            margin: 60px auto;
+        }
+        .breadcrumb {
+            color: var(--gray);
+            font-size: 13px;
+            margin-bottom: 16px;
+        }
+        .breadcrumb a {
+            color: var(--gray);
+            text-decoration: none;
+        }
+        .breadcrumb a:hover {
+            color: var(--gold);
+        }
+        .post-meta {
+            color: var(--gold);
+            font-size: 14px;
+            margin-bottom: 20px;
+            display: flex;
+            gap: 16px;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+        .post-meta .date {
+            color: var(--gray);
+        }
+        .post-hero {
+            width: 100%;
+            border-radius: var(--radius);
+            overflow: hidden;
+            margin-bottom: 40px;
+            position: relative;
+            background: linear-gradient(135deg, #2A2435 0%, #1F1B28 50%, #252030 100%);
+            height: 340px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .post-hero-inner {
+            text-align: center;
+            z-index: 1;
+        }
+        .post-hero-inner .brand-tag {
+            font-size: 13px;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: var(--gold);
+            margin-bottom: 12px;
+            font-family: 'Inter', sans-serif;
+            font-weight: 600;
+        }
+        .post-hero-inner h1 {
+            font-size: 36px;
+            color: #fff;
+            line-height: 1.25;
+            max-width: 620px;
+            margin: 0 auto;
+        }
+        .post-hero::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(ellipse at center, transparent 30%, var(--black-deep) 100%);
+        }
+        .post-body h2 {
+            font-size: 28px;
+            margin: 44px 0 18px;
+            color: var(--gold);
+        }
+        .post-body h3 {
+            font-size: 22px;
+            margin: 32px 0 14px;
+            color: #fff;
+        }
+        .post-body p {
+            color: var(--cream);
+            margin-bottom: 18px;
+            font-size: 16px;
+        }
+        .post-body ul, .post-body ol {
+            margin: 0 0 22px 20px;
+            color: var(--cream);
+        }
+        .post-body li {
+            margin-bottom: 10px;
+        }
+        .post-body li strong, .post-body p strong {
+            color: var(--gold);
+        }
+        .post-body a:not(.btn-gold) {
+            color: var(--gold-light);
+        }
+        .callout {
+            background: rgba(212,175,55,0.08);
+            border-left: 3px solid var(--gold);
+            padding: 22px 26px;
+            margin: 32px 0;
+            border-radius: 0 var(--radius) var(--radius) 0;
+        }
+        .callout p {
+            margin-bottom: 0;
+            color: var(--cream);
+        }
+        .callout strong {
+            color: var(--gold);
+        }
+        .verdict {
+            background: var(--black-light);
+            border: 1px solid rgba(212,175,55,0.2);
+            border-radius: var(--radius);
+            padding: 32px;
+            margin: 40px 0;
+            text-align: center;
+        }
+        .verdict h3 {
+            color: var(--gold);
+            margin-bottom: 12px;
+        }
+        .verdict .score {
+            font-size: 48px;
+            font-weight: 600;
+            background: var(--gold-light);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin: 12px 0;
+        }
+        .verdict p {
+            font-size: 15px;
+        }
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+            margin: 28px 0;
+        }
+        .product-card {
+            background: var(--black-light);
+            border: 1px solid rgba(212,175,55,0.12);
+            border-radius: var(--radius);
+            padding: 22px;
+            transition: var(--transition);
+        }
+        .product-card:hover {
+            border-color: var(--gold);
+            transform: translateY(-4px);
+        }
+        .product-card h4 {
+            color: #fff;
+            font-size: 17px;
+            margin-bottom: 8px;
+        }
+        .product-card .price {
+            color: var(--gold);
+            font-size: 18px;
+            font-weight: 600;
+            margin-bottom: 6px;
+        }
+        .product-card .price .was {
+            color: var(--gray);
+            text-decoration: line-through;
+            font-size: 14px;
+            margin-right: 8px;
+            font-weight: 400;
+        }
+        .product-card .off {
+            display: inline-block;
+            font-size: 11px;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            color: var(--black-deep);
+            background: var(--gold);
+            border-radius: 3px;
+            padding: 2px 8px;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+        .product-card p {
+            color: var(--gray);
+            font-size: 14px;
+        }
+        .product-card a {
+            color: var(--gold);
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 600;
+            display: inline-block;
+            margin-top: 10px;
+        }
+        .product-card a:hover {
+            color: var(--gold-light);
+        }
+        .deal-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 15px;
+            margin: 26px 0;
+        }
+        .deal-table th {
+            text-align: left;
+            font-size: 11px;
+            letter-spacing: 1.4px;
+            text-transform: uppercase;
+            color: var(--gold);
+            border-bottom: 1px solid rgba(212,175,55,0.25);
+            padding: 10px 12px;
+            font-weight: 600;
+        }
+        .deal-table td {
+            padding: 12px;
+            border-bottom: 1px solid rgba(212,175,55,0.1);
+            color: var(--cream);
+        }
+        .deal-table td.num {
+            color: var(--gold);
+            font-weight: 600;
+            white-space: nowrap;
+        }
+        .deal-table td .strike {
+            color: var(--gray);
+            text-decoration: line-through;
+            margin-right: 6px;
+            font-weight: 400;
+        }
+        .section-divider {
+            width: 80px;
+            height: 2px;
+            background: var(--gold-light);
+            margin: 48px auto;
+            border-radius: 2px;
+        }
+        .cta-box {
+            background: linear-gradient(135deg, #241E2E, #1A1722);
+            border: 1px solid rgba(212,175,55,0.25);
+            border-radius: var(--radius);
+            padding: 34px;
+            text-align: center;
+            margin: 40px 0;
+        }
+        .cta-box h3 {
+            color: #fff;
+            margin-bottom: 10px;
+            font-size: 24px;
+        }
+        .cta-box p {
+            color: var(--gray);
+            font-size: 15px;
+            margin-bottom: 22px;
+        }
+        .btn-gold {
+            display: inline-block;
+            background: var(--gold);
+            color: var(--black-deep);
+            padding: 14px 34px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 14px;
+            letter-spacing: 0.6px;
+            transition: var(--transition);
+        }
+        .btn-gold:hover {
+            background: var(--gold-light);
+            transform: translateY(-2px);
+            box-shadow: var(--shadow);
+        }
+        footer {
+            border-top: 1px solid rgba(212,175,55,0.12);
+            padding: 48px 0;
+            text-align: center;
+            color: var(--gray);
+            font-size: 14px;
+        }
+        footer a {
+            color: var(--gold);
+            text-decoration: none;
+        }
+        @media(max-width: 768px) {
+            .product-grid { grid-template-columns: 1fr; }
+            .post-hero-inner h1 { font-size: 26px; }
+            .post-hero { height: 300px; padding: 0 22px; }
+            .deal-table { font-size: 13px; }
+            .deal-table th, .deal-table td { padding: 8px 6px; }
+            .verdict, .cta-box { padding: 24px 20px; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">LuxCurate</a>
+        <nav class="nav-links">
+            <a href="../index.html#featured">Reviews</a>
+            <a href="../index.html#categories">Categories</a>
+            <a href="../index.html#subscribe">Subscribe</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="breadcrumb"><a href="../index.html">Home</a> &mdash; <a href="../index.html#featured">K-Beauty</a> &mdash; Olive Young Global</div>
+
+    <div class="post-hero">
+        <div class="post-hero-inner">
+            <div class="brand-tag">Olive Young Global</div>
+            <h1>Olive Young Global: The Order to Buy Sets and Singles</h1>
+        </div>
+    </div>
+
+    <div class="post-meta">
+        <span class="rating">&#9733;&#9733;&#9733;&#9733;&#9734;</span>
+        <span class="cat">K-Beauty</span>
+        <span class="date">November 2, 2026 &middot; 7 min read</span>
+    </div>
+
+    <div class="post-body">
+        <p>The Olive Young Global homepage is a wall of badges — Best Sellers, Our Picks, Featured Brands, a countdown to a 4-days flash sale. The badges are the least useful thing on it, because a badge answers <em>what other people bought</em> and a routine answers <em>what you need next</em>. The useful information is the step each product occupies. Get the steps in order and the cart mostly writes itself; get them wrong and you end up with three ampoules and no cleanser.</p>
+        <h2>Sequence Before Brand</h2>
+        <p>K-beauty is layered rather than stacked: each step is thinner than the Western equivalent and depends on the one before it. A serum goes on clean skin, a cream seals it, sunscreen finishes and nothing goes over it. That is why the purchase order should follow the routine order — cleanser, treatment, moisturiser, protection, then makeup and masks as additions. Buying by brand instead means buying four things that duplicate one step.</p>
+        <h2>The Step Map</h2>
+        <table class="deal-table">
+            <thead><tr><th>Step</th><th>Product seen</th><th>Price</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Cleanse</td><td>Dewytree Hi Amino All Cleansing Milk 200ml Set</td><td>$21.00</td></tr>
+            <tr>
+            <td>Cleanse, exfoliating</td><td>VERAMORE Rose PHA Cleansing Pad</td><td>$27.00</td></tr>
+            <tr>
+            <td>Treat, firming</td><td>BIOHEAL BOH Probioderm 3D Lifting Cream 50mL</td><td>$24.00</td></tr>
+            <tr>
+            <td>Moisturise, barrier</td><td>AESTURA Atobarrier 365 Cream 80ml Double</td><td>$49.00</td></tr>
+            <tr>
+            <td>Mask, weekly</td><td>BIODANCE Real Deep Mask 16 Sheets</td><td>$26.00</td></tr>
+            <tr>
+            <td>Eye</td><td>BIODANCE Eye Patch 60P Double Pack</td><td>$71.00</td></tr>
+            <tr>
+            <td>Booster</td><td>VT PDRN Reedle Shot Booster Shot 100 15ml</td><td>$692.00</td></tr>
+            <tr>
+            <td>Hair</td><td>VT PDRN Reedle Shot Brush Hair Serum 100ml</td><td>$43.00</td></tr>
+            <tr>
+            <td>Protect</td><td>Purito Seoul Daily Soft Touch Sunscreen Stick</td><td>$10.00</td></tr>
+            <tr>
+            <td>Base</td><td>JUNGSAEMMOOL Essential Skin Nuder Recovery BB</td><td>$34.00</td></tr>
+            <tr>
+            <td>Colour, cheek</td><td>AMUSE Dew Serum Liquid Blush</td><td>$28.80</td></tr>
+            <tr>
+            <td>Colour, lip</td><td>Glint by VIDIVOV Glaze Lip Oil</td><td>$36.00</td></tr>
+            <tr>
+            <td>Colour, lip tint</td><td>Losy Kim PDRN Tinted Lip Ampoule</td><td>$27.00</td></tr>
+            <tr>
+            <td>Kit</td><td>rom&nd 10th Anniversary Hall Of Fame Kit</td><td>$44.00</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=a4d09IHTmbocXbbwr2I2c_ahkToMGJCp9DpJwyxZGJA7uRpOxR2E6ma25q673xWwLMmmuhDTrvqEho_a3cjFdlSVgE1R6Wqb0QK9W1jQ_c_c&new=https%3A%2F%2Fglobal.oliveyoung.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Olive Young</a>.</p>
+        <h2>What the Prices Say Before You Read a Review</h2>
+        <p>Two numbers on that list are out of scale with the rest. The <strong>VT PDRN Reedle Shot Booster Shot 100</strong> sits at $692 for 15ml, which is not a first-order product under any reading — it is a considered purchase for someone who already knows the format. The <strong>Purito Seoul sunscreen stick</strong> is $10, the cheapest thing on the page, and arguably the one that earns its place fastest, because a sunscreen you will actually reapply is worth more than a serum you will not.</p>
+        <p>The middle of the list is where a routine gets built: a $21 cleanser set, a $24 lifting cream, a $49 barrier cream double. That is under $100 for three steps, and it leaves room for one colour item — which is roughly the shape of a sensible first cart.</p>
+        <h2>Sets, Doubles and Refills: When the Bigger Box Wins</h2>
+        <p>Olive Young sells a lot of doubles, and they change the maths. The <strong>AESTURA Atobarrier 365 Cream 80ml Double</strong> comes with a 15ml Cera-HA ampoule for $49, which makes it a barrier routine rather than a single cream. The <strong>BIODANCE Real Deep Mask</strong> is 16 sheets for $26, and the eye patch is a 60-piece double pack at $71 — both are weekly-use formats, so the bulk is only a saving if you will finish them. The <strong>Dewytree cleansing milk</strong> at $21 includes a 200ml refill plus 20ml, which is the best-value shape on the page if you have already settled on a cleanser.</p>
+        <p>The rule is simple: buy the double for the step you already use daily, and the single for the step you are still testing. A 60-pack of eye patches is a commitment, not a discovery.</p>
+        <h2>Match the Cart to Your Skin Type</h2>
+        <p>Dry or barrier-compromised skin should start with the AESTURA double and the Probioderm cream, and leave actives alone until the barrier holds. Oily, clog-prone skin does better with the Rose PHA pads and the lighter Dewytree milk, adding the lifting cream only at night. Sensitive skin should buy one new product at a time — the mask sheets are the safest way to test a formula without committing to a full bottle.</p>
+        <p>Beginner carts are a different problem. If you are starting from nothing, the sequence is cleanser, moisturiser, sunscreen, and only then a treatment. The <strong>rom&nd 10th Anniversary Hall Of Fame Kit</strong> at $44 covers the colour side in one go, with Warm, Cool and Mute variants, so it is the sensible way to buy makeup before you know which undertone you sit in.</p>
+        <h2>Coupons, Currency and Shipping</h2>
+        <p>The header carries three selectors — shipping location, currency and language — and they change the price you see, so set them before you fill a cart rather than after. The promo strip advertises a 4-days flash sale, exclusive offers and extra coupons, including US$15 off with a coupon sent via the app in 5 days. A coupon that arrives after five days is not a reason to order today; it is a reason to keep the cart and check the app before paying.</p>
+        <h2>What Not to Buy on a First Order</h2>
+        <ul>
+            <li>The $692 booster before you know how your skin handles PDRN products at all.</li>
+            <li>Three products from the same step because they were all on the Best Sellers list.</li>
+            <li>A 60-piece eye patch pack as a first purchase — the format outlives the interest.</li>
+            <li>Colour makeup in a warm and a cool variant of the same product, if you have not settled your undertone.</li>
+            <li>Anything where the price only works out in a currency you did not check first.</li>
+        </ul>
+        <blockquote><p>Buy the step, not the badge. A routine with four correct steps beats a cart of eight best sellers that all do the same job.</p></blockquote>
+        <div class="cta-box">
+            <p><a class="btn-gold" href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=a4d09IHTmbocXbbwr2I2c_ahkToMGJCp9DpJwyxZGJA7uRpOxR2E6ma25q673xWwLMmmuhDTrvqEho_a3cjFdlSVgE1R6Wqb0QK9W1jQ_c_c&new=https%3A%2F%2Fglobal.oliveyoung.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Olive Young Global</a></p>
+        </div>
+        <p>Prices, coupon terms and stock change with each flash sale, and the currency selector can move the totals you see. Treat the figures above as the page's listing at the time of writing and confirm the final amount at checkout, after the coupon is applied.</p>
+        <p style="font-size:13px;color:#888;">Olive Young Global 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=a4d09IHTmbocXbbwr2I2c_ahkToMGJCp9DpJwyxZGJA7uRpOxR2E6ma25q673xWwLMmmuhDTrvqEho_a3cjFdlSVgE1R6Wqb0QK9W1jQ_c_c&new=https%3A%2F%2Fglobal.oliveyoung.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer>
+    <div class="container">
+        <p><a href="../index.html">LuxCurate Reviews</a> &mdash; Independent reviews of premium lifestyle goods. &copy; 2026</p>
+    </div>
+</footer>
+
+</body>
+</html>

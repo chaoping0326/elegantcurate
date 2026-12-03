@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Body Shop: building a $75 holiday basket | LuxCurate Reviews</title>
+    <meta name="description" content="Free shipping starts at $75, collections cost $40 or $65, limited editions run from $6 to $23: how to reach the threshold without a filler.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        :root {
+            --black-deep: #110F17; --black-light: #1A1722; --gold: #D4AF37; --gold-light: #E8CB88;
+            --cream: #F8F5F0; --gray: #77727A; --shadow: 0 8px 24px rgba(0,0,0,0.25);
+            --transition: all 0.35s ease; --radius: 10px;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background: var(--black-deep);
+            color: var(--cream);
+            line-height: 1.8;
+            background-image: radial-gradient(rgba(212,175,55,0.04) 1px, transparent 1px);
+            background-size: 30px 30px;
+        }
+        h1, h2, h3, h4 {
+            font-family: 'Playfair Display', serif;
+            font-weight: 500;
+        }
+        .container {
+            max-width: 1260px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 999;
+            background: rgba(17,15,23,0.92);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(212,175,55,0.12);
+        }
+        .nav-wrap {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 76px;
+        }
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 24px;
+            color: var(--gold);
+            text-decoration: none;
+        }
+        .nav-links a {
+            color: var(--cream);
+            text-decoration: none;
+            margin-left: 32px;
+            font-size: 15px;
+            transition: var(--transition);
+        }
+        .nav-links a:hover {
+            color: var(--gold);
+        }
+        .article-wrap {
+            max-width: 840px;
+            margin: 60px auto;
+        }
+        .breadcrumb {
+            color: var(--gray);
+            font-size: 13px;
+            margin-bottom: 16px;
+        }
+        .breadcrumb a {
+            color: var(--gray);
+            text-decoration: none;
+        }
+        .breadcrumb a:hover {
+            color: var(--gold);
+        }
+        .post-meta {
+            color: var(--gold);
+            font-size: 14px;
+            margin-bottom: 20px;
+            display: flex;
+            gap: 16px;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+        .post-meta .date {
+            color: var(--gray);
+        }
+        .post-hero {
+            width: 100%;
+            border-radius: var(--radius);
+            overflow: hidden;
+            margin-bottom: 40px;
+            position: relative;
+            background: linear-gradient(135deg, #2A2435 0%, #1F1B28 50%, #252030 100%);
+            height: 340px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .post-hero-inner {
+            text-align: center;
+            z-index: 1;
+        }
+        .post-hero-inner .brand-tag {
+            font-size: 13px;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: var(--gold);
+            margin-bottom: 12px;
+            font-family: 'Inter', sans-serif;
+            font-weight: 600;
+        }
+        .post-hero-inner h1 {
+            font-size: 36px;
+            color: #fff;
+            line-height: 1.25;
+            max-width: 620px;
+            margin: 0 auto;
+        }
+        .post-hero::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(ellipse at center, transparent 30%, var(--black-deep) 100%);
+        }
+        .post-body h2 {
+            font-size: 28px;
+            margin: 44px 0 18px;
+            color: var(--gold);
+        }
+        .post-body h3 {
+            font-size: 22px;
+            margin: 32px 0 14px;
+            color: #fff;
+        }
+        .post-body p {
+            color: var(--cream);
+            margin-bottom: 18px;
+            font-size: 16px;
+        }
+        .post-body ul, .post-body ol {
+            margin: 0 0 22px 20px;
+            color: var(--cream);
+        }
+        .post-body li {
+            margin-bottom: 10px;
+        }
+        .post-body li strong, .post-body p strong {
+            color: var(--gold);
+        }
+        .post-body a:not(.btn-gold) {
+            color: var(--gold-light);
+        }
+        .callout {
+            background: rgba(212,175,55,0.08);
+            border-left: 3px solid var(--gold);
+            padding: 22px 26px;
+            margin: 32px 0;
+            border-radius: 0 var(--radius) var(--radius) 0;
+        }
+        .callout p {
+            margin-bottom: 0;
+            color: var(--cream);
+        }
+        .callout strong {
+            color: var(--gold);
+        }
+        .verdict {
+            background: var(--black-light);
+            border: 1px solid rgba(212,175,55,0.2);
+            border-radius: var(--radius);
+            padding: 32px;
+            margin: 40px 0;
+            text-align: center;
+        }
+        .verdict h3 {
+            color: var(--gold);
+            margin-bottom: 12px;
+        }
+        .verdict .score {
+            font-size: 48px;
+            font-weight: 600;
+            background: var(--gold-light);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin: 12px 0;
+        }
+        .verdict p {
+            font-size: 15px;
+        }
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+            margin: 28px 0;
+        }
+        .product-card {
+            background: var(--black-light);
+            border: 1px solid rgba(212,175,55,0.12);
+            border-radius: var(--radius);
+            padding: 22px;
+            transition: var(--transition);
+        }
+        .product-card:hover {
+            border-color: var(--gold);
+            transform: translateY(-4px);
+        }
+        .product-card h4 {
+            color: #fff;
+            font-size: 17px;
+            margin-bottom: 8px;
+        }
+        .product-card .price {
+            color: var(--gold);
+            font-size: 18px;
+            font-weight: 600;
+            margin-bottom: 6px;
+        }
+        .product-card .price .was {
+            color: var(--gray);
+            text-decoration: line-through;
+            font-size: 14px;
+            margin-right: 8px;
+            font-weight: 400;
+        }
+        .product-card .off {
+            display: inline-block;
+            font-size: 11px;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            color: var(--black-deep);
+            background: var(--gold);
+            border-radius: 3px;
+            padding: 2px 8px;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+        .product-card p {
+            color: var(--gray);
+            font-size: 14px;
+        }
+        .product-card a {
+            color: var(--gold);
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 600;
+            display: inline-block;
+            margin-top: 10px;
+        }
+        .product-card a:hover {
+            color: var(--gold-light);
+        }
+        .deal-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 15px;
+            margin: 26px 0;
+        }
+        .deal-table th {
+            text-align: left;
+            font-size: 11px;
+            letter-spacing: 1.4px;
+            text-transform: uppercase;
+            color: var(--gold);
+            border-bottom: 1px solid rgba(212,175,55,0.25);
+            padding: 10px 12px;
+            font-weight: 600;
+        }
+        .deal-table td {
+            padding: 12px;
+            border-bottom: 1px solid rgba(212,175,55,0.1);
+            color: var(--cream);
+        }
+        .deal-table td.num {
+            color: var(--gold);
+            font-weight: 600;
+            white-space: nowrap;
+        }
+        .deal-table td .strike {
+            color: var(--gray);
+            text-decoration: line-through;
+            margin-right: 6px;
+            font-weight: 400;
+        }
+        .section-divider {
+            width: 80px;
+            height: 2px;
+            background: var(--gold-light);
+            margin: 48px auto;
+            border-radius: 2px;
+        }
+        .cta-box {
+            background: linear-gradient(135deg, #241E2E, #1A1722);
+            border: 1px solid rgba(212,175,55,0.25);
+            border-radius: var(--radius);
+            padding: 34px;
+            text-align: center;
+            margin: 40px 0;
+        }
+        .cta-box h3 {
+            color: #fff;
+            margin-bottom: 10px;
+            font-size: 24px;
+        }
+        .cta-box p {
+            color: var(--gray);
+            font-size: 15px;
+            margin-bottom: 22px;
+        }
+        .btn-gold {
+            display: inline-block;
+            background: var(--gold);
+            color: var(--black-deep);
+            padding: 14px 34px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 14px;
+            letter-spacing: 0.6px;
+            transition: var(--transition);
+        }
+        .btn-gold:hover {
+            background: var(--gold-light);
+            transform: translateY(-2px);
+            box-shadow: var(--shadow);
+        }
+        footer {
+            border-top: 1px solid rgba(212,175,55,0.12);
+            padding: 48px 0;
+            text-align: center;
+            color: var(--gray);
+            font-size: 14px;
+        }
+        footer a {
+            color: var(--gold);
+            text-decoration: none;
+        }
+        @media(max-width: 768px) {
+            .product-grid { grid-template-columns: 1fr; }
+            .post-hero-inner h1 { font-size: 26px; }
+            .post-hero { height: 300px; padding: 0 22px; }
+            .deal-table { font-size: 13px; }
+            .deal-table th, .deal-table td { padding: 8px 6px; }
+            .verdict, .cta-box { padding: 24px 20px; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">LuxCurate</a>
+        <nav class="nav-links">
+            <a href="../index.html#featured">Reviews</a>
+            <a href="../index.html#categories">Categories</a>
+            <a href="../index.html#subscribe">Subscribe</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="breadcrumb"><a href="../index.html">Home</a> &mdash; <a href="../index.html#featured">Beauty</a> &mdash; Thebodyshop</div>
+
+    <div class="post-hero">
+        <div class="post-hero-inner">
+            <div class="brand-tag">Thebodyshop</div>
+            <h1>The Body Shop: building a $75 holiday basket</h1>
+        </div>
+    </div>
+
+    <div class="post-meta">
+        <span class="rating">&#9733;&#9733;&#9733;&#9733;&#9734;</span>
+        <span class="cat">Beauty</span>
+        <span class="date">December 26, 2025 &middot; 7 min read</span>
+    </div>
+
+    <div class="post-body">
+        <p>Before you have chosen anything, the cart on The Body Shop already knows the number that matters: how far you are from free shipping. The bar sits at $75, it moves with every item added, and it quietly sets the shape of a holiday order. A $65 collection is $10 short. Two $40 collections overshoot by $5. The limited-edition pieces at $6, $12, $20 and $23 exist precisely to close that gap, which makes them either the most useful items on the site or the most unnecessary, depending on whether you wanted them in the first place.</p>
+        <h2>The $75 line is the real price list</h2>
+        <p>Free shipping applies to orders of $75 and above, and the page tracks the distance in real time. That single rule is worth more attention than any individual product, because it decides whether a $65 gift costs $65 or $65 plus postage. The arithmetic of closing the gap is simple, and it has one honest answer and one dishonest one. The honest answer is a small limited-edition item you would have bought anyway. The dishonest answer is a filler chosen only because it is cheap, which turns a $75 order into a $75 order containing something nobody wanted.</p>
+        <h2>Collections before singles</h2>
+        <table class="deal-table">
+            <thead><tr><th>Collection</th><th>Price</th><th>Who it is for</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Shea Collection</td><td>$65</td><td>the safest gift in the range, classic body care</td></tr>
+            <tr>
+            <td>Mango Collection</td><td>$65</td><td>fruity, summery, an easy choice for a teenager</td></tr>
+            <tr>
+            <td>Dewberry Essentials</td><td>$40</td><td>a returning scent, nostalgic for long-time customers</td></tr>
+            <tr>
+            <td>Strawberry Essentials</td><td>$40</td><td>fruity and light, a low-risk gift</td></tr>
+            <tr>
+            <td>Almond Milk Essentials</td><td>$40</td><td>soft, nutty, the calmest of the three essentials</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=a00c5MEue7T_bvOwekDHOs0O96Z7S16Lj9kG4LZ_b6hE3Hr7gOcwIw5bVD4apd_bowlpQv2KwaaWWPuTd3oB7sSUDys5MhKC0aOewrOig_c_c&new=https%3A%2F%2Fus.thebodyshop.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Thebodyshop</a>.</p>
+        <h2>The limited editions, priced</h2>
+        <p>The holiday range splits into three stories. Frosted Cranberry & Mint Leaves runs from a $6 shower gel through a $12 hand cream and a $20 cleansing butter up to a $23 fragrance mist, which makes it the easiest range to build a small gift from. Baked Gingerbread & Brown Sugar offers a $6 shower cream and a $32 body butter, and Whipped Matcha & White Chocolate mirrors that with a $6 shower cream and a $32 body butter. The body butters are the anchor purchases: they are the item people come back for, and at $32 they are also the item that gets a basket closest to the free-shipping line without any filler at all.</p>
+        <h2>Three baskets that reach $75 honestly</h2>
+        <p>The first is a collection plus a small piece: the Shea Collection at $65 and a $12 hand cream comes to $77, with the hand cream being the thing most people actually add. The second is a pair of essentials: two $40 collections come to $80, which is the best value if two people are being gifted. The third is built from the limited editions alone: a $32 body butter, a $23 fragrance mist and a $20 cleansing butter come to exactly $75, and every item is something the recipient will use. The combination to avoid is a $65 collection plus a $6 shower gel: it reaches $71, misses the threshold, and adds a product chosen only for its price.</p>
+        <h2>What cannot come back</h2>
+        <p>Returns run for 30 days, which is generous for a holiday purchase made in November. The exception is flagged on the page: some items are marked as not eligible for returns. Those are usually the pieces sold as gifts or in limited quantities, and they are exactly the pieces most likely to be bought in a hurry in December. The practical rule is to check the return line on the product page before adding it to a basket that is being built for a specific person, not after the parcel arrives.</p>
+        <h2>Ranges that ignore the season</h2>
+        <p>Three ranges on the site do not depend on the holiday calendar at all: Shea, White Musk and Ginger. They are the ones to buy when the gift is for someone whose taste you do not know, because none of them is a seasonal statement. Lippy Lip Balm belongs in the same category - small, useful, and impossible to get wrong. The seasonal ranges are more fun and more memorable, but they are also the ones that date, which matters if the gift is bought early and opened late.</p>
+        <p>There is one more reason to lean on the permanent ranges: they can be bought in January. A holiday basket assembled in December and a birthday present bought in February are the same problem, and only the year-round ranges solve both. The seasonal pieces at $6 and $12 are the exception, because at that price they work as an extra rather than as the present itself - which is exactly the role a filler should have, and the reason the cheap items are the ones that sell out first.</p>
+        <h2>Five checks before checkout</h2>
+        <ul>
+            <li>Add the basket up against $75 before choosing a filler, not after.</li>
+            <li>Prefer a $32 body butter over two small items when the budget is close to the threshold.</li>
+            <li>Check the return line on limited-edition pieces before buying them as gifts.</li>
+            <li>Choose Shea, White Musk or Ginger when the recipient's taste is unknown.</li>
+            <li>Keep the collection for the person who will use every piece, and the singles for everyone else.</li>
+        </ul>
+        <blockquote><p>Free shipping is a discount only when the item that unlocks it was going to be bought anyway.</p></blockquote>
+        <h2>The short answer</h2>
+        <p>For one gift, the Shea Collection at $65 plus a $12 hand cream reaches $77 and covers both the main present and a small extra. For two gifts, two $40 essentials at $80 are the cleanest way over the line. For a single person whose taste is unknown, a $32 body butter plus a $23 fragrance mist lands at $55 and pays shipping, which is still cheaper than a collection plus a filler that will not be used. And whatever the basket, the return window is 30 days except on the pieces the page marks as final.</p>
+        <div class="cta-box">
+            <p><a class="btn-gold" href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=a00c5MEue7T_bvOwekDHOs0O96Z7S16Lj9kG4LZ_b6hE3Hr7gOcwIw5bVD4apd_bowlpQv2KwaaWWPuTd3oB7sSUDys5MhKC0aOewrOig_c_c&new=https%3A%2F%2Fus.thebodyshop.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop The Body Shop</a></p>
+        </div>
+        <p>Prices, the $75 free-shipping threshold and the return conditions are as shown on the site; seasonal ranges and stock change, so the amounts displayed at checkout are the ones that apply.</p>
+        <p style="font-size:13px;color:#888;">Thebodyshop 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=a00c5MEue7T_bvOwekDHOs0O96Z7S16Lj9kG4LZ_b6hE3Hr7gOcwIw5bVD4apd_bowlpQv2KwaaWWPuTd3oB7sSUDys5MhKC0aOewrOig_c_c&new=https%3A%2F%2Fus.thebodyshop.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer>
+    <div class="container">
+        <p><a href="../index.html">LuxCurate Reviews</a> &mdash; Independent reviews of premium lifestyle goods. &copy; 2026</p>
+    </div>
+</footer>
+
+</body>
+</html>

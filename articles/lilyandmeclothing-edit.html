@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lily & Me: choosing between the bouclé jackets | LuxCurate Reviews</title>
+    <meta name="description" content="Three bouclé jackets, two reversible, one gilet, all in the same fabric. Which Lily & Me piece earns its price, and what the £44 to £87 range actually buys.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        :root {
+            --black-deep: #110F17; --black-light: #1A1722; --gold: #D4AF37; --gold-light: #E8CB88;
+            --cream: #F8F5F0; --gray: #77727A; --shadow: 0 8px 24px rgba(0,0,0,0.25);
+            --transition: all 0.35s ease; --radius: 10px;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background: var(--black-deep);
+            color: var(--cream);
+            line-height: 1.8;
+            background-image: radial-gradient(rgba(212,175,55,0.04) 1px, transparent 1px);
+            background-size: 30px 30px;
+        }
+        h1, h2, h3, h4 {
+            font-family: 'Playfair Display', serif;
+            font-weight: 500;
+        }
+        .container {
+            max-width: 1260px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 999;
+            background: rgba(17,15,23,0.92);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(212,175,55,0.12);
+        }
+        .nav-wrap {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 76px;
+        }
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 24px;
+            color: var(--gold);
+            text-decoration: none;
+        }
+        .nav-links a {
+            color: var(--cream);
+            text-decoration: none;
+            margin-left: 32px;
+            font-size: 15px;
+            transition: var(--transition);
+        }
+        .nav-links a:hover {
+            color: var(--gold);
+        }
+        .article-wrap {
+            max-width: 840px;
+            margin: 60px auto;
+        }
+        .breadcrumb {
+            color: var(--gray);
+            font-size: 13px;
+            margin-bottom: 16px;
+        }
+        .breadcrumb a {
+            color: var(--gray);
+            text-decoration: none;
+        }
+        .breadcrumb a:hover {
+            color: var(--gold);
+        }
+        .post-meta {
+            color: var(--gold);
+            font-size: 14px;
+            margin-bottom: 20px;
+            display: flex;
+            gap: 16px;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+        .post-meta .date {
+            color: var(--gray);
+        }
+        .post-hero {
+            width: 100%;
+            border-radius: var(--radius);
+            overflow: hidden;
+            margin-bottom: 40px;
+            position: relative;
+            background: linear-gradient(135deg, #2A2435 0%, #1F1B28 50%, #252030 100%);
+            height: 340px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .post-hero-inner {
+            text-align: center;
+            z-index: 1;
+        }
+        .post-hero-inner .brand-tag {
+            font-size: 13px;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: var(--gold);
+            margin-bottom: 12px;
+            font-family: 'Inter', sans-serif;
+            font-weight: 600;
+        }
+        .post-hero-inner h1 {
+            font-size: 36px;
+            color: #fff;
+            line-height: 1.25;
+            max-width: 620px;
+            margin: 0 auto;
+        }
+        .post-hero::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(ellipse at center, transparent 30%, var(--black-deep) 100%);
+        }
+        .post-body h2 {
+            font-size: 28px;
+            margin: 44px 0 18px;
+            color: var(--gold);
+        }
+        .post-body h3 {
+            font-size: 22px;
+            margin: 32px 0 14px;
+            color: #fff;
+        }
+        .post-body p {
+            color: var(--cream);
+            margin-bottom: 18px;
+            font-size: 16px;
+        }
+        .post-body ul, .post-body ol {
+            margin: 0 0 22px 20px;
+            color: var(--cream);
+        }
+        .post-body li {
+            margin-bottom: 10px;
+        }
+        .post-body li strong, .post-body p strong {
+            color: var(--gold);
+        }
+        .post-body a:not(.btn-gold) {
+            color: var(--gold-light);
+        }
+        .callout {
+            background: rgba(212,175,55,0.08);
+            border-left: 3px solid var(--gold);
+            padding: 22px 26px;
+            margin: 32px 0;
+            border-radius: 0 var(--radius) var(--radius) 0;
+        }
+        .callout p {
+            margin-bottom: 0;
+            color: var(--cream);
+        }
+        .callout strong {
+            color: var(--gold);
+        }
+        .verdict {
+            background: var(--black-light);
+            border: 1px solid rgba(212,175,55,0.2);
+            border-radius: var(--radius);
+            padding: 32px;
+            margin: 40px 0;
+            text-align: center;
+        }
+        .verdict h3 {
+            color: var(--gold);
+            margin-bottom: 12px;
+        }
+        .verdict .score {
+            font-size: 48px;
+            font-weight: 600;
+            background: var(--gold-light);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin: 12px 0;
+        }
+        .verdict p {
+            font-size: 15px;
+        }
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+            margin: 28px 0;
+        }
+        .product-card {
+            background: var(--black-light);
+            border: 1px solid rgba(212,175,55,0.12);
+            border-radius: var(--radius);
+            padding: 22px;
+            transition: var(--transition);
+        }
+        .product-card:hover {
+            border-color: var(--gold);
+            transform: translateY(-4px);
+        }
+        .product-card h4 {
+            color: #fff;
+            font-size: 17px;
+            margin-bottom: 8px;
+        }
+        .product-card .price {
+            color: var(--gold);
+            font-size: 18px;
+            font-weight: 600;
+            margin-bottom: 6px;
+        }
+        .product-card .price .was {
+            color: var(--gray);
+            text-decoration: line-through;
+            font-size: 14px;
+            margin-right: 8px;
+            font-weight: 400;
+        }
+        .product-card .off {
+            display: inline-block;
+            font-size: 11px;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            color: var(--black-deep);
+            background: var(--gold);
+            border-radius: 3px;
+            padding: 2px 8px;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+        .product-card p {
+            color: var(--gray);
+            font-size: 14px;
+        }
+        .product-card a {
+            color: var(--gold);
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 600;
+            display: inline-block;
+            margin-top: 10px;
+        }
+        .product-card a:hover {
+            color: var(--gold-light);
+        }
+        .deal-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 15px;
+            margin: 26px 0;
+        }
+        .deal-table th {
+            text-align: left;
+            font-size: 11px;
+            letter-spacing: 1.4px;
+            text-transform: uppercase;
+            color: var(--gold);
+            border-bottom: 1px solid rgba(212,175,55,0.25);
+            padding: 10px 12px;
+            font-weight: 600;
+        }
+        .deal-table td {
+            padding: 12px;
+            border-bottom: 1px solid rgba(212,175,55,0.1);
+            color: var(--cream);
+        }
+        .deal-table td.num {
+            color: var(--gold);
+            font-weight: 600;
+            white-space: nowrap;
+        }
+        .deal-table td .strike {
+            color: var(--gray);
+            text-decoration: line-through;
+            margin-right: 6px;
+            font-weight: 400;
+        }
+        .section-divider {
+            width: 80px;
+            height: 2px;
+            background: var(--gold-light);
+            margin: 48px auto;
+            border-radius: 2px;
+        }
+        .cta-box {
+            background: linear-gradient(135deg, #241E2E, #1A1722);
+            border: 1px solid rgba(212,175,55,0.25);
+            border-radius: var(--radius);
+            padding: 34px;
+            text-align: center;
+            margin: 40px 0;
+        }
+        .cta-box h3 {
+            color: #fff;
+            margin-bottom: 10px;
+            font-size: 24px;
+        }
+        .cta-box p {
+            color: var(--gray);
+            font-size: 15px;
+            margin-bottom: 22px;
+        }
+        .btn-gold {
+            display: inline-block;
+            background: var(--gold);
+            color: var(--black-deep);
+            padding: 14px 34px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 14px;
+            letter-spacing: 0.6px;
+            transition: var(--transition);
+        }
+        .btn-gold:hover {
+            background: var(--gold-light);
+            transform: translateY(-2px);
+            box-shadow: var(--shadow);
+        }
+        footer {
+            border-top: 1px solid rgba(212,175,55,0.12);
+            padding: 48px 0;
+            text-align: center;
+            color: var(--gray);
+            font-size: 14px;
+        }
+        footer a {
+            color: var(--gold);
+            text-decoration: none;
+        }
+        @media(max-width: 768px) {
+            .product-grid { grid-template-columns: 1fr; }
+            .post-hero-inner h1 { font-size: 26px; }
+            .post-hero { height: 300px; padding: 0 22px; }
+            .deal-table { font-size: 13px; }
+            .deal-table th, .deal-table td { padding: 8px 6px; }
+            .verdict, .cta-box { padding: 24px 20px; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">LuxCurate</a>
+        <nav class="nav-links">
+            <a href="../index.html#featured">Reviews</a>
+            <a href="../index.html#categories">Categories</a>
+            <a href="../index.html#subscribe">Subscribe</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="breadcrumb"><a href="../index.html">Home</a> &mdash; <a href="../index.html#featured">Fashion</a> &mdash; Lilyandmeclothing</div>
+
+    <div class="post-hero">
+        <div class="post-hero-inner">
+            <div class="brand-tag">Lilyandmeclothing</div>
+            <h1>Lily & Me: choosing between the bouclé jackets</h1>
+        </div>
+    </div>
+
+    <div class="post-meta">
+        <span class="rating">&#9733;&#9733;&#9733;&#9733;&#9734;</span>
+        <span class="cat">Fashion</span>
+        <span class="date">April 19, 2026 &middot; 7 min read</span>
+    </div>
+
+    <div class="post-body">
+        <p>Lily & Me has a habit that makes shopping harder and better at the same time: it cuts several garments from the same cloth. The bouclé family on the homepage alone runs to three jackets, a reversible gilet and a sleeveless cardigan, and they sit within twenty-three pounds of each other. That is close enough that the decision cannot be made on budget. It has to be made on how often you will wear the thing, and with what.</p>
+        <h2>The bouclé range, priced against itself</h2>
+        <p>The most expensive piece is the <strong>Sycamore Textured Bouclé Jacket at £87.08</strong>, offered in dark olive, mushroom and blush. Below it sits the <strong>Scarlett Reversible Textured Bouclé Jacket at £82.50</strong>, also in mushroom and blush. Then the <strong>Pavilion Reversible Textured Bouclé Gilet at £64.17</strong> in blush, and the <strong>Cotswold Textured Bouclé Sleeveless Cardigan at £64.17</strong> in dark olive. Four garments, one fabric, one palette. The whole collection is built so that any two of them can be worn together without a colour argument.</p>
+        <table class="deal-table">
+            <thead><tr><th>Piece</th><th>Price</th><th>What it replaces</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Sycamore bouclé jacket, olive/mushroom/blush</td><td>£87.08</td><td>A light autumn coat</td></tr>
+            <tr>
+            <td>Scarlett reversible bouclé jacket</td><td>£82.50</td><td>Two jackets, one purchase</td></tr>
+            <tr>
+            <td>Pavilion reversible bouclé gilet, blush</td><td>£64.17</td><td>A quilted body warmer</td></tr>
+            <tr>
+            <td>Cotswold sleeveless bouclé cardigan, olive</td><td>£64.17</td><td>A knit worn open</td></tr>
+            <tr>
+            <td>Easel Fair Isle cardigan, navy or mist</td><td>£62.33</td><td>A heavy winter knit</td></tr>
+            <tr>
+            <td>Frances pincord skirt, dark olive</td><td>£50.42</td><td>A jeans alternative</td></tr>
+            <tr>
+            <td>Sage frill checked blouse</td><td>£50.42</td><td>A printed shirt</td></tr>
+            <tr>
+            <td>Georgia barrel leg canvas trousers, navy</td><td>£54.54</td><td>Wide-leg trousers</td></tr>
+            <tr>
+            <td>Olivia cotton canvas shirt jacket, navy</td><td>£64.17</td><td>A chore jacket</td></tr>
+            <tr>
+            <td>Leonora V-neck ruffle blouse, white</td><td>£44.00</td><td>A plain white shirt</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=208e_b1dyzgsFcADgmMHJouNBH0_b3FBlyUREpRV3F0YAJgBhHiWBb0k8cxUEiAmSdSydKdZt0D07p5Mumqd4AfakZ_ahrdBUzhHlA5zA_c_c&new=https%3A%2F%2Fwww.lilyandmeclothing.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Lilyandmeclothing</a>.</p>
+        <h2>Reversible is the argument for Scarlett over Sycamore</h2>
+        <p>Five pounds separates the two jackets, and the difference is not quality but logic. Scarlett is reversible, which means two faces, two looks and twice the outfits for one hanger. Sycamore is the more structured, single-faced jacket, and it does one thing properly. If you already own a bouclé piece, buy Sycamore for the sharper line. If this is your first, buy Scarlett, because the reversibility covers the days you wanted the other colour. The gilet is the third option and the one that gets worn most in a British autumn: it fits under a coat and over a knit.</p>
+        <h2>Prints, checks and the pieces that carry the outfit</h2>
+        <p>The textured pieces are deliberately plain, which means the pattern work is left to two garments: the <strong>Sage Frill Organic Brushed Cotton Checked Blouse at £50.42</strong> and the <strong>Easel Fair Isle Knit Cardigan at £62.33</strong> in navy or mist. Both are busy. Buy one, not two, and keep the bouclé plain beside it. The quiet pieces that do the most work are the <strong>Leonora V-Neck Ruffle Blouse at £44.00</strong> and the <strong>Georgia Barrel Leg Cotton Canvas Trousers at £54.54</strong> in navy: a white blouse and a navy barrel leg will outlast every seasonal print on the page.</p>
+        <ul>
+            <li>Pick one bouclé piece first, then stop, because the fabric reads as a set when repeated.</li>
+            <li>Choose blush if your coats are neutral, dark olive if your wardrobe is already warm-toned.</li>
+            <li>Buy the reversible jacket if you want two looks, the single-faced one if you want a sharper line.</li>
+            <li>Keep a printed blouse and a Fair Isle cardigan apart; together they compete rather than layer.</li>
+            <li>Add one plain base, white blouse or navy trousers, for every patterned piece you buy.</li>
+        </ul>
+        <h2>Organic cotton is a buying signal, not a slogan</h2>
+        <p>The site gives organic cotton its own section alongside New Arrivals and Best Sellers, which is a useful hint about where the fabric quality concentrates. The checked blouse is described as organic brushed cotton, and the canvas trousers and shirt jacket are cotton too. For anyone building a wardrobe that survives washing, that is the aisle to start in: cotton jersey and canvas keep their shape, while soft brushed fabric pills at the cuff if washed warm.</p>
+        <h2>Delivery, duties and the first-order discount</h2>
+        <p>Standard UK delivery is free, and the homepage runs the offer as a limited-time line, which means the terms can move. The site also states that customs and duties apply, worth reading twice if you order from outside the UK, because the price you see is not the amount that arrives at your door. Joining the list is offered at ten per cent off a first order, and there is a rewards scheme for repeat shoppers. None of that changes the clothing, but it does change the order in which you should buy.</p>
+        <h2>What the reviews actually say</h2>
+        <blockquote><p>Really easy to order and very swift delivery. Well packaged. Great quality products in some beautiful colours and patterns.</p></blockquote>
+        <p>Those are customer lines from the homepage, and they repeat three themes: speed of dispatch, packaging and colour. Nobody is complaining about fit, which is worth noting, but nobody is describing it either. Treat the reviews as evidence that the parcel will arrive well and the colours will match the screen, and settle sizing with the size guide, since a bouclé jacket needs room for a knit.</p>
+        <h2>Two purchases to avoid</h2>
+        <p>The first is buying two bouclé pieces in the same colour in one order. They will look like a suit, and a bouclé suit is a very specific decision. The second is sizing a jacket to fit over a thin blouse only: the Sycamore and Scarlett are autumn and winter layers, and if the shoulder seam pulls over a jumper in the mirror, it will pull in real life. Take the size that closes comfortably over a mid-weight knit, and accept a little ease through the body.</p>
+        <p>A workable order: one bouclé jacket, one plain base, one printed piece, then stop and wear them for a month. A single well-chosen jacket ties the rest of the wardrobe together, because everything else on the page is built to sit beside it. Buy the piece you can wear three ways, not the one that photographs best.</p>
+        <div class="cta-box">
+            <p><a class="btn-gold" href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=208e_b1dyzgsFcADgmMHJouNBH0_b3FBlyUREpRV3F0YAJgBhHiWBb0k8cxUEiAmSdSydKdZt0D07p5Mumqd4AfakZ_ahrdBUzhHlA5zA_c_c&new=https%3A%2F%2Fwww.lilyandmeclothing.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Lily & Me</a></p>
+        </div>
+        <p>Start with the reversible jacket or the gilet in blush, add the navy barrel-leg trousers and the white ruffle blouse, and leave the prints until you know how the textures sit on you. Free UK standard delivery makes a single-piece order sensible, and the ten per cent first-order offer makes it cheaper still.</p>
+        <p style="font-size:13px;color:#888;">Lilyandmeclothing 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=208e_b1dyzgsFcADgmMHJouNBH0_b3FBlyUREpRV3F0YAJgBhHiWBb0k8cxUEiAmSdSydKdZt0D07p5Mumqd4AfakZ_ahrdBUzhHlA5zA_c_c&new=https%3A%2F%2Fwww.lilyandmeclothing.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer>
+    <div class="container">
+        <p><a href="../index.html">LuxCurate Reviews</a> &mdash; Independent reviews of premium lifestyle goods. &copy; 2026</p>
+    </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movado Company Store: shop the code, not the sale banner | LuxCurate Reviews</title>
+    <meta name="description" content="Extra 30% off with code PREVIEW, but some items are excluded. How to build a Movado Company Store basket across ten watch and jewellery brands.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        :root {
+            --black-deep: #110F17; --black-light: #1A1722; --gold: #D4AF37; --gold-light: #E8CB88;
+            --cream: #F8F5F0; --gray: #77727A; --shadow: 0 8px 24px rgba(0,0,0,0.25);
+            --transition: all 0.35s ease; --radius: 10px;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background: var(--black-deep);
+            color: var(--cream);
+            line-height: 1.8;
+            background-image: radial-gradient(rgba(212,175,55,0.04) 1px, transparent 1px);
+            background-size: 30px 30px;
+        }
+        h1, h2, h3, h4 {
+            font-family: 'Playfair Display', serif;
+            font-weight: 500;
+        }
+        .container {
+            max-width: 1260px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 999;
+            background: rgba(17,15,23,0.92);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(212,175,55,0.12);
+        }
+        .nav-wrap {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 76px;
+        }
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 24px;
+            color: var(--gold);
+            text-decoration: none;
+        }
+        .nav-links a {
+            color: var(--cream);
+            text-decoration: none;
+            margin-left: 32px;
+            font-size: 15px;
+            transition: var(--transition);
+        }
+        .nav-links a:hover {
+            color: var(--gold);
+        }
+        .article-wrap {
+            max-width: 840px;
+            margin: 60px auto;
+        }
+        .breadcrumb {
+            color: var(--gray);
+            font-size: 13px;
+            margin-bottom: 16px;
+        }
+        .breadcrumb a {
+            color: var(--gray);
+            text-decoration: none;
+        }
+        .breadcrumb a:hover {
+            color: var(--gold);
+        }
+        .post-meta {
+            color: var(--gold);
+            font-size: 14px;
+            margin-bottom: 20px;
+            display: flex;
+            gap: 16px;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+        .post-meta .date {
+            color: var(--gray);
+        }
+        .post-hero {
+            width: 100%;
+            border-radius: var(--radius);
+            overflow: hidden;
+            margin-bottom: 40px;
+            position: relative;
+            background: linear-gradient(135deg, #2A2435 0%, #1F1B28 50%, #252030 100%);
+            height: 340px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .post-hero-inner {
+            text-align: center;
+            z-index: 1;
+        }
+        .post-hero-inner .brand-tag {
+            font-size: 13px;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: var(--gold);
+            margin-bottom: 12px;
+            font-family: 'Inter', sans-serif;
+            font-weight: 600;
+        }
+        .post-hero-inner h1 {
+            font-size: 36px;
+            color: #fff;
+            line-height: 1.25;
+            max-width: 620px;
+            margin: 0 auto;
+        }
+        .post-hero::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(ellipse at center, transparent 30%, var(--black-deep) 100%);
+        }
+        .post-body h2 {
+            font-size: 28px;
+            margin: 44px 0 18px;
+            color: var(--gold);
+        }
+        .post-body h3 {
+            font-size: 22px;
+            margin: 32px 0 14px;
+            color: #fff;
+        }
+        .post-body p {
+            color: var(--cream);
+            margin-bottom: 18px;
+            font-size: 16px;
+        }
+        .post-body ul, .post-body ol {
+            margin: 0 0 22px 20px;
+            color: var(--cream);
+        }
+        .post-body li {
+            margin-bottom: 10px;
+        }
+        .post-body li strong, .post-body p strong {
+            color: var(--gold);
+        }
+        .post-body a:not(.btn-gold) {
+            color: var(--gold-light);
+        }
+        .callout {
+            background: rgba(212,175,55,0.08);
+            border-left: 3px solid var(--gold);
+            padding: 22px 26px;
+            margin: 32px 0;
+            border-radius: 0 var(--radius) var(--radius) 0;
+        }
+        .callout p {
+            margin-bottom: 0;
+            color: var(--cream);
+        }
+        .callout strong {
+            color: var(--gold);
+        }
+        .verdict {
+            background: var(--black-light);
+            border: 1px solid rgba(212,175,55,0.2);
+            border-radius: var(--radius);
+            padding: 32px;
+            margin: 40px 0;
+            text-align: center;
+        }
+        .verdict h3 {
+            color: var(--gold);
+            margin-bottom: 12px;
+        }
+        .verdict .score {
+            font-size: 48px;
+            font-weight: 600;
+            background: var(--gold-light);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin: 12px 0;
+        }
+        .verdict p {
+            font-size: 15px;
+        }
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+            margin: 28px 0;
+        }
+        .product-card {
+            background: var(--black-light);
+            border: 1px solid rgba(212,175,55,0.12);
+            border-radius: var(--radius);
+            padding: 22px;
+            transition: var(--transition);
+        }
+        .product-card:hover {
+            border-color: var(--gold);
+            transform: translateY(-4px);
+        }
+        .product-card h4 {
+            color: #fff;
+            font-size: 17px;
+            margin-bottom: 8px;
+        }
+        .product-card .price {
+            color: var(--gold);
+            font-size: 18px;
+            font-weight: 600;
+            margin-bottom: 6px;
+        }
+        .product-card .price .was {
+            color: var(--gray);
+            text-decoration: line-through;
+            font-size: 14px;
+            margin-right: 8px;
+            font-weight: 400;
+        }
+        .product-card .off {
+            display: inline-block;
+            font-size: 11px;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            color: var(--black-deep);
+            background: var(--gold);
+            border-radius: 3px;
+            padding: 2px 8px;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+        .product-card p {
+            color: var(--gray);
+            font-size: 14px;
+        }
+        .product-card a {
+            color: var(--gold);
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 600;
+            display: inline-block;
+            margin-top: 10px;
+        }
+        .product-card a:hover {
+            color: var(--gold-light);
+        }
+        .deal-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 15px;
+            margin: 26px 0;
+        }
+        .deal-table th {
+            text-align: left;
+            font-size: 11px;
+            letter-spacing: 1.4px;
+            text-transform: uppercase;
+            color: var(--gold);
+            border-bottom: 1px solid rgba(212,175,55,0.25);
+            padding: 10px 12px;
+            font-weight: 600;
+        }
+        .deal-table td {
+            padding: 12px;
+            border-bottom: 1px solid rgba(212,175,55,0.1);
+            color: var(--cream);
+        }
+        .deal-table td.num {
+            color: var(--gold);
+            font-weight: 600;
+            white-space: nowrap;
+        }
+        .deal-table td .strike {
+            color: var(--gray);
+            text-decoration: line-through;
+            margin-right: 6px;
+            font-weight: 400;
+        }
+        .section-divider {
+            width: 80px;
+            height: 2px;
+            background: var(--gold-light);
+            margin: 48px auto;
+            border-radius: 2px;
+        }
+        .cta-box {
+            background: linear-gradient(135deg, #241E2E, #1A1722);
+            border: 1px solid rgba(212,175,55,0.25);
+            border-radius: var(--radius);
+            padding: 34px;
+            text-align: center;
+            margin: 40px 0;
+        }
+        .cta-box h3 {
+            color: #fff;
+            margin-bottom: 10px;
+            font-size: 24px;
+        }
+        .cta-box p {
+            color: var(--gray);
+            font-size: 15px;
+            margin-bottom: 22px;
+        }
+        .btn-gold {
+            display: inline-block;
+            background: var(--gold);
+            color: var(--black-deep);
+            padding: 14px 34px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 14px;
+            letter-spacing: 0.6px;
+            transition: var(--transition);
+        }
+        .btn-gold:hover {
+            background: var(--gold-light);
+            transform: translateY(-2px);
+            box-shadow: var(--shadow);
+        }
+        footer {
+            border-top: 1px solid rgba(212,175,55,0.12);
+            padding: 48px 0;
+            text-align: center;
+            color: var(--gray);
+            font-size: 14px;
+        }
+        footer a {
+            color: var(--gold);
+            text-decoration: none;
+        }
+        @media(max-width: 768px) {
+            .product-grid { grid-template-columns: 1fr; }
+            .post-hero-inner h1 { font-size: 26px; }
+            .post-hero { height: 300px; padding: 0 22px; }
+            .deal-table { font-size: 13px; }
+            .deal-table th, .deal-table td { padding: 8px 6px; }
+            .verdict, .cta-box { padding: 24px 20px; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">LuxCurate</a>
+        <nav class="nav-links">
+            <a href="../index.html#featured">Reviews</a>
+            <a href="../index.html#categories">Categories</a>
+            <a href="../index.html#subscribe">Subscribe</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="breadcrumb"><a href="../index.html">Home</a> &mdash; <a href="../index.html#featured">Watches</a> &mdash; Movadocompanystore</div>
+
+    <div class="post-hero">
+        <div class="post-hero-inner">
+            <div class="brand-tag">Movadocompanystore</div>
+            <h1>Movado Company Store: shop the code, not the sale banner</h1>
+        </div>
+    </div>
+
+    <div class="post-meta">
+        <span class="rating">&#9733;&#9733;&#9733;&#9733;&#9734;</span>
+        <span class="cat">Watches</span>
+        <span class="date">March 14, 2026 &middot; 7 min read</span>
+    </div>
+
+    <div class="post-body">
+        <p>The Movado Company Store banner offers an extra 30 percent off with code PREVIEW, and the same page prints the words exclusions apply more than once — beside the code, and again on the items that will not take it. That repetition is the entire shopping guide. This is a single outlet selling ten watch and jewellery brands at once, so which brand and which item you land on decides whether the discount applies at all, and a basket built in the wrong order can miss it by one click.</p>
+        <h2>The discount is a filter, not a sale</h2>
+        <p>Treat PREVIEW as a filter you apply before you fall for anything. The store states plainly that Movado Company Stores, online and in retail locations, are the official outlets of Movado Group, and the brand wall runs Movado, Coach, Hugo Boss, Tommy Hilfiger, Lacoste, Olivia Burton, Calvin Klein, MVMT, Ebel and Concord. Those ten names do not behave the same way under a promotion. Some listings sit under a feature block and carry a price with the code already applied; others are flagged in the link text as excluded from the code, and the bangles and mini watch pieces are flagged the same way. Read that flag before you read the price.</p>
+        <h2>Four levers, and one warning about former prices</h2>
+        <p>The page spreads its offer across four levers — the code, the free-shipping line at $35, engraving at $10 and the buy-online-collect-in-store route — and the outlet sells those four as a package. The store also states that discounts may not be based on former prices, which is worth remembering when a struck-through figure makes an outlet price look like a bargain: the honest comparison is between this outlet and the same watch sold elsewhere, or between two outlets, not between the current price and a number the page chose to show.</p>
+        <table class="deal-table">
+            <thead><tr><th>Route</th><th>What it is</th><th>What to check</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Code PREVIEW</td><td>extra 30% off selected items</td><td>exclusions apply, and some items are marked as excluded from the code</td></tr>
+            <tr>
+            <td>Free shipping</td><td>on orders of $35 or more</td><td>a single watch clears it; a strap or a small piece may not</td></tr>
+            <tr>
+            <td>Buy online, pick up in store</td><td>order online, collect at a store</td><td>the practical way to sort bracelet sizing</td></tr>
+            <tr>
+            <td>Engraving</td><td>now $10 for a limited time</td><td>only on the personalised gifts in the gift guide</td></tr>
+            <tr>
+            <td>Shop by shape</td><td>case-shape filter, square and rectangle included</td><td>narrows faster than a brand filter when you know the shape you want</td></tr>
+            <tr>
+            <td>Jewellery</td><td>bangles, bracelets and necklaces from several of the brands</td><td>sold beside the watches but coded and priced separately</td></tr>
+            <tr>
+            <td>Extended warranty</td><td>offered alongside the product</td><td>decide before paying, since it cannot be added afterwards</td></tr>
+            <tr>
+            <td>Financing</td><td>Affirm is listed as an option</td><td>a payment plan spreads the price, it does not lower it</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=46b7YnkPJsmE0TeLBBe_aY_bSwx6FAyF796UybV9N7KjEx1XUhre6M1XLqChXSA3kFhA6CIMv8l8988r_aRY2Ak_bkTgPtsjtWOb8ZhN5Q_c_c&new=https%3A%2F%2Fwww.movadocompanystore.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Movadocompanystore</a>.</p>
+        <h2>Watches and jewellery are two different carts</h2>
+        <p>The store mixes jewellery into the same navigation as watches — bangles and bracelets from Movado, Hugo Boss and Olivia Burton sit in their own section, and there is a separate all-jewellery entry point. That is convenient and slightly dangerous, because the two categories answer different questions. A watch is bought for a movement, a case size and a strap; a bracelet is bought for fit and for whether it will be worn with the watch. Buying both in one order is fine, but decide each on its own terms, and remember that the excluded-from-code flags cluster around the small jewellery pieces rather than around the watches.</p>
+        <h2>The $35 line and the small-order trap</h2>
+        <p>Free shipping starts at $35 or more, which almost any watch clears on its own and which a single strap, a jewellery piece or an engraving add-on may not. That is the one place where a second item can genuinely pay for itself: if the basket is below the line, adding a strap or a small piece can cost less than the shipping you would otherwise be charged. The reverse is also true, so do not add a $200 bracelet to save a shipping fee. Check the subtotal against the threshold before checkout rather than after the order is placed.</p>
+        <h2>Engraving, sizing and the store visit</h2>
+        <p>Two services on this site are worth more than the discount for the right buyer. Engraving is priced at $10 for a limited time, which turns a mid-priced watch into a gift with a date or initials on the caseback, and it is the cheapest personalisation in the group's range. Buying online and collecting in store solves the problem that outlet watch shopping has always had, which is fit: a bracelet sized in a store is a bracelet that gets worn, and a bracelet sized by guesswork gets returned. If a store is near you, order online and collect there.</p>
+        <h2>Six checks before checkout</h2>
+        <ul>
+            <li>Confirm the item is not marked as excluded from code PREVIEW before you count the 30 percent as yours.</li>
+            <li>Apply the code and watch the total change, rather than assuming it applied.</li>
+            <li>Check the subtotal against the $35 free-shipping line.</li>
+            <li>Decide on the extended warranty before paying, because it is offered at the point of sale.</li>
+            <li>Use the case-shape filter if you already know the shape you want — square and rectangle are both filterable.</li>
+            <li>If a nearby store exists, choose pick-up and get the bracelet sized there.</li>
+        </ul>
+        <blockquote><p>An outlet does not sell cheaper watches. It sells the same watches through a different door, and the code only opens some of them.</p></blockquote>
+        <h2>The order to shop in</h2>
+        <p>Pick the shape and the brand first, because those two choices decide whether the code applies at all. Then pick the piece within that brand, check the exclusion flag on the exact listing, and only then compare the outlet price against another outlet rather than against the crossed-out number. Add engraving if the watch is a gift and the caseback will take it. Reach the $35 line with something you wanted rather than something you found, and finish with the warranty decision so it is a decision and not a default.</p>
+        <h2>What to skip</h2>
+        <p>Skip the crossed-out number entirely: the store itself warns that discounts may not be based on former prices, so a struck-through figure is context, not evidence. Skip a second strap in the same colour for the same watch, because straps are the item most often bought twice and worn once. Skip the extended warranty on a cheap quartz piece and consider it on anything with a mechanical movement. Skip personalised engraving if the watch might be resold, since initials on a caseback narrow the next buyer to almost nobody. And skip buying a bracelet for someone whose wrist you have not measured, however good the code makes the price.</p>
+        <div class="cta-box">
+            <p><a class="btn-gold" href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=46b7YnkPJsmE0TeLBBe_aY_bSwx6FAyF796UybV9N7KjEx1XUhre6M1XLqChXSA3kFhA6CIMv8l8988r_aRY2Ak_bkTgPtsjtWOb8ZhN5Q_c_c&new=https%3A%2F%2Fwww.movadocompanystore.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Movado Company Store</a></p>
+        </div>
+        <p>Prices, code terms and exclusions are as shown on the store, and the engraving offer is described there as limited. Outlet stock moves quickly, so confirm the current price and the code's exclusions on the listing itself.</p>
+        <p style="font-size:13px;color:#888;">Movadocompanystore 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=46b7YnkPJsmE0TeLBBe_aY_bSwx6FAyF796UybV9N7KjEx1XUhre6M1XLqChXSA3kFhA6CIMv8l8988r_aRY2Ak_bkTgPtsjtWOb8ZhN5Q_c_c&new=https%3A%2F%2Fwww.movadocompanystore.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer>
+    <div class="container">
+        <p><a href="../index.html">LuxCurate Reviews</a> &mdash; Independent reviews of premium lifestyle goods. &copy; 2026</p>
+    </div>
+</footer>
+
+</body>
+</html>

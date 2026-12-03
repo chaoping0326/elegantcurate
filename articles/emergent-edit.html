@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emergent: The Shortest Path From Idea to Working Prototype | LuxCurate Reviews</title>
+    <meta name="description" content="How to use Emergent (app.emergent.sh) without wasting the free start: one screen, one prompt, four claims to verify, and the checks that prove it worked.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        :root {
+            --black-deep: #110F17; --black-light: #1A1722; --gold: #D4AF37; --gold-light: #E8CB88;
+            --cream: #F8F5F0; --gray: #77727A; --shadow: 0 8px 24px rgba(0,0,0,0.25);
+            --transition: all 0.35s ease; --radius: 10px;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background: var(--black-deep);
+            color: var(--cream);
+            line-height: 1.8;
+            background-image: radial-gradient(rgba(212,175,55,0.04) 1px, transparent 1px);
+            background-size: 30px 30px;
+        }
+        h1, h2, h3, h4 {
+            font-family: 'Playfair Display', serif;
+            font-weight: 500;
+        }
+        .container {
+            max-width: 1260px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 999;
+            background: rgba(17,15,23,0.92);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(212,175,55,0.12);
+        }
+        .nav-wrap {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 76px;
+        }
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 24px;
+            color: var(--gold);
+            text-decoration: none;
+        }
+        .nav-links a {
+            color: var(--cream);
+            text-decoration: none;
+            margin-left: 32px;
+            font-size: 15px;
+            transition: var(--transition);
+        }
+        .nav-links a:hover {
+            color: var(--gold);
+        }
+        .article-wrap {
+            max-width: 840px;
+            margin: 60px auto;
+        }
+        .breadcrumb {
+            color: var(--gray);
+            font-size: 13px;
+            margin-bottom: 16px;
+        }
+        .breadcrumb a {
+            color: var(--gray);
+            text-decoration: none;
+        }
+        .breadcrumb a:hover {
+            color: var(--gold);
+        }
+        .post-meta {
+            color: var(--gold);
+            font-size: 14px;
+            margin-bottom: 20px;
+            display: flex;
+            gap: 16px;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+        .post-meta .date {
+            color: var(--gray);
+        }
+        .post-hero {
+            width: 100%;
+            border-radius: var(--radius);
+            overflow: hidden;
+            margin-bottom: 40px;
+            position: relative;
+            background: linear-gradient(135deg, #2A2435 0%, #1F1B28 50%, #252030 100%);
+            height: 340px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .post-hero-inner {
+            text-align: center;
+            z-index: 1;
+        }
+        .post-hero-inner .brand-tag {
+            font-size: 13px;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: var(--gold);
+            margin-bottom: 12px;
+            font-family: 'Inter', sans-serif;
+            font-weight: 600;
+        }
+        .post-hero-inner h1 {
+            font-size: 36px;
+            color: #fff;
+            line-height: 1.25;
+            max-width: 620px;
+            margin: 0 auto;
+        }
+        .post-hero::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(ellipse at center, transparent 30%, var(--black-deep) 100%);
+        }
+        .post-body h2 {
+            font-size: 28px;
+            margin: 44px 0 18px;
+            color: var(--gold);
+        }
+        .post-body h3 {
+            font-size: 22px;
+            margin: 32px 0 14px;
+            color: #fff;
+        }
+        .post-body p {
+            color: var(--cream);
+            margin-bottom: 18px;
+            font-size: 16px;
+        }
+        .post-body ul, .post-body ol {
+            margin: 0 0 22px 20px;
+            color: var(--cream);
+        }
+        .post-body li {
+            margin-bottom: 10px;
+        }
+        .post-body li strong, .post-body p strong {
+            color: var(--gold);
+        }
+        .post-body a:not(.btn-gold) {
+            color: var(--gold-light);
+        }
+        .callout {
+            background: rgba(212,175,55,0.08);
+            border-left: 3px solid var(--gold);
+            padding: 22px 26px;
+            margin: 32px 0;
+            border-radius: 0 var(--radius) var(--radius) 0;
+        }
+        .callout p {
+            margin-bottom: 0;
+            color: var(--cream);
+        }
+        .callout strong {
+            color: var(--gold);
+        }
+        .verdict {
+            background: var(--black-light);
+            border: 1px solid rgba(212,175,55,0.2);
+            border-radius: var(--radius);
+            padding: 32px;
+            margin: 40px 0;
+            text-align: center;
+        }
+        .verdict h3 {
+            color: var(--gold);
+            margin-bottom: 12px;
+        }
+        .verdict .score {
+            font-size: 48px;
+            font-weight: 600;
+            background: var(--gold-light);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin: 12px 0;
+        }
+        .verdict p {
+            font-size: 15px;
+        }
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+            margin: 28px 0;
+        }
+        .product-card {
+            background: var(--black-light);
+            border: 1px solid rgba(212,175,55,0.12);
+            border-radius: var(--radius);
+            padding: 22px;
+            transition: var(--transition);
+        }
+        .product-card:hover {
+            border-color: var(--gold);
+            transform: translateY(-4px);
+        }
+        .product-card h4 {
+            color: #fff;
+            font-size: 17px;
+            margin-bottom: 8px;
+        }
+        .product-card .price {
+            color: var(--gold);
+            font-size: 18px;
+            font-weight: 600;
+            margin-bottom: 6px;
+        }
+        .product-card .price .was {
+            color: var(--gray);
+            text-decoration: line-through;
+            font-size: 14px;
+            margin-right: 8px;
+            font-weight: 400;
+        }
+        .product-card .off {
+            display: inline-block;
+            font-size: 11px;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            color: var(--black-deep);
+            background: var(--gold);
+            border-radius: 3px;
+            padding: 2px 8px;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+        .product-card p {
+            color: var(--gray);
+            font-size: 14px;
+        }
+        .product-card a {
+            color: var(--gold);
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 600;
+            display: inline-block;
+            margin-top: 10px;
+        }
+        .product-card a:hover {
+            color: var(--gold-light);
+        }
+        .deal-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 15px;
+            margin: 26px 0;
+        }
+        .deal-table th {
+            text-align: left;
+            font-size: 11px;
+            letter-spacing: 1.4px;
+            text-transform: uppercase;
+            color: var(--gold);
+            border-bottom: 1px solid rgba(212,175,55,0.25);
+            padding: 10px 12px;
+            font-weight: 600;
+        }
+        .deal-table td {
+            padding: 12px;
+            border-bottom: 1px solid rgba(212,175,55,0.1);
+            color: var(--cream);
+        }
+        .deal-table td.num {
+            color: var(--gold);
+            font-weight: 600;
+            white-space: nowrap;
+        }
+        .deal-table td .strike {
+            color: var(--gray);
+            text-decoration: line-through;
+            margin-right: 6px;
+            font-weight: 400;
+        }
+        .section-divider {
+            width: 80px;
+            height: 2px;
+            background: var(--gold-light);
+            margin: 48px auto;
+            border-radius: 2px;
+        }
+        .cta-box {
+            background: linear-gradient(135deg, #241E2E, #1A1722);
+            border: 1px solid rgba(212,175,55,0.25);
+            border-radius: var(--radius);
+            padding: 34px;
+            text-align: center;
+            margin: 40px 0;
+        }
+        .cta-box h3 {
+            color: #fff;
+            margin-bottom: 10px;
+            font-size: 24px;
+        }
+        .cta-box p {
+            color: var(--gray);
+            font-size: 15px;
+            margin-bottom: 22px;
+        }
+        .btn-gold {
+            display: inline-block;
+            background: var(--gold);
+            color: var(--black-deep);
+            padding: 14px 34px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 14px;
+            letter-spacing: 0.6px;
+            transition: var(--transition);
+        }
+        .btn-gold:hover {
+            background: var(--gold-light);
+            transform: translateY(-2px);
+            box-shadow: var(--shadow);
+        }
+        footer {
+            border-top: 1px solid rgba(212,175,55,0.12);
+            padding: 48px 0;
+            text-align: center;
+            color: var(--gray);
+            font-size: 14px;
+        }
+        footer a {
+            color: var(--gold);
+            text-decoration: none;
+        }
+        @media(max-width: 768px) {
+            .product-grid { grid-template-columns: 1fr; }
+            .post-hero-inner h1 { font-size: 26px; }
+            .post-hero { height: 300px; padding: 0 22px; }
+            .deal-table { font-size: 13px; }
+            .deal-table th, .deal-table td { padding: 8px 6px; }
+            .verdict, .cta-box { padding: 24px 20px; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">LuxCurate</a>
+        <nav class="nav-links">
+            <a href="../index.html#featured">Reviews</a>
+            <a href="../index.html#categories">Categories</a>
+            <a href="../index.html#subscribe">Subscribe</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="breadcrumb"><a href="../index.html">Home</a> &mdash; <a href="../index.html#featured">AI Tools</a> &mdash; Emergent</div>
+
+    <div class="post-hero">
+        <div class="post-hero-inner">
+            <div class="brand-tag">Emergent</div>
+            <h1>Emergent: The Shortest Path From Idea to Working Prototype</h1>
+        </div>
+    </div>
+
+    <div class="post-meta">
+        <span class="rating">&#9733;&#9733;&#9733;&#9733;&#9734;</span>
+        <span class="cat">AI Tools</span>
+        <span class="date">November 10, 2026 &middot; 7 min read</span>
+    </div>
+
+    <div class="post-body">
+        <p>The fastest way to lose an afternoon with an AI app builder is to describe your entire business in the first prompt. Everything arrives at once — a homepage, a dashboard, a login, a payment button — and none of it quite works. The shorter path runs the other way: choose one screen, describe it in the words you would use to brief a friend, then let the tool earn the second screen. You describe an idea, it returns a running web app, and your real job is to narrow the idea until the thing it returns is something you can test.</p>
+        <p>That framing matters because the page makes four separate promises, and they are easy to blur into one. Frontend plus backend. Apps without an IDE. A live, hosted app. Code you own. Read them as four things to verify rather than one slogan.</p>
+        <h2>Decide the Prototype Before You Type</h2>
+        <p>Five decisions turn a vague idea into a prompt that produces something reviewable. Make them on paper first; each one you skip comes back as a screen you did not want.</p>
+        <table class="deal-table">
+            <thead><tr><th>Decision</th><th>Write it as</th><th>Leave out for now</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Who it is for</td><td>One line: the user, and the moment they open it</td><td>Personas, market research, competitor notes</td></tr>
+            <tr>
+            <td>The one action</td><td>The single button or form the user has to complete</td><td>Every other feature you have thought of</td></tr>
+            <tr>
+            <td>What data exists</td><td>Two or three fields with one example record filled in</td><td>Imports, integrations, migrations</td></tr>
+            <tr>
+            <td>What done looks like</td><td>The exact screen you want to see working at the end</td><td>Brand system, polish, animations</td></tr>
+            <tr>
+            <td>How people get in</td><td>Whether anyone needs an account at all</td><td>Roles, permissions, team invites</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=6cccKnF4EfRoI5retVtOJxvrGMGBmtKH0bA_bDPxwKT_brMuWEh_bWT6Jhi7_axfVBgjqVwRIN3za4w44lZdv4EediSo67JV4BF6UN4qTA_c_c&new=https%3A%2F%2Fwww.emergent.sh%2F" target="_blank" rel="sponsored nofollow noopener">Try Emergent</a>.</p>
+        <p>If you cannot fill in the middle column for all five rows, you are still deciding what to build. That is the cheapest stage to be wrong in, so spend the ten minutes there rather than the ten prompts later.</p>
+        <h2>The Entry Point on the Page</h2>
+        <p>The front door is the prompt field itself — describe your idea, and sign in with Google, Apple, email, phone or SSO to keep it. You are free to start, so the first session costs you nothing but attention: paste a one-paragraph description, let it generate, and look at what comes back before you invest in detail. The page also shows the kinds of builds the tool is aimed at — ecommerce, restaurant, portfolio, real estate, wedding and church website examples alongside app-style product screens. That gallery is a menu of starting shapes, not decoration.</p>
+        <h2>A Prompt That Survives the First Build</h2>
+        <p>Structure beats adjectives. A prompt that names the screen, the fields, the states and the boundaries comes back closer to usable, and it is easier to correct afterwards because you can point at the part that is wrong.</p>
+        <ul>
+            <li>Name the one screen and who is looking at it, in the first sentence.</li>
+            <li>List the fields with their types and one realistic example value, not placeholders.</li>
+            <li>Say what the empty, success and error states look like. Most generated prototypes fall apart here.</li>
+            <li>State what should not exist yet — no payments, no email sending, no admin panel.</li>
+            <li>Describe the visual direction in one line: audience, tone, and one shared reference.</li>
+        </ul>
+        <h2>Borrow the Closest Example, Then Change One Thing</h2>
+        <p>The examples on the landing page tell you the vocabulary this tool already knows. If you are building a booking flow, start from the shape of a booking app and change the domain rather than describing it from scratch. One substitution at a time keeps the output comparable, so you can see whether the change you asked for is the change you got. If your idea is genuinely unusual, describe it plainly and expect two rounds of correction instead of one.</p>
+        <h2>How to Verify the Output in Ten Minutes</h2>
+        <p>The page promises a live, hosted app, so <strong>the first test is functional rather than visual</strong>. Open the hosted URL on a phone, not the laptop you generated it on, and walk through these checks in order. If two fail, fix those before asking for anything new.</p>
+        <ul>
+            <li>Does the URL load on mobile data, without a login wall you cannot pass?</li>
+            <li>Does the form save, and does the record survive a refresh?</li>
+            <li>Does the empty state make sense to someone who has never seen the app?</li>
+            <li>Can you change one line of copy and see it change in the running app?</li>
+            <li>Does the second screen still match the first, or has the design drifted?</li>
+            <li>Can you get the code out, and does it run somewhere else?</li>
+        </ul>
+        <h2>The Second Prompt Is Where Scope Creeps</h2>
+        <p>Most of these projects fail at prompt three, not prompt one. The first build is narrow because you had nothing to protect; by the third you are adding accounts, notifications and a second user type, and the working thing from prompt one stops being testable. Keep a written list of done and next, and add one item per round. If a request cannot be said in one sentence with one success condition, split it.</p>
+        <h2>What "Code You Own" Should Mean to You</h2>
+        <p>Ownership is the claim worth testing hardest, because it changes what you are buying. Before you invest real time, confirm you can export the project, run it locally, and see which dependencies it leans on. If you can, this is a fast route to a codebase you keep. If you cannot, treat it as a prototype rather than a product — useful for showing someone the idea, not a place to build the thing you intend to run for years. A prototype whose data lives only inside the builder is a demo, however good it looks.</p>
+        <h2>What to Skip</h2>
+        <p>Skip authentication unless the app is meaningless without it. Skip payments until someone has said they would pay. Skip the logo and the colour palette — a prototype's job is to answer a question, and none of those answer it. Skip the comparison shopping too: the page pitches itself against Lovable, Replit, Cursor and Bubble, and four landing pages will not tell you what one working screen tells you in five minutes. And do not rebuild from scratch when the output is 70% right; the last 30% is where the value is.</p>
+        <blockquote><p>A prototype is not a smaller product. It is the one screen that proves the idea to one person who would use it.</p></blockquote>
+        <h2>The Short Version</h2>
+        <p>Write down the user, the one action, two or three fields and the meaning of done. Describe that, sign in, generate. Test the live app on a phone, check the data persists, then add one thing per round. Verify you can take the code with you before you trust it with anything that matters. Paid tiers are priced on the page; treat the free start as your evaluation period.</p>
+        <div class="cta-box">
+            <p><a class="btn-gold" href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=6cccKnF4EfRoI5retVtOJxvrGMGBmtKH0bA_bDPxwKT_brMuWEh_bWT6Jhi7_axfVBgjqVwRIN3za4w44lZdv4EediSo67JV4BF6UN4qTA_c_c&new=https%3A%2F%2Fwww.emergent.sh%2F" target="_blank" rel="sponsored nofollow noopener">Start building with Emergent</a></p>
+        </div>
+        <p>Features, example builds and plan limits are described on the page at the time of writing and can change, so confirm the current offer before committing.</p>
+        <p style="font-size:13px;color:#888;">Emergent 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=6cccKnF4EfRoI5retVtOJxvrGMGBmtKH0bA_bDPxwKT_brMuWEh_bWT6Jhi7_axfVBgjqVwRIN3za4w44lZdv4EediSo67JV4BF6UN4qTA_c_c&new=https%3A%2F%2Fwww.emergent.sh%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer>
+    <div class="container">
+        <p><a href="../index.html">LuxCurate Reviews</a> &mdash; Independent reviews of premium lifestyle goods. &copy; 2026</p>
+    </div>
+</footer>
+
+</body>
+</html>

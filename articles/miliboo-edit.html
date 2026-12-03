@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Miliboo : la livraison décide de la commande | LuxCurate Reviews</title>
+    <meta name="description" content="Livraison gratuite mais au rez-de-chaussée, expédition en 24/72h et 10 % dès 200 € avec le code BLACK. Comment préparer une commande de meuble.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        :root {
+            --black-deep: #110F17; --black-light: #1A1722; --gold: #D4AF37; --gold-light: #E8CB88;
+            --cream: #F8F5F0; --gray: #77727A; --shadow: 0 8px 24px rgba(0,0,0,0.25);
+            --transition: all 0.35s ease; --radius: 10px;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background: var(--black-deep);
+            color: var(--cream);
+            line-height: 1.8;
+            background-image: radial-gradient(rgba(212,175,55,0.04) 1px, transparent 1px);
+            background-size: 30px 30px;
+        }
+        h1, h2, h3, h4 {
+            font-family: 'Playfair Display', serif;
+            font-weight: 500;
+        }
+        .container {
+            max-width: 1260px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 999;
+            background: rgba(17,15,23,0.92);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(212,175,55,0.12);
+        }
+        .nav-wrap {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 76px;
+        }
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 24px;
+            color: var(--gold);
+            text-decoration: none;
+        }
+        .nav-links a {
+            color: var(--cream);
+            text-decoration: none;
+            margin-left: 32px;
+            font-size: 15px;
+            transition: var(--transition);
+        }
+        .nav-links a:hover {
+            color: var(--gold);
+        }
+        .article-wrap {
+            max-width: 840px;
+            margin: 60px auto;
+        }
+        .breadcrumb {
+            color: var(--gray);
+            font-size: 13px;
+            margin-bottom: 16px;
+        }
+        .breadcrumb a {
+            color: var(--gray);
+            text-decoration: none;
+        }
+        .breadcrumb a:hover {
+            color: var(--gold);
+        }
+        .post-meta {
+            color: var(--gold);
+            font-size: 14px;
+            margin-bottom: 20px;
+            display: flex;
+            gap: 16px;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+        .post-meta .date {
+            color: var(--gray);
+        }
+        .post-hero {
+            width: 100%;
+            border-radius: var(--radius);
+            overflow: hidden;
+            margin-bottom: 40px;
+            position: relative;
+            background: linear-gradient(135deg, #2A2435 0%, #1F1B28 50%, #252030 100%);
+            height: 340px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .post-hero-inner {
+            text-align: center;
+            z-index: 1;
+        }
+        .post-hero-inner .brand-tag {
+            font-size: 13px;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: var(--gold);
+            margin-bottom: 12px;
+            font-family: 'Inter', sans-serif;
+            font-weight: 600;
+        }
+        .post-hero-inner h1 {
+            font-size: 36px;
+            color: #fff;
+            line-height: 1.25;
+            max-width: 620px;
+            margin: 0 auto;
+        }
+        .post-hero::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(ellipse at center, transparent 30%, var(--black-deep) 100%);
+        }
+        .post-body h2 {
+            font-size: 28px;
+            margin: 44px 0 18px;
+            color: var(--gold);
+        }
+        .post-body h3 {
+            font-size: 22px;
+            margin: 32px 0 14px;
+            color: #fff;
+        }
+        .post-body p {
+            color: var(--cream);
+            margin-bottom: 18px;
+            font-size: 16px;
+        }
+        .post-body ul, .post-body ol {
+            margin: 0 0 22px 20px;
+            color: var(--cream);
+        }
+        .post-body li {
+            margin-bottom: 10px;
+        }
+        .post-body li strong, .post-body p strong {
+            color: var(--gold);
+        }
+        .post-body a:not(.btn-gold) {
+            color: var(--gold-light);
+        }
+        .callout {
+            background: rgba(212,175,55,0.08);
+            border-left: 3px solid var(--gold);
+            padding: 22px 26px;
+            margin: 32px 0;
+            border-radius: 0 var(--radius) var(--radius) 0;
+        }
+        .callout p {
+            margin-bottom: 0;
+            color: var(--cream);
+        }
+        .callout strong {
+            color: var(--gold);
+        }
+        .verdict {
+            background: var(--black-light);
+            border: 1px solid rgba(212,175,55,0.2);
+            border-radius: var(--radius);
+            padding: 32px;
+            margin: 40px 0;
+            text-align: center;
+        }
+        .verdict h3 {
+            color: var(--gold);
+            margin-bottom: 12px;
+        }
+        .verdict .score {
+            font-size: 48px;
+            font-weight: 600;
+            background: var(--gold-light);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin: 12px 0;
+        }
+        .verdict p {
+            font-size: 15px;
+        }
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+            margin: 28px 0;
+        }
+        .product-card {
+            background: var(--black-light);
+            border: 1px solid rgba(212,175,55,0.12);
+            border-radius: var(--radius);
+            padding: 22px;
+            transition: var(--transition);
+        }
+        .product-card:hover {
+            border-color: var(--gold);
+            transform: translateY(-4px);
+        }
+        .product-card h4 {
+            color: #fff;
+            font-size: 17px;
+            margin-bottom: 8px;
+        }
+        .product-card .price {
+            color: var(--gold);
+            font-size: 18px;
+            font-weight: 600;
+            margin-bottom: 6px;
+        }
+        .product-card .price .was {
+            color: var(--gray);
+            text-decoration: line-through;
+            font-size: 14px;
+            margin-right: 8px;
+            font-weight: 400;
+        }
+        .product-card .off {
+            display: inline-block;
+            font-size: 11px;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            color: var(--black-deep);
+            background: var(--gold);
+            border-radius: 3px;
+            padding: 2px 8px;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+        .product-card p {
+            color: var(--gray);
+            font-size: 14px;
+        }
+        .product-card a {
+            color: var(--gold);
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 600;
+            display: inline-block;
+            margin-top: 10px;
+        }
+        .product-card a:hover {
+            color: var(--gold-light);
+        }
+        .deal-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 15px;
+            margin: 26px 0;
+        }
+        .deal-table th {
+            text-align: left;
+            font-size: 11px;
+            letter-spacing: 1.4px;
+            text-transform: uppercase;
+            color: var(--gold);
+            border-bottom: 1px solid rgba(212,175,55,0.25);
+            padding: 10px 12px;
+            font-weight: 600;
+        }
+        .deal-table td {
+            padding: 12px;
+            border-bottom: 1px solid rgba(212,175,55,0.1);
+            color: var(--cream);
+        }
+        .deal-table td.num {
+            color: var(--gold);
+            font-weight: 600;
+            white-space: nowrap;
+        }
+        .deal-table td .strike {
+            color: var(--gray);
+            text-decoration: line-through;
+            margin-right: 6px;
+            font-weight: 400;
+        }
+        .section-divider {
+            width: 80px;
+            height: 2px;
+            background: var(--gold-light);
+            margin: 48px auto;
+            border-radius: 2px;
+        }
+        .cta-box {
+            background: linear-gradient(135deg, #241E2E, #1A1722);
+            border: 1px solid rgba(212,175,55,0.25);
+            border-radius: var(--radius);
+            padding: 34px;
+            text-align: center;
+            margin: 40px 0;
+        }
+        .cta-box h3 {
+            color: #fff;
+            margin-bottom: 10px;
+            font-size: 24px;
+        }
+        .cta-box p {
+            color: var(--gray);
+            font-size: 15px;
+            margin-bottom: 22px;
+        }
+        .btn-gold {
+            display: inline-block;
+            background: var(--gold);
+            color: var(--black-deep);
+            padding: 14px 34px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 14px;
+            letter-spacing: 0.6px;
+            transition: var(--transition);
+        }
+        .btn-gold:hover {
+            background: var(--gold-light);
+            transform: translateY(-2px);
+            box-shadow: var(--shadow);
+        }
+        footer {
+            border-top: 1px solid rgba(212,175,55,0.12);
+            padding: 48px 0;
+            text-align: center;
+            color: var(--gray);
+            font-size: 14px;
+        }
+        footer a {
+            color: var(--gold);
+            text-decoration: none;
+        }
+        @media(max-width: 768px) {
+            .product-grid { grid-template-columns: 1fr; }
+            .post-hero-inner h1 { font-size: 26px; }
+            .post-hero { height: 300px; padding: 0 22px; }
+            .deal-table { font-size: 13px; }
+            .deal-table th, .deal-table td { padding: 8px 6px; }
+            .verdict, .cta-box { padding: 24px 20px; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">LuxCurate</a>
+        <nav class="nav-links">
+            <a href="../index.html#featured">Reviews</a>
+            <a href="../index.html#categories">Categories</a>
+            <a href="../index.html#subscribe">Subscribe</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="breadcrumb"><a href="../index.html">Home</a> &mdash; <a href="../index.html#featured">Home & Living</a> &mdash; Miliboo</div>
+
+    <div class="post-hero">
+        <div class="post-hero-inner">
+            <div class="brand-tag">Miliboo</div>
+            <h1>Miliboo : la livraison décide de la commande</h1>
+        </div>
+    </div>
+
+    <div class="post-meta">
+        <span class="rating">&#9733;&#9733;&#9733;&#9733;&#9734;</span>
+        <span class="cat">Home & Living</span>
+        <span class="date">March 26, 2026 &middot; 7 min read</span>
+    </div>
+
+    <div class="post-body">
+        <p>Chez Miliboo, la livraison est gratuite, et c'est précisément là qu'il faut lire la petite ligne. La gratuité s'applique aux livraisons au rez-de-chaussée, avec une expédition annoncée sous 48 à 72 heures. Un canapé qui arrive devant l'immeuble n'est pas un canapé installé au troisième étage sans ascenseur. Cette seule condition change la façon de commander, bien avant de choisir la couleur du tissu.</p>
+        <h2>Ce que veut dire rez-de-chaussée</h2>
+        <p>Le site précise que la livraison gratuite vaut uniquement pour les livraisons au rez-de-chaussée. Concrètement, le transporteur dépose le colis au niveau de la rue ou du hall, pas dans l'appartement. Si vous habitez en étage, il faut donc prévoir deux choses : un ascenseur assez large pour les cartons, ou des bras pour monter. Un meuble arrive démonté, mais les colis restent volumineux et lourds. Mesurez la cage d'escalier et la porte avant de commander, pas après la livraison.</p>
+        <table class="deal-table">
+            <thead><tr><th>Budget</th><th>Ce que l'on trouve</th><th>À vérifier</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Moins de 100 €</td><td>Petit mobilier, assises d'appoint</td><td>Dimensions et poids du colis</td></tr>
+            <tr>
+            <td>100 à 140 €</td><td>Chaises, tabourets, petits rangements</td><td>Nombre de pièces à assembler</td></tr>
+            <tr>
+            <td>Autour de 200 €</td><td>Seuil du code BLACK</td><td>Frais de livraison hors rez-de-chaussée</td></tr>
+            <tr>
+            <td>460 à 580 €</td><td>Tables, canapés, meubles principaux</td><td>Accès et montage à deux</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=2875k4CAuvQG461OsuOsBoWvsfGhv68KHvkCOIAZA0PU0Q7ZbAy6FcpSc4NFPWDYUc0rZTU3RTjKtZRzC0KXkVOkW4i1qa_b3OSt8nA_c_c&new=http%3A%2F%2Fwww.miliboo.be" target="_blank" rel="sponsored nofollow noopener">Shop Miliboo</a>.</p>
+        <h2>Le code BLACK et son seuil</h2>
+        <p>La boutique propose <strong>10 % supplémentaires dès 200 € d'achat avec le code BLACK</strong>. Le mot important est « supplémentaires » : la remise s'ajoute à une promotion en cours, mais elle a un seuil. Si votre panier est à 190 €, ajouter un tabouret à 99,99 € pour dépasser les 200 € coûte plus que les 10 % rapportés. Le calcul se fait donc en deux temps : vérifier le total, puis vérifier si le code passe. Sur un meuble à 579,99 €, les 10 % représentent une vraie différence ; sur une petite commande, ils ne la justifient pas.</p>
+        <h2>Expédition en 24/72h : ce que cela couvre</h2>
+        <p>Le site annonce une <strong>expédition en 24/72h</strong>. C'est un délai de départ d'entrepôt, pas une promesse de livraison à votre porte le surlendemain. La distinction compte si vous emménagez : un colis expédié en 48 heures peut arriver plusieurs jours plus tard selon le transporteur et la région. Pour un déménagement, la bonne question n'est pas « quand part le colis » mais « quand puis-je être chez moi pour le réceptionner ». Commandez le lit et la table en premier, le reste ensuite.</p>
+        <h2>Les avis clients disent trois choses</h2>
+        <p>Les témoignages affichés sur la page reviennent sur la qualité des produits, la rapidité de livraison et l'emballage. Un client note que les chaises étaient bien emballées et le montage facile. Un autre parle de la communication et du sérieux de l'expédition. Ce sont des indicateurs utiles sur la partie logistique, qui est justement le point faible du meuble en ligne. En revanche, aucun avis ne parle de la tenue dans le temps : sur un canapé, c'est l'information qui manque, et elle ne s'obtient qu'en lisant la composition et les conseils d'entretien.</p>
+        <p>La liste à vérifier avant de valider :</p>
+        <ul>
+            <li>Mesurer la porte, l'ascenseur et l'escalier, pas seulement la pièce.</li>
+            <li>Vérifier si la livraison gratuite s'applique au rez-de-chaussée uniquement.</li>
+            <li>Contrôler le total du panier avant d'appliquer le code BLACK.</li>
+            <li>Lire la composition du tissu et les conseils d'entretien.</li>
+            <li>Compter le nombre de colis et prévoir une deuxième personne pour le montage.</li>
+            <li>Conserver l'emballage jusqu'à la vérification complète du meuble.</li>
+        </ul>
+        <h2>Le montage, la vraie variable</h2>
+        <p>Un meuble démonté se monte en une heure ou en une après-midi, selon la visserie et le nombre de pièces. Les avis mentionnent un montage facile sur les chaises, ce qui est cohérent avec des assises simples. Sur une table ou un canapé, prévoyez de la place au sol, un tournevis et un second adulte. Et vérifiez toutes les vis avant de serrer à fond : un meuble monté de travers se redémonte mal. Gardez la notice, elle sert pour un déménagement ultérieur.</p>
+        <h2>Collections et nouveautés : par où commencer</h2>
+        <p>La page d'accueil organise le catalogue en <strong>collections</strong> et en <strong>nouveautés</strong>, et cette distinction évite un piège classique : composer une pièce autour d'un meuble tout neuf dont la couleur sera indisponible dans six mois. Si vous achetez une table, regardez la collection à laquelle elle appartient, parce que les chaises assorties y sont souvent. Si vous achetez une pièce isolée, partez des nouveautés et acceptez qu'elles ne se complètent pas plus tard.</p>
+        <h2>Le petite prix, et ce qu'il faut accepter</h2>
+        <p>Les prix affichés vont d'environ <strong>89,99 €</strong> à <strong>579,99 €</strong> selon les produits. En bas de cette fourchette, on achète du mobilier d'appoint : tabourets, petites tables, rangements. Ce n'est pas un défaut, c'est un usage. Un tabouret à 89,99 € ne remplace pas un canapé à 579,99 €, et attendre du premier la tenue du second est la source de déception la plus fréquente. Définissez l'usage avant le budget, puis regardez ce que la fourchette permet.</p>
+        <blockquote><p>Un meuble gratuit devant l'immeuble coûte le prix d'un monte-charge. Vérifiez l'accès avant le prix.</p></blockquote>
+        <h2>Les erreurs à éviter</h2>
+        <p>Éviter de commander sans avoir mesuré l'accès : c'est la cause numéro un d'un meuble qui reste dans le hall. Éviter d'appliquer le code BLACK sans regarder le total, parce que le seuil de 200 € pousse à ajouter un article inutile. Éviter de choisir un tissu clair pour une pièce de passage sans lire les conseils d'entretien. Et éviter de jeter les cartons le jour de la livraison : un retour se fait dans l'emballage d'origine.</p>
+        <p>L'ordre qui fonctionne : définir l'usage, mesurer l'accès, choisir la collection, vérifier le seuil du code, prévoir le montage. La livraison gratuite et l'expédition rapide sont de vrais avantages, à condition d'avoir réglé la question du rez-de-chaussée avant de payer.</p>
+        <div class="cta-box">
+            <p><a class="btn-gold" href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=2875k4CAuvQG461OsuOsBoWvsfGhv68KHvkCOIAZA0PU0Q7ZbAy6FcpSc4NFPWDYUc0rZTU3RTjKtZRzC0KXkVOkW4i1qa_b3OSt8nA_c_c&new=http%3A%2F%2Fwww.miliboo.be" target="_blank" rel="sponsored nofollow noopener">Voir la boutique Miliboo</a></p>
+        </div>
+        <p>Les collections, les nouveautés et les promotions évoluent avec les arrivages. Mesurez, vérifiez le seuil de la remise et l'accès à votre logement, puis commandez : ce sont les trois points qui décident si un bon prix reste un bon achat.</p>
+        <p style="font-size:13px;color:#888;">Miliboo 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=2875k4CAuvQG461OsuOsBoWvsfGhv68KHvkCOIAZA0PU0Q7ZbAy6FcpSc4NFPWDYUc0rZTU3RTjKtZRzC0KXkVOkW4i1qa_b3OSt8nA_c_c&new=http%3A%2F%2Fwww.miliboo.be" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer>
+    <div class="container">
+        <p><a href="../index.html">LuxCurate Reviews</a> &mdash; Independent reviews of premium lifestyle goods. &copy; 2026</p>
+    </div>
+</footer>
+
+</body>
+</html>

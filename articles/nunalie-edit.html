@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nunalie: come leggere il catalogo senza sbagliare capo | LuxCurate Reviews</title>
+    <meta name="description" content="Maglieria, capispalla, pantaloni, abiti e borse: come orientarsi nel catalogo Nunalie, cosa guardare prima di scegliere e quali acquisti rimandare.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        :root {
+            --black-deep: #110F17; --black-light: #1A1722; --gold: #D4AF37; --gold-light: #E8CB88;
+            --cream: #F8F5F0; --gray: #77727A; --shadow: 0 8px 24px rgba(0,0,0,0.25);
+            --transition: all 0.35s ease; --radius: 10px;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background: var(--black-deep);
+            color: var(--cream);
+            line-height: 1.8;
+            background-image: radial-gradient(rgba(212,175,55,0.04) 1px, transparent 1px);
+            background-size: 30px 30px;
+        }
+        h1, h2, h3, h4 {
+            font-family: 'Playfair Display', serif;
+            font-weight: 500;
+        }
+        .container {
+            max-width: 1260px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 999;
+            background: rgba(17,15,23,0.92);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(212,175,55,0.12);
+        }
+        .nav-wrap {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 76px;
+        }
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 24px;
+            color: var(--gold);
+            text-decoration: none;
+        }
+        .nav-links a {
+            color: var(--cream);
+            text-decoration: none;
+            margin-left: 32px;
+            font-size: 15px;
+            transition: var(--transition);
+        }
+        .nav-links a:hover {
+            color: var(--gold);
+        }
+        .article-wrap {
+            max-width: 840px;
+            margin: 60px auto;
+        }
+        .breadcrumb {
+            color: var(--gray);
+            font-size: 13px;
+            margin-bottom: 16px;
+        }
+        .breadcrumb a {
+            color: var(--gray);
+            text-decoration: none;
+        }
+        .breadcrumb a:hover {
+            color: var(--gold);
+        }
+        .post-meta {
+            color: var(--gold);
+            font-size: 14px;
+            margin-bottom: 20px;
+            display: flex;
+            gap: 16px;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+        .post-meta .date {
+            color: var(--gray);
+        }
+        .post-hero {
+            width: 100%;
+            border-radius: var(--radius);
+            overflow: hidden;
+            margin-bottom: 40px;
+            position: relative;
+            background: linear-gradient(135deg, #2A2435 0%, #1F1B28 50%, #252030 100%);
+            height: 340px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .post-hero-inner {
+            text-align: center;
+            z-index: 1;
+        }
+        .post-hero-inner .brand-tag {
+            font-size: 13px;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: var(--gold);
+            margin-bottom: 12px;
+            font-family: 'Inter', sans-serif;
+            font-weight: 600;
+        }
+        .post-hero-inner h1 {
+            font-size: 36px;
+            color: #fff;
+            line-height: 1.25;
+            max-width: 620px;
+            margin: 0 auto;
+        }
+        .post-hero::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(ellipse at center, transparent 30%, var(--black-deep) 100%);
+        }
+        .post-body h2 {
+            font-size: 28px;
+            margin: 44px 0 18px;
+            color: var(--gold);
+        }
+        .post-body h3 {
+            font-size: 22px;
+            margin: 32px 0 14px;
+            color: #fff;
+        }
+        .post-body p {
+            color: var(--cream);
+            margin-bottom: 18px;
+            font-size: 16px;
+        }
+        .post-body ul, .post-body ol {
+            margin: 0 0 22px 20px;
+            color: var(--cream);
+        }
+        .post-body li {
+            margin-bottom: 10px;
+        }
+        .post-body li strong, .post-body p strong {
+            color: var(--gold);
+        }
+        .post-body a:not(.btn-gold) {
+            color: var(--gold-light);
+        }
+        .callout {
+            background: rgba(212,175,55,0.08);
+            border-left: 3px solid var(--gold);
+            padding: 22px 26px;
+            margin: 32px 0;
+            border-radius: 0 var(--radius) var(--radius) 0;
+        }
+        .callout p {
+            margin-bottom: 0;
+            color: var(--cream);
+        }
+        .callout strong {
+            color: var(--gold);
+        }
+        .verdict {
+            background: var(--black-light);
+            border: 1px solid rgba(212,175,55,0.2);
+            border-radius: var(--radius);
+            padding: 32px;
+            margin: 40px 0;
+            text-align: center;
+        }
+        .verdict h3 {
+            color: var(--gold);
+            margin-bottom: 12px;
+        }
+        .verdict .score {
+            font-size: 48px;
+            font-weight: 600;
+            background: var(--gold-light);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin: 12px 0;
+        }
+        .verdict p {
+            font-size: 15px;
+        }
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+            margin: 28px 0;
+        }
+        .product-card {
+            background: var(--black-light);
+            border: 1px solid rgba(212,175,55,0.12);
+            border-radius: var(--radius);
+            padding: 22px;
+            transition: var(--transition);
+        }
+        .product-card:hover {
+            border-color: var(--gold);
+            transform: translateY(-4px);
+        }
+        .product-card h4 {
+            color: #fff;
+            font-size: 17px;
+            margin-bottom: 8px;
+        }
+        .product-card .price {
+            color: var(--gold);
+            font-size: 18px;
+            font-weight: 600;
+            margin-bottom: 6px;
+        }
+        .product-card .price .was {
+            color: var(--gray);
+            text-decoration: line-through;
+            font-size: 14px;
+            margin-right: 8px;
+            font-weight: 400;
+        }
+        .product-card .off {
+            display: inline-block;
+            font-size: 11px;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            color: var(--black-deep);
+            background: var(--gold);
+            border-radius: 3px;
+            padding: 2px 8px;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+        .product-card p {
+            color: var(--gray);
+            font-size: 14px;
+        }
+        .product-card a {
+            color: var(--gold);
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 600;
+            display: inline-block;
+            margin-top: 10px;
+        }
+        .product-card a:hover {
+            color: var(--gold-light);
+        }
+        .deal-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 15px;
+            margin: 26px 0;
+        }
+        .deal-table th {
+            text-align: left;
+            font-size: 11px;
+            letter-spacing: 1.4px;
+            text-transform: uppercase;
+            color: var(--gold);
+            border-bottom: 1px solid rgba(212,175,55,0.25);
+            padding: 10px 12px;
+            font-weight: 600;
+        }
+        .deal-table td {
+            padding: 12px;
+            border-bottom: 1px solid rgba(212,175,55,0.1);
+            color: var(--cream);
+        }
+        .deal-table td.num {
+            color: var(--gold);
+            font-weight: 600;
+            white-space: nowrap;
+        }
+        .deal-table td .strike {
+            color: var(--gray);
+            text-decoration: line-through;
+            margin-right: 6px;
+            font-weight: 400;
+        }
+        .section-divider {
+            width: 80px;
+            height: 2px;
+            background: var(--gold-light);
+            margin: 48px auto;
+            border-radius: 2px;
+        }
+        .cta-box {
+            background: linear-gradient(135deg, #241E2E, #1A1722);
+            border: 1px solid rgba(212,175,55,0.25);
+            border-radius: var(--radius);
+            padding: 34px;
+            text-align: center;
+            margin: 40px 0;
+        }
+        .cta-box h3 {
+            color: #fff;
+            margin-bottom: 10px;
+            font-size: 24px;
+        }
+        .cta-box p {
+            color: var(--gray);
+            font-size: 15px;
+            margin-bottom: 22px;
+        }
+        .btn-gold {
+            display: inline-block;
+            background: var(--gold);
+            color: var(--black-deep);
+            padding: 14px 34px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 14px;
+            letter-spacing: 0.6px;
+            transition: var(--transition);
+        }
+        .btn-gold:hover {
+            background: var(--gold-light);
+            transform: translateY(-2px);
+            box-shadow: var(--shadow);
+        }
+        footer {
+            border-top: 1px solid rgba(212,175,55,0.12);
+            padding: 48px 0;
+            text-align: center;
+            color: var(--gray);
+            font-size: 14px;
+        }
+        footer a {
+            color: var(--gold);
+            text-decoration: none;
+        }
+        @media(max-width: 768px) {
+            .product-grid { grid-template-columns: 1fr; }
+            .post-hero-inner h1 { font-size: 26px; }
+            .post-hero { height: 300px; padding: 0 22px; }
+            .deal-table { font-size: 13px; }
+            .deal-table th, .deal-table td { padding: 8px 6px; }
+            .verdict, .cta-box { padding: 24px 20px; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">LuxCurate</a>
+        <nav class="nav-links">
+            <a href="../index.html#featured">Reviews</a>
+            <a href="../index.html#categories">Categories</a>
+            <a href="../index.html#subscribe">Subscribe</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="breadcrumb"><a href="../index.html">Home</a> &mdash; <a href="../index.html#featured">Lifestyle</a> &mdash; Nunalie</div>
+
+    <div class="post-hero">
+        <div class="post-hero-inner">
+            <div class="brand-tag">Nunalie</div>
+            <h1>Nunalie: come leggere il catalogo senza sbagliare capo</h1>
+        </div>
+    </div>
+
+    <div class="post-meta">
+        <span class="rating">&#9733;&#9733;&#9733;&#9733;&#9734;</span>
+        <span class="cat">Lifestyle</span>
+        <span class="date">March 2, 2026 &middot; 7 min read</span>
+    </div>
+
+    <div class="post-body">
+        <p>Su nunalie.it la home non chiede di scegliere un prodotto: chiede di scegliere una categoria. Maglieria, capispalla, pantaloni, abiti, borse, accessori, più due vetrine trasversali come Total Look e Wild State. È un modo di vendere che funziona solo se chi compra sa già quale pezzo gli manca, e che invece punisce chi apre il sito senza un'idea precisa, perché ogni sezione ha un numero diverso di occasioni d'uso e un modo diverso di sbagliare la taglia.</p>
+        <h2>Prima la categoria, poi il capo</h2>
+        <p>Il modo più rapido per non perdersi è decidere in anticipo quante volte indosserai il capo in un mese. Un maglione che metti tre volte a settimana vale qualsiasi prezzo di listino; un capospalla che indossi due volte l'anno va scelto solo se ti serve davvero. Le sezioni della home sono ordinate per famiglia di prodotto, non per occasione, quindi la domanda da farsi davanti a ogni immagine è sempre la stessa: questo capo sostituisce qualcosa che ho già consumato, oppure si aggiunge a un armadio già pieno?</p>
+        <table class="deal-table">
+            <thead><tr><th>Sezione</th><th>Cosa contiene</th><th>Guardala per prima se</th><th>Errore tipico</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Maglieria</td><td>Maglie e lavorati a maglia</td><td>Ti serve uno strato caldo da tutti i giorni</td><td>Comprare la taglia abituale su un capo pensato oversize</td></tr>
+            <tr>
+            <td>Capispalla</td><td>Giubbotti e cappotti</td><td>Hai già la base e ti manca lo strato esterno</td><td>Scegliere il colore prima della lunghezza</td></tr>
+            <tr>
+            <td>Pantaloni</td><td>Pantaloni di varie vestibilità</td><td>Vuoi cambiare la linea della parte bassa</td><td>Ignorare la vestibilità dichiarata in scheda</td></tr>
+            <tr>
+            <td>Abiti</td><td>Vestiti e tute</td><td>Ti serve un pezzo unico già composto</td><td>Comprare un abito per una sola sera</td></tr>
+            <tr>
+            <td>Borse</td><td>Borse e tracolle</td><td>Vuoi chiudere un outfit senza comprare altro</td><td>Sottovalutare le misure interne</td></tr>
+            <tr>
+            <td>Accessori</td><td>Dettagli e complementi</td><td>Cerchi un regalo o un tocco in più</td><td>Riempire il carrello di cose da pochi euro</td></tr>
+            <tr>
+            <td>Total Look</td><td>Look già abbinati</td><td>Non hai voglia di comporre l'outfit</td><td>Copiare il look senza adattarlo alla tua taglia</td></tr>
+            <tr>
+            <td>Wild State</td><td>La linea più caratterizzata del catalogo</td><td>Vuoi un pezzo riconoscibile</td><td>Abbinarlo ad altri capi già molto presenti</td></tr>
+            <tr>
+            <td>Black Shopping</td><td>La vetrina promozionale in evidenza</td><td>Cerchi un prezzo più basso su un capo che ti serve</td><td>Comprare solo perché è in vetrina</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=80dbZdyQTrgdV1_aIsKaYygYjwKZFiq_bIDn_bydPBi90lGyP_b1Xc0qd8_baYka2ZG3gYpPy7lzYE1lGFCwupbPqr15xV07e_a5vXeH73jg_c_c&new=https%3A%2F%2Fnunalie.it%2F" target="_blank" rel="sponsored nofollow noopener">Shop Nunalie</a>.</p>
+        <p>L'ultima riga è quella che costa di più. La sezione Black Shopping è la prima che si apre e l'ultima che dovresti guardare: se il capo non era nella tua lista prima di vedere lo sconto, non lo sarà dopo. Il modo corretto è partire dalla categoria che ti serve, trovare due o tre candidati e solo a quel punto controllare se uno di loro compare nella vetrina promozionale.</p>
+        <h2>Maglieria e capispalla: la parte che dura</h2>
+        <p>Sono le due sezioni in cui conviene spendere con calma, perché un maglione o un capospalla si indossano per mesi e si giudicano dopo molti lavaggi, non davanti allo specchio del camerino. Sulla maglieria la domanda non è il colore ma la mano del filato: un lavorato morbido che si allunga dopo tre uscite è un acquisto sbagliato anche se il prezzo era buono. Sui capispalla conta la lunghezza, perché è quella che decide con quali pantaloni e con quali scarpe il capo funziona.</p>
+        <p>Il consiglio pratico è comprare il capospalla pensando a quello che hai già sotto. Se l'armadio è fatto di maglieria sottile, un esterno voluminoso crea un effetto che non convince; se hai già capi importanti, meglio un esterno più lineare. Nunalie tiene le due categorie separate in home, e questo aiuta: puoi aprire Maglieria e Capispalla in due schede e verificare che i due pezzi scelti si parlino prima di aggiungerli al carrello.</p>
+        <h2>Pantaloni e abiti: la taglia decide tutto</h2>
+        <p>Sono le categorie in cui la vestibilità dichiarata in scheda vale più della fotografia. Un pantalone a vita alta e uno a vita bassa cambiano la linea del corpo anche se la taglia è la stessa, e un abito lungo o corto cambia l'occasione d'uso più del colore. Prima di ordinare, confronta le misure riportate nella scheda con un capo che ti sta bene, non con il numero che compri di solito: tra un marchio e l'altro lo stesso numero non significa la stessa cosa.</p>
+        <p>Un abito è il pezzo che più facilmente si compra per una sera sola. Se ti serve per un'occasione precisa, va benissimo, ma va valutato per quell'occasione: scarpe, borsa e strato esterno devono già essere nel tuo armadio. Se invece cerchi un abito da portare tutto l'anno, il criterio è la semplicità del taglio e la possibilità di aggiungere strati sopra e sotto. E la lunghezza si giudica dall'immagine del capo indossato, non dal nome del modello.</p>
+        <h2>Total Look: quando conviene copiare l'abbinamento</h2>
+        <p>Total Look è la sezione più comoda e la più rischiosa. Comoda perché risolve il problema di comporre un outfit e mostra subito come il marchio intende i capi; rischiosa perché un look pensato per una persona alta e magra non funziona automaticamente su chiunque. Il modo giusto di usarla è prendere l'idea e non il pacchetto: guarda quali categorie sono coinvolte, poi compra solo quella che ti manca davvero e sostituisci il resto con quello che hai.</p>
+        <p>Wild State è la linea che si distingue di più nel catalogo. Se il tuo armadio è già pieno di capi con stampe e dettagli, aggiungerla rischia di creare un outfit che grida; se invece hai una base neutra e ti manca un pezzo con carattere, è esattamente il posto dove guardare.</p>
+        <h2>Borse e accessori: la spesa facile da sbagliare</h2>
+        <p>Le borse si scelgono su tre misure, non sull'aspetto: quella interna, quella della tracolla e quella della base. Una borsa che non contiene il portafoglio o il computer che porti ogni giorno resta nell'armadio, qualunque sia il prezzo. Gli accessori hanno un problema opposto: costano poco singolarmente e quindi si accumulano, e alla fine dell'anno il totale supera quello di un capospalla che avresti usato tutti i giorni. Se devi scegliere dove mettere il budget, mettilo nella maglieria o nel capospalla.</p>
+        <h2>Il 10% della newsletter e il carrello</h2>
+        <p>La home propone l'iscrizione alla newsletter in cambio di uno sconto del 10% sul primo ordine, con l'invito a usarlo subito. È un risparmio reale, ma va trattato come tale: iscriviti, leggi le condizioni e l'importo minimo, e usa il codice su un capo che avresti comprato comunque. Se lo sconto ti spinge ad aggiungere un secondo pezzo solo per raggiungere una soglia, il risparmio si è già annullato. Le condizioni e la validità del codice cambiano, quindi controlla il messaggio di benvenuto prima di concludere l'ordine.</p>
+        <p>Un dettaglio utile: il sito segnala l'aggiunta al carrello con un messaggio in alto. Sembra banale, ma su un catalogo diviso in nove sezioni è facile perdere il conto. Prima di pagare riapri il carrello: quasi sempre c'è un accessorio di troppo e un capo che manca.</p>
+        <h2>Cinque cose da non comprare</h2>
+        <ul>
+            <li>Un capo della sezione Black Shopping che non era nella tua lista prima di vedere lo sconto.</li>
+            <li>Un abito per una sera sola senza aver verificato di avere già scarpe e borsa adatte.</li>
+            <li>La taglia abituale su un capo oversize solo perché è la taglia che compri sempre.</li>
+            <li>Un accessorio economico aggiunto per raggiungere la soglia dello sconto del 10%.</li>
+            <li>Un Total Look completo quando ti manca un solo pezzo per chiudere l'outfit.</li>
+        </ul>
+        <blockquote><p>Il catalogo si attraversa in un ordine solo: prima quello che ti serve, poi quello che ti piace, e la vetrina promozionale alla fine.</p></blockquote>
+        <div class="cta-box">
+            <p><a class="btn-gold" href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=80dbZdyQTrgdV1_aIsKaYygYjwKZFiq_bIDn_bydPBi90lGyP_b1Xc0qd8_baYka2ZG3gYpPy7lzYE1lGFCwupbPqr15xV07e_a5vXeH73jg_c_c&new=https%3A%2F%2Fnunalie.it%2F" target="_blank" rel="sponsored nofollow noopener">Vai allo shop Nunalie</a></p>
+        </div>
+        <p>Scegli la categoria che corrisponde a un bisogno reale, confronta le misure della scheda con un capo che già indossi e lascia la sezione promozionale come ultimo controllo. I prezzi e la disponibilità cambiano con le collezioni, quindi fai riferimento al prezzo indicato nella scheda del capo prima di completare l'ordine, e approfitta dello sconto di benvenuto solo su quello che avevi già deciso di comprare.</p>
+        <p style="font-size:13px;color:#888;">Nunalie 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=80dbZdyQTrgdV1_aIsKaYygYjwKZFiq_bIDn_bydPBi90lGyP_b1Xc0qd8_baYka2ZG3gYpPy7lzYE1lGFCwupbPqr15xV07e_a5vXeH73jg_c_c&new=https%3A%2F%2Fnunalie.it%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer>
+    <div class="container">
+        <p><a href="../index.html">LuxCurate Reviews</a> &mdash; Independent reviews of premium lifestyle goods. &copy; 2026</p>
+    </div>
+</footer>
+
+</body>
+</html>

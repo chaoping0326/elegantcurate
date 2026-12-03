@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Foreo: comprar el paso que falta, no el kit completo | LuxCurate Reviews</title>
+    <meta name="description" content="Cómo elegir entre los packs de Foreo: FAQ 202, BEAR 2, LUNA 5 LED y FAQ 502, qué incluye cada bundle y por qué el ahorro no es igual en todos.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        :root {
+            --black-deep: #110F17; --black-light: #1A1722; --gold: #D4AF37; --gold-light: #E8CB88;
+            --cream: #F8F5F0; --gray: #77727A; --shadow: 0 8px 24px rgba(0,0,0,0.25);
+            --transition: all 0.35s ease; --radius: 10px;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background: var(--black-deep);
+            color: var(--cream);
+            line-height: 1.8;
+            background-image: radial-gradient(rgba(212,175,55,0.04) 1px, transparent 1px);
+            background-size: 30px 30px;
+        }
+        h1, h2, h3, h4 {
+            font-family: 'Playfair Display', serif;
+            font-weight: 500;
+        }
+        .container {
+            max-width: 1260px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 999;
+            background: rgba(17,15,23,0.92);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(212,175,55,0.12);
+        }
+        .nav-wrap {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 76px;
+        }
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 24px;
+            color: var(--gold);
+            text-decoration: none;
+        }
+        .nav-links a {
+            color: var(--cream);
+            text-decoration: none;
+            margin-left: 32px;
+            font-size: 15px;
+            transition: var(--transition);
+        }
+        .nav-links a:hover {
+            color: var(--gold);
+        }
+        .article-wrap {
+            max-width: 840px;
+            margin: 60px auto;
+        }
+        .breadcrumb {
+            color: var(--gray);
+            font-size: 13px;
+            margin-bottom: 16px;
+        }
+        .breadcrumb a {
+            color: var(--gray);
+            text-decoration: none;
+        }
+        .breadcrumb a:hover {
+            color: var(--gold);
+        }
+        .post-meta {
+            color: var(--gold);
+            font-size: 14px;
+            margin-bottom: 20px;
+            display: flex;
+            gap: 16px;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+        .post-meta .date {
+            color: var(--gray);
+        }
+        .post-hero {
+            width: 100%;
+            border-radius: var(--radius);
+            overflow: hidden;
+            margin-bottom: 40px;
+            position: relative;
+            background: linear-gradient(135deg, #2A2435 0%, #1F1B28 50%, #252030 100%);
+            height: 340px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .post-hero-inner {
+            text-align: center;
+            z-index: 1;
+        }
+        .post-hero-inner .brand-tag {
+            font-size: 13px;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: var(--gold);
+            margin-bottom: 12px;
+            font-family: 'Inter', sans-serif;
+            font-weight: 600;
+        }
+        .post-hero-inner h1 {
+            font-size: 36px;
+            color: #fff;
+            line-height: 1.25;
+            max-width: 620px;
+            margin: 0 auto;
+        }
+        .post-hero::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(ellipse at center, transparent 30%, var(--black-deep) 100%);
+        }
+        .post-body h2 {
+            font-size: 28px;
+            margin: 44px 0 18px;
+            color: var(--gold);
+        }
+        .post-body h3 {
+            font-size: 22px;
+            margin: 32px 0 14px;
+            color: #fff;
+        }
+        .post-body p {
+            color: var(--cream);
+            margin-bottom: 18px;
+            font-size: 16px;
+        }
+        .post-body ul, .post-body ol {
+            margin: 0 0 22px 20px;
+            color: var(--cream);
+        }
+        .post-body li {
+            margin-bottom: 10px;
+        }
+        .post-body li strong, .post-body p strong {
+            color: var(--gold);
+        }
+        .post-body a:not(.btn-gold) {
+            color: var(--gold-light);
+        }
+        .callout {
+            background: rgba(212,175,55,0.08);
+            border-left: 3px solid var(--gold);
+            padding: 22px 26px;
+            margin: 32px 0;
+            border-radius: 0 var(--radius) var(--radius) 0;
+        }
+        .callout p {
+            margin-bottom: 0;
+            color: var(--cream);
+        }
+        .callout strong {
+            color: var(--gold);
+        }
+        .verdict {
+            background: var(--black-light);
+            border: 1px solid rgba(212,175,55,0.2);
+            border-radius: var(--radius);
+            padding: 32px;
+            margin: 40px 0;
+            text-align: center;
+        }
+        .verdict h3 {
+            color: var(--gold);
+            margin-bottom: 12px;
+        }
+        .verdict .score {
+            font-size: 48px;
+            font-weight: 600;
+            background: var(--gold-light);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin: 12px 0;
+        }
+        .verdict p {
+            font-size: 15px;
+        }
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+            margin: 28px 0;
+        }
+        .product-card {
+            background: var(--black-light);
+            border: 1px solid rgba(212,175,55,0.12);
+            border-radius: var(--radius);
+            padding: 22px;
+            transition: var(--transition);
+        }
+        .product-card:hover {
+            border-color: var(--gold);
+            transform: translateY(-4px);
+        }
+        .product-card h4 {
+            color: #fff;
+            font-size: 17px;
+            margin-bottom: 8px;
+        }
+        .product-card .price {
+            color: var(--gold);
+            font-size: 18px;
+            font-weight: 600;
+            margin-bottom: 6px;
+        }
+        .product-card .price .was {
+            color: var(--gray);
+            text-decoration: line-through;
+            font-size: 14px;
+            margin-right: 8px;
+            font-weight: 400;
+        }
+        .product-card .off {
+            display: inline-block;
+            font-size: 11px;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            color: var(--black-deep);
+            background: var(--gold);
+            border-radius: 3px;
+            padding: 2px 8px;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+        .product-card p {
+            color: var(--gray);
+            font-size: 14px;
+        }
+        .product-card a {
+            color: var(--gold);
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 600;
+            display: inline-block;
+            margin-top: 10px;
+        }
+        .product-card a:hover {
+            color: var(--gold-light);
+        }
+        .deal-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 15px;
+            margin: 26px 0;
+        }
+        .deal-table th {
+            text-align: left;
+            font-size: 11px;
+            letter-spacing: 1.4px;
+            text-transform: uppercase;
+            color: var(--gold);
+            border-bottom: 1px solid rgba(212,175,55,0.25);
+            padding: 10px 12px;
+            font-weight: 600;
+        }
+        .deal-table td {
+            padding: 12px;
+            border-bottom: 1px solid rgba(212,175,55,0.1);
+            color: var(--cream);
+        }
+        .deal-table td.num {
+            color: var(--gold);
+            font-weight: 600;
+            white-space: nowrap;
+        }
+        .deal-table td .strike {
+            color: var(--gray);
+            text-decoration: line-through;
+            margin-right: 6px;
+            font-weight: 400;
+        }
+        .section-divider {
+            width: 80px;
+            height: 2px;
+            background: var(--gold-light);
+            margin: 48px auto;
+            border-radius: 2px;
+        }
+        .cta-box {
+            background: linear-gradient(135deg, #241E2E, #1A1722);
+            border: 1px solid rgba(212,175,55,0.25);
+            border-radius: var(--radius);
+            padding: 34px;
+            text-align: center;
+            margin: 40px 0;
+        }
+        .cta-box h3 {
+            color: #fff;
+            margin-bottom: 10px;
+            font-size: 24px;
+        }
+        .cta-box p {
+            color: var(--gray);
+            font-size: 15px;
+            margin-bottom: 22px;
+        }
+        .btn-gold {
+            display: inline-block;
+            background: var(--gold);
+            color: var(--black-deep);
+            padding: 14px 34px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 14px;
+            letter-spacing: 0.6px;
+            transition: var(--transition);
+        }
+        .btn-gold:hover {
+            background: var(--gold-light);
+            transform: translateY(-2px);
+            box-shadow: var(--shadow);
+        }
+        footer {
+            border-top: 1px solid rgba(212,175,55,0.12);
+            padding: 48px 0;
+            text-align: center;
+            color: var(--gray);
+            font-size: 14px;
+        }
+        footer a {
+            color: var(--gold);
+            text-decoration: none;
+        }
+        @media(max-width: 768px) {
+            .product-grid { grid-template-columns: 1fr; }
+            .post-hero-inner h1 { font-size: 26px; }
+            .post-hero { height: 300px; padding: 0 22px; }
+            .deal-table { font-size: 13px; }
+            .deal-table th, .deal-table td { padding: 8px 6px; }
+            .verdict, .cta-box { padding: 24px 20px; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">LuxCurate</a>
+        <nav class="nav-links">
+            <a href="../index.html#featured">Reviews</a>
+            <a href="../index.html#categories">Categories</a>
+            <a href="../index.html#subscribe">Subscribe</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="breadcrumb"><a href="../index.html">Home</a> &mdash; <a href="../index.html#featured">Lifestyle</a> &mdash; Foreo</div>
+
+    <div class="post-hero">
+        <div class="post-hero-inner">
+            <div class="brand-tag">Foreo</div>
+            <h1>Foreo: comprar el paso que falta, no el kit completo</h1>
+        </div>
+    </div>
+
+    <div class="post-meta">
+        <span class="rating">&#9733;&#9733;&#9733;&#9733;&#9734;</span>
+        <span class="cat">Lifestyle</span>
+        <span class="date">July 16, 2026 &middot; 7 min read</span>
+    </div>
+
+    <div class="post-body">
+        <p>La rutina que Foreo vende en su portada tiene tres pasos y seis minutos. Limpiar con LUNA, tonificar con BEAR, hidratar con UFO, y un cuarto paso para la sonrisa con ISSA. Es una propuesta ordenada, y precisamente por eso el error más común es comprarla entera: cuatro aparatos para una persona que todavía no sabe si va a usar uno. La forma rentable de entrar es identificar qué paso te falta de verdad y comprar solo ese, aunque el escaparate empuje en la dirección contraria.</p>
+        <p>El escaparate, además, no está ordenado por pasos sino por packs. Hay cuatro bundles en la fila de más vendidos y cada uno mezcla un aparato con un consumible. Ahí está la primera decisión: parte de lo que pagas no es el dispositivo, es el sérum o el limpiador que viene dentro.</p>
+        <h2>El ahorro no es igual en todos los packs</h2>
+        <p>Si comparas el precio anterior con el actual, los cuatro packs no se comportan igual. El <strong>BEAR 2 Bundle</strong> baja de $458 a $329, un ahorro de $129 que sobre el precio de partida es la mayor rebaja porcentual de la página. El <strong>LUNA 5 LED Bundle</strong> baja de $363.95 a $299, con $64.95 de ahorro. El <strong>FAQ 202 Bundle</strong> baja de $878.9 a $789, y el <strong>FAQ 502 Bundle</strong> apenas se mueve: de $778.9 a $749, unos $29.9. Ese último es el que menos descuento tiene y, sin embargo, es el más caro de los cuatro.</p>
+        <table class="deal-table">
+            <thead><tr><th>Pack</th><th>Qué incluye</th><th>Antes</th><th>Ahora</th><th>Ahorro</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>BEAR 2 Bundle</td><td>BEAR 2 y SUPERCHARGED Serum 2.0</td><td>$458</td><td>$329</td><td>$129</td></tr>
+            <tr>
+            <td>LUNA 5 LED Bundle</td><td>LUNA 5 LED y 5 limpiadores Micro-Foam 2.0 de 20 ml</td><td>$363.95</td><td>$299</td><td>$64.95</td></tr>
+            <tr>
+            <td>FAQ 202 Bundle</td><td>FAQ 202 y FAQ Red Light Peptide Serum</td><td>$878.9</td><td>$789</td><td>$89.9</td></tr>
+            <tr>
+            <td>FAQ 502 Bundle</td><td>FAQ 502 y FAQ Red Light Peptide Serum</td><td>$778.9</td><td>$749</td><td>$29.9</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=4dfbc0RmjD_agaTHx4J8s8p6lZI4xx9pEdb4FLhICRMBwfG4niIOiakiXXWXRC9TkIpqgwQoyN_a7Dbw2LZ_aSj4HG_ar3KznKYnh9M8Qw_c_c&new=https%3A%2F%2Fflip.go2cloud.org%2Faff_c%3Foffer_id%3D4%26aff_id%3D4008" target="_blank" rel="sponsored nofollow noopener">Shop Foreo</a>.</p>
+        <p>De ahí sale una regla sencilla: si vas a comprar de todas formas, el pack con más ahorro absoluto es el BEAR 2 y el que menos premia la compra conjunta es el FAQ 502. Si tu interés real es la mascarilla LED, el FAQ 202 con $89.9 de descuento es mejor operación que el FAQ 502, aunque el 502 sea el modelo más nuevo de los dos.</p>
+        <h2>Qué hace cada aparato</h2>
+        <p>El <strong>FAQ 202 plus</strong> es la mascarilla LED antiedad, y la página la presenta como el icono perfeccionado, con el sello de autorización de la FDA. Es el paso de tratamiento, el que se usa sentado y sin prisa. El <strong>BEAR 2</strong> es un dispositivo de microcorriente para tonificar, y su promesa es literal: lifting sin cirugía. El <strong>LUNA 5 LED</strong> es el paso de limpieza, el único de los tres que se usa todos los días. Son tres rituales distintos y no compiten entre sí.</p>
+        <ul>
+            <li>No compres un pack si no vas a usar el sérum que incluye.</li>
+            <li>No compres dos aparatos de la misma fase: elige uno y domínalo.</li>
+            <li>No compres la mascarilla LED como primer aparato si nunca has usado nada.</li>
+            <li>No compres el pack más caro solo porque tiene el descuento más alto en dinero.</li>
+            <li>No compres contando con el código de Black Friday sin comprobar que sigue activo.</li>
+        </ul>
+        <p>La página avisa de una promoción de Black Friday con hasta un 50% de descuento mediante código. Ese código es la variable que puede cambiar todas las cuentas anteriores, así que lo sensato es comprobar si está activo antes de comparar precios: un descuento adicional del 50% sobre el pack convierte una compra dudosa en una buena, y su ausencia convierte una buena en una normal.</p>
+        <blockquote><p>El aparato que no usas dos veces por semana no es una inversión en tu piel, es un objeto caro en el baño.</p></blockquote>
+        <h2>Los consumibles deciden el coste real</h2>
+        <p>Dos de los packs incluyen consumibles que se acaban. El LUNA 5 LED trae cinco limpiadores Micro-Foam 2.0 de 20 ml, y el FAQ 202 y el FAQ 502 traen el sérum de péptidos con luz roja. Eso significa que el precio del pack no es el precio de entrada: cuando el consumible se termine, vuelves a la tienda. Antes de elegir, mira cuánto dura lo que viene dentro y si estás dispuesto a reponerlo, porque un aparato sin su consumible rinde distinto.</p>
+        <h2>La rutina de seis minutos</h2>
+        <p>La marca presenta la rutina como tres pasos más uno, con cuatro productos, y menciona que está recomendada por Vogue. También recoge testimonios de celebrities sobre LUNA, UFO e IRIS: Cindy Crawford habla de la limpieza por la mañana, Myleene Klass de noventa segundos con efecto de facial de lujo, Rita Ora de UFO como masaje. Son testimonios, no pruebas, y conviene leerlos como lo que son: indicaciones de para qué sirve cada aparato, no de cuánto mejora tu piel.</p>
+        <p>Si tu problema es que te limpias mal la cara, el paso que falta es LUNA. Si es flacidez o textura, es BEAR 2. Si es luminosidad y quieres un tratamiento semanal, es FAQ 202. Y si no tienes ninguno de esos problemas, el paso que falta no es un aparato.</p>
+        <h2>Cómo decidir en dos minutos</h2>
+        <p>Escribe en una línea qué quieres mejorar. Si la respuesta contiene la palabra limpieza, compra LUNA. Si contiene firmeza, compra BEAR 2. Si contiene manchas o luminosidad, compra FAQ 202. Después mira el pack correspondiente y comprueba dos cosas: que el consumible te interesa y que el descuento es de verdad, comparando el precio anterior con el actual y no con el descuento del banner. Con eso se acaba la duda, y evitas el escenario más caro: tres aparatos y ninguno enchufado.</p>
+        <div class="cta-box">
+            <p><a class="btn-gold" href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=4dfbc0RmjD_agaTHx4J8s8p6lZI4xx9pEdb4FLhICRMBwfG4niIOiakiXXWXRC9TkIpqgwQoyN_a7Dbw2LZ_aSj4HG_ar3KznKYnh9M8Qw_c_c&new=https%3A%2F%2Fflip.go2cloud.org%2Faff_c%3Foffer_id%3D4%26aff_id%3D4008" target="_blank" rel="sponsored nofollow noopener">Ver ofertas de Foreo</a></p>
+        </div>
+        <p>La regla final es la de siempre en tecnología de belleza: un aparato, usado, vale más que cuatro guardados. Elige el paso que te falta, paga el pack con mejor diferencia y deja los otros tres para cuando el primero ya forme parte de tu semana.</p>
+        <p style="font-size:13px;color:#888;">Foreo 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=4dfbc0RmjD_agaTHx4J8s8p6lZI4xx9pEdb4FLhICRMBwfG4niIOiakiXXWXRC9TkIpqgwQoyN_a7Dbw2LZ_aSj4HG_ar3KznKYnh9M8Qw_c_c&new=https%3A%2F%2Fflip.go2cloud.org%2Faff_c%3Foffer_id%3D4%26aff_id%3D4008" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer>
+    <div class="container">
+        <p><a href="../index.html">LuxCurate Reviews</a> &mdash; Independent reviews of premium lifestyle goods. &copy; 2026</p>
+    </div>
+</footer>
+
+</body>
+</html>

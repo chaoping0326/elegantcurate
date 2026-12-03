@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jack Rogers: Which Pair Clears the $149 Line | LuxCurate Reviews</title>
+    <meta name="description" content="Jack Rogers sandals start at $58 and the free-shipping line sits at $149. Here is how to build a first order around the shoe you will actually wear.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        :root {
+            --black-deep: #110F17; --black-light: #1A1722; --gold: #D4AF37; --gold-light: #E8CB88;
+            --cream: #F8F5F0; --gray: #77727A; --shadow: 0 8px 24px rgba(0,0,0,0.25);
+            --transition: all 0.35s ease; --radius: 10px;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background: var(--black-deep);
+            color: var(--cream);
+            line-height: 1.8;
+            background-image: radial-gradient(rgba(212,175,55,0.04) 1px, transparent 1px);
+            background-size: 30px 30px;
+        }
+        h1, h2, h3, h4 {
+            font-family: 'Playfair Display', serif;
+            font-weight: 500;
+        }
+        .container {
+            max-width: 1260px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 999;
+            background: rgba(17,15,23,0.92);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(212,175,55,0.12);
+        }
+        .nav-wrap {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 76px;
+        }
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 24px;
+            color: var(--gold);
+            text-decoration: none;
+        }
+        .nav-links a {
+            color: var(--cream);
+            text-decoration: none;
+            margin-left: 32px;
+            font-size: 15px;
+            transition: var(--transition);
+        }
+        .nav-links a:hover {
+            color: var(--gold);
+        }
+        .article-wrap {
+            max-width: 840px;
+            margin: 60px auto;
+        }
+        .breadcrumb {
+            color: var(--gray);
+            font-size: 13px;
+            margin-bottom: 16px;
+        }
+        .breadcrumb a {
+            color: var(--gray);
+            text-decoration: none;
+        }
+        .breadcrumb a:hover {
+            color: var(--gold);
+        }
+        .post-meta {
+            color: var(--gold);
+            font-size: 14px;
+            margin-bottom: 20px;
+            display: flex;
+            gap: 16px;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+        .post-meta .date {
+            color: var(--gray);
+        }
+        .post-hero {
+            width: 100%;
+            border-radius: var(--radius);
+            overflow: hidden;
+            margin-bottom: 40px;
+            position: relative;
+            background: linear-gradient(135deg, #2A2435 0%, #1F1B28 50%, #252030 100%);
+            height: 340px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .post-hero-inner {
+            text-align: center;
+            z-index: 1;
+        }
+        .post-hero-inner .brand-tag {
+            font-size: 13px;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: var(--gold);
+            margin-bottom: 12px;
+            font-family: 'Inter', sans-serif;
+            font-weight: 600;
+        }
+        .post-hero-inner h1 {
+            font-size: 36px;
+            color: #fff;
+            line-height: 1.25;
+            max-width: 620px;
+            margin: 0 auto;
+        }
+        .post-hero::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(ellipse at center, transparent 30%, var(--black-deep) 100%);
+        }
+        .post-body h2 {
+            font-size: 28px;
+            margin: 44px 0 18px;
+            color: var(--gold);
+        }
+        .post-body h3 {
+            font-size: 22px;
+            margin: 32px 0 14px;
+            color: #fff;
+        }
+        .post-body p {
+            color: var(--cream);
+            margin-bottom: 18px;
+            font-size: 16px;
+        }
+        .post-body ul, .post-body ol {
+            margin: 0 0 22px 20px;
+            color: var(--cream);
+        }
+        .post-body li {
+            margin-bottom: 10px;
+        }
+        .post-body li strong, .post-body p strong {
+            color: var(--gold);
+        }
+        .post-body a:not(.btn-gold) {
+            color: var(--gold-light);
+        }
+        .callout {
+            background: rgba(212,175,55,0.08);
+            border-left: 3px solid var(--gold);
+            padding: 22px 26px;
+            margin: 32px 0;
+            border-radius: 0 var(--radius) var(--radius) 0;
+        }
+        .callout p {
+            margin-bottom: 0;
+            color: var(--cream);
+        }
+        .callout strong {
+            color: var(--gold);
+        }
+        .verdict {
+            background: var(--black-light);
+            border: 1px solid rgba(212,175,55,0.2);
+            border-radius: var(--radius);
+            padding: 32px;
+            margin: 40px 0;
+            text-align: center;
+        }
+        .verdict h3 {
+            color: var(--gold);
+            margin-bottom: 12px;
+        }
+        .verdict .score {
+            font-size: 48px;
+            font-weight: 600;
+            background: var(--gold-light);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin: 12px 0;
+        }
+        .verdict p {
+            font-size: 15px;
+        }
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+            margin: 28px 0;
+        }
+        .product-card {
+            background: var(--black-light);
+            border: 1px solid rgba(212,175,55,0.12);
+            border-radius: var(--radius);
+            padding: 22px;
+            transition: var(--transition);
+        }
+        .product-card:hover {
+            border-color: var(--gold);
+            transform: translateY(-4px);
+        }
+        .product-card h4 {
+            color: #fff;
+            font-size: 17px;
+            margin-bottom: 8px;
+        }
+        .product-card .price {
+            color: var(--gold);
+            font-size: 18px;
+            font-weight: 600;
+            margin-bottom: 6px;
+        }
+        .product-card .price .was {
+            color: var(--gray);
+            text-decoration: line-through;
+            font-size: 14px;
+            margin-right: 8px;
+            font-weight: 400;
+        }
+        .product-card .off {
+            display: inline-block;
+            font-size: 11px;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            color: var(--black-deep);
+            background: var(--gold);
+            border-radius: 3px;
+            padding: 2px 8px;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+        .product-card p {
+            color: var(--gray);
+            font-size: 14px;
+        }
+        .product-card a {
+            color: var(--gold);
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 600;
+            display: inline-block;
+            margin-top: 10px;
+        }
+        .product-card a:hover {
+            color: var(--gold-light);
+        }
+        .deal-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 15px;
+            margin: 26px 0;
+        }
+        .deal-table th {
+            text-align: left;
+            font-size: 11px;
+            letter-spacing: 1.4px;
+            text-transform: uppercase;
+            color: var(--gold);
+            border-bottom: 1px solid rgba(212,175,55,0.25);
+            padding: 10px 12px;
+            font-weight: 600;
+        }
+        .deal-table td {
+            padding: 12px;
+            border-bottom: 1px solid rgba(212,175,55,0.1);
+            color: var(--cream);
+        }
+        .deal-table td.num {
+            color: var(--gold);
+            font-weight: 600;
+            white-space: nowrap;
+        }
+        .deal-table td .strike {
+            color: var(--gray);
+            text-decoration: line-through;
+            margin-right: 6px;
+            font-weight: 400;
+        }
+        .section-divider {
+            width: 80px;
+            height: 2px;
+            background: var(--gold-light);
+            margin: 48px auto;
+            border-radius: 2px;
+        }
+        .cta-box {
+            background: linear-gradient(135deg, #241E2E, #1A1722);
+            border: 1px solid rgba(212,175,55,0.25);
+            border-radius: var(--radius);
+            padding: 34px;
+            text-align: center;
+            margin: 40px 0;
+        }
+        .cta-box h3 {
+            color: #fff;
+            margin-bottom: 10px;
+            font-size: 24px;
+        }
+        .cta-box p {
+            color: var(--gray);
+            font-size: 15px;
+            margin-bottom: 22px;
+        }
+        .btn-gold {
+            display: inline-block;
+            background: var(--gold);
+            color: var(--black-deep);
+            padding: 14px 34px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 14px;
+            letter-spacing: 0.6px;
+            transition: var(--transition);
+        }
+        .btn-gold:hover {
+            background: var(--gold-light);
+            transform: translateY(-2px);
+            box-shadow: var(--shadow);
+        }
+        footer {
+            border-top: 1px solid rgba(212,175,55,0.12);
+            padding: 48px 0;
+            text-align: center;
+            color: var(--gray);
+            font-size: 14px;
+        }
+        footer a {
+            color: var(--gold);
+            text-decoration: none;
+        }
+        @media(max-width: 768px) {
+            .product-grid { grid-template-columns: 1fr; }
+            .post-hero-inner h1 { font-size: 26px; }
+            .post-hero { height: 300px; padding: 0 22px; }
+            .deal-table { font-size: 13px; }
+            .deal-table th, .deal-table td { padding: 8px 6px; }
+            .verdict, .cta-box { padding: 24px 20px; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">LuxCurate</a>
+        <nav class="nav-links">
+            <a href="../index.html#featured">Reviews</a>
+            <a href="../index.html#categories">Categories</a>
+            <a href="../index.html#subscribe">Subscribe</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="breadcrumb"><a href="../index.html">Home</a> &mdash; <a href="../index.html#featured">Lifestyle</a> &mdash; Jackrogersusa</div>
+
+    <div class="post-hero">
+        <div class="post-hero-inner">
+            <div class="brand-tag">Jackrogersusa</div>
+            <h1>Jack Rogers: Which Pair Clears the $149 Line</h1>
+        </div>
+    </div>
+
+    <div class="post-meta">
+        <span class="rating">&#9733;&#9733;&#9733;&#9733;&#9734;</span>
+        <span class="cat">Lifestyle</span>
+        <span class="date">June 16, 2026 &middot; 7 min read</span>
+    </div>
+
+    <div class="post-body">
+        <p>Two numbers run the Jack Rogers homepage: $58, the price of a waterproof sandal, and $149, the free-shipping threshold. Everything else on the page — the new Capri demi wedge at $168, the boating shoe at $148, the limited-edition Jacks, the gift guide — has to be read against those two numbers, because they decide whether a sensible order is one pair or two. Start with the arithmetic and the styling takes care of itself.</p>
+        <h2>The Four Shoes Worth Knowing</h2>
+        <table class="deal-table">
+            <thead><tr><th>Shoe</th><th>Price</th><th>Colourways on the page</th><th>What it is for</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Vintage Capri Demi Wedge</td><td>$168</td><td>Platinum, black, green</td><td>The new shape: a wedge built for a dress, not a beach</td></tr>
+            <tr>
+            <td>Jacks Boating Shoe</td><td>$148</td><td>Pistachio, midnight, biscuit</td><td>The classic: a closed shoe that survives water</td></tr>
+            <tr>
+            <td>Laurin Waterproof Sandal</td><td>$58</td><td>Rose quartz, all white, pale pink</td><td>The everyday sandal, and the cheapest way in</td></tr>
+            <tr>
+            <td>Collins Waterproof Sandal</td><td>$58</td><td>Baby blue</td><td>The same price with a narrower colour choice</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=686551qASsL_aPc_brRj1klpoFV6BRVkE_a7vRIj_aZ0n7x0jAlfN0gTnwXvxtMtKttfMbDrNg7vltfVu_a6YoKZadZqFlvdrzWZOpy3huw_c_c&new=http%3A%2F%2Fwww.jackrogersusa.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Jackrogersusa</a>.</p>
+        <h2>The $58 Sandal Is the Test Purchase</h2>
+        <p>The Laurin comes in rose quartz, all white and pale pink at $58, which is roughly a third of the Capri wedge and less than half the boating shoe. That makes it the correct first pair for anyone who has not worn the brand: the footbed, the width and the way the sole sits under the arch are all decided at this price point, and they do not change when you move up the range. Buy the Laurin, wear it for a fortnight, and let the fit answer the question the product page cannot.</p>
+        <h2>Then Do the Shipping Maths</h2>
+        <p>Free shipping starts at $149. One pair of Laurin or Collins at $58 leaves you $91 short; two pairs land at $116 and are still short; three pairs cross the line at $174. The boating shoe at $148 misses by a dollar, which is the single most useful fact on the site — one dollar decides whether you pay postage on a $148 order. If the boating shoe is what you want, add a second small item rather than accepting the charge, and treat the Capri at $168 as a pair that clears the line on its own.</p>
+        <h2>The Capri Is a Different Purchase</h2>
+        <p>The Vintage Capri Demi Wedge is the newest shape on the page and the only one over the shipping threshold by itself. It is also the only one that is not described as waterproof, which tells you where it belongs: a dress, a long lunch, a wedding, not the boat. Buying it as a beach shoe because it looks like the rest of the range is the most common expensive mistake here. Buy it as the one pair you keep for occasions, in platinum if you want it to work with more than one outfit.</p>
+        <h2>Colourways Decide the Second Pair</h2>
+        <p>The colour lists are short and deliberate: platinum, black and green on the Capri; pistachio, midnight and biscuit on the boating shoe; rose quartz, all white and pale pink on the Laurin; baby blue alone on the Collins. Black and midnight are the two that will not date, green and pistachio are the two that will look like a decision, and all white is the one that will show every scuff on a boat deck. If you are buying one pair to wear out, pick from the dark end of each list.</p>
+        <h2>What the Sale and the Banner Are Doing</h2>
+        <p>The page carries a sale section, a limited-edition Jacks shelf and an email sign-up that advertises 20 per cent off plus early access to upcoming promotions. Those three things pull in different directions, so choose one. If you want a classic, wait for the sale and buy the colour nobody else wanted. If you want the limited-edition Jacks, buy on sight, because the shelf exists to sell out. And if you are still deciding on fit, the sign-up discount is worth more on a first full-price pair than on a clearance item you cannot return.</p>
+        <h2>Sizing and the Return Question</h2>
+        <p>A leather sandal that gets wet will stretch, and the two waterproof models are priced as everyday shoes precisely because they are expected to. Order the size you wear in a flat, not the size you wear in a trainer, and expect the first week to be the tightest. Sale and clearance items are the ones to be careful with, since a discounted sandal is often a final-sale sandal. Full-price pairs are the low-risk way to learn your size, which is another argument for starting at $58 rather than at $168.</p>
+        <h2>Care, and Whether All White Is Worth It</h2>
+        <p>Waterproof leather still marks, and the all-white Laurin is the pair that will show salt, sunscreen and dock dust by the second week. Rose quartz and pale pink hide a season of the same treatment; all white does not. Rinse after salt water, dry away from direct sun, and expect the leather to soften into your foot rather than the other way round. That care routine is the reason a $58 sandal lasts three summers while a cheaper one lasts one.</p>
+        <h2>A First Order, Three Ways</h2>
+        <ul>
+            <li>One pair only, testing the fit: the Laurin at $58, in the darkest colour available.</li>
+            <li>Two everyday pairs: $116, under the line — add a third or accept the shipping.</li>
+            <li>One pair that clears the line alone: the Capri at $168, or the boating shoe at $148 plus a small item.</li>
+        </ul>
+        <blockquote><p>A dollar under the free-shipping line is still a dollar under it, and the postage is the same either way.</p></blockquote>
+        <h2>The Short Version</h2>
+        <p>Buy the $58 sandal first to settle the fit, build the basket to cross $149 rather than stopping at $148, and keep the Capri for the occasions it was designed for. That is three decisions, and they are all made with numbers that are already printed on the page.</p>
+        <div class="cta-box">
+            <p><a class="btn-gold" href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=686551qASsL_aPc_brRj1klpoFV6BRVkE_a7vRIj_aZ0n7x0jAlfN0gTnwXvxtMtKttfMbDrNg7vltfVu_a6YoKZadZqFlvdrzWZOpy3huw_c_c&new=http%3A%2F%2Fwww.jackrogersusa.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Jack Rogers</a></p>
+        </div>
+        <p>Prices and colourways above were the ones shown at the time of writing; seasonal colours and sale participation change, so confirm the current listing and the shipping threshold before ordering.</p>
+        <p style="font-size:13px;color:#888;">Jackrogersusa 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=686551qASsL_aPc_brRj1klpoFV6BRVkE_a7vRIj_aZ0n7x0jAlfN0gTnwXvxtMtKttfMbDrNg7vltfVu_a6YoKZadZqFlvdrzWZOpy3huw_c_c&new=http%3A%2F%2Fwww.jackrogersusa.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer>
+    <div class="container">
+        <p><a href="../index.html">LuxCurate Reviews</a> &mdash; Independent reviews of premium lifestyle goods. &copy; 2026</p>
+    </div>
+</footer>
+
+</body>
+</html>

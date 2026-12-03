@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hampden: one boutique, eleven dresses, one edit | LuxCurate Reviews</title>
+    <meta name="description" content="Lemlem, Alemais, Staud, Max Mara and more at Hampden, from $245 to $895. How to shop a multi-label dress floor without buying by brand name.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        :root {
+            --black-deep: #110F17; --black-light: #1A1722; --gold: #D4AF37; --gold-light: #E8CB88;
+            --cream: #F8F5F0; --gray: #77727A; --shadow: 0 8px 24px rgba(0,0,0,0.25);
+            --transition: all 0.35s ease; --radius: 10px;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background: var(--black-deep);
+            color: var(--cream);
+            line-height: 1.8;
+            background-image: radial-gradient(rgba(212,175,55,0.04) 1px, transparent 1px);
+            background-size: 30px 30px;
+        }
+        h1, h2, h3, h4 {
+            font-family: 'Playfair Display', serif;
+            font-weight: 500;
+        }
+        .container {
+            max-width: 1260px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 999;
+            background: rgba(17,15,23,0.92);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(212,175,55,0.12);
+        }
+        .nav-wrap {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 76px;
+        }
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 24px;
+            color: var(--gold);
+            text-decoration: none;
+        }
+        .nav-links a {
+            color: var(--cream);
+            text-decoration: none;
+            margin-left: 32px;
+            font-size: 15px;
+            transition: var(--transition);
+        }
+        .nav-links a:hover {
+            color: var(--gold);
+        }
+        .article-wrap {
+            max-width: 840px;
+            margin: 60px auto;
+        }
+        .breadcrumb {
+            color: var(--gray);
+            font-size: 13px;
+            margin-bottom: 16px;
+        }
+        .breadcrumb a {
+            color: var(--gray);
+            text-decoration: none;
+        }
+        .breadcrumb a:hover {
+            color: var(--gold);
+        }
+        .post-meta {
+            color: var(--gold);
+            font-size: 14px;
+            margin-bottom: 20px;
+            display: flex;
+            gap: 16px;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+        .post-meta .date {
+            color: var(--gray);
+        }
+        .post-hero {
+            width: 100%;
+            border-radius: var(--radius);
+            overflow: hidden;
+            margin-bottom: 40px;
+            position: relative;
+            background: linear-gradient(135deg, #2A2435 0%, #1F1B28 50%, #252030 100%);
+            height: 340px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .post-hero-inner {
+            text-align: center;
+            z-index: 1;
+        }
+        .post-hero-inner .brand-tag {
+            font-size: 13px;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: var(--gold);
+            margin-bottom: 12px;
+            font-family: 'Inter', sans-serif;
+            font-weight: 600;
+        }
+        .post-hero-inner h1 {
+            font-size: 36px;
+            color: #fff;
+            line-height: 1.25;
+            max-width: 620px;
+            margin: 0 auto;
+        }
+        .post-hero::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(ellipse at center, transparent 30%, var(--black-deep) 100%);
+        }
+        .post-body h2 {
+            font-size: 28px;
+            margin: 44px 0 18px;
+            color: var(--gold);
+        }
+        .post-body h3 {
+            font-size: 22px;
+            margin: 32px 0 14px;
+            color: #fff;
+        }
+        .post-body p {
+            color: var(--cream);
+            margin-bottom: 18px;
+            font-size: 16px;
+        }
+        .post-body ul, .post-body ol {
+            margin: 0 0 22px 20px;
+            color: var(--cream);
+        }
+        .post-body li {
+            margin-bottom: 10px;
+        }
+        .post-body li strong, .post-body p strong {
+            color: var(--gold);
+        }
+        .post-body a:not(.btn-gold) {
+            color: var(--gold-light);
+        }
+        .callout {
+            background: rgba(212,175,55,0.08);
+            border-left: 3px solid var(--gold);
+            padding: 22px 26px;
+            margin: 32px 0;
+            border-radius: 0 var(--radius) var(--radius) 0;
+        }
+        .callout p {
+            margin-bottom: 0;
+            color: var(--cream);
+        }
+        .callout strong {
+            color: var(--gold);
+        }
+        .verdict {
+            background: var(--black-light);
+            border: 1px solid rgba(212,175,55,0.2);
+            border-radius: var(--radius);
+            padding: 32px;
+            margin: 40px 0;
+            text-align: center;
+        }
+        .verdict h3 {
+            color: var(--gold);
+            margin-bottom: 12px;
+        }
+        .verdict .score {
+            font-size: 48px;
+            font-weight: 600;
+            background: var(--gold-light);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin: 12px 0;
+        }
+        .verdict p {
+            font-size: 15px;
+        }
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+            margin: 28px 0;
+        }
+        .product-card {
+            background: var(--black-light);
+            border: 1px solid rgba(212,175,55,0.12);
+            border-radius: var(--radius);
+            padding: 22px;
+            transition: var(--transition);
+        }
+        .product-card:hover {
+            border-color: var(--gold);
+            transform: translateY(-4px);
+        }
+        .product-card h4 {
+            color: #fff;
+            font-size: 17px;
+            margin-bottom: 8px;
+        }
+        .product-card .price {
+            color: var(--gold);
+            font-size: 18px;
+            font-weight: 600;
+            margin-bottom: 6px;
+        }
+        .product-card .price .was {
+            color: var(--gray);
+            text-decoration: line-through;
+            font-size: 14px;
+            margin-right: 8px;
+            font-weight: 400;
+        }
+        .product-card .off {
+            display: inline-block;
+            font-size: 11px;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            color: var(--black-deep);
+            background: var(--gold);
+            border-radius: 3px;
+            padding: 2px 8px;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+        .product-card p {
+            color: var(--gray);
+            font-size: 14px;
+        }
+        .product-card a {
+            color: var(--gold);
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 600;
+            display: inline-block;
+            margin-top: 10px;
+        }
+        .product-card a:hover {
+            color: var(--gold-light);
+        }
+        .deal-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 15px;
+            margin: 26px 0;
+        }
+        .deal-table th {
+            text-align: left;
+            font-size: 11px;
+            letter-spacing: 1.4px;
+            text-transform: uppercase;
+            color: var(--gold);
+            border-bottom: 1px solid rgba(212,175,55,0.25);
+            padding: 10px 12px;
+            font-weight: 600;
+        }
+        .deal-table td {
+            padding: 12px;
+            border-bottom: 1px solid rgba(212,175,55,0.1);
+            color: var(--cream);
+        }
+        .deal-table td.num {
+            color: var(--gold);
+            font-weight: 600;
+            white-space: nowrap;
+        }
+        .deal-table td .strike {
+            color: var(--gray);
+            text-decoration: line-through;
+            margin-right: 6px;
+            font-weight: 400;
+        }
+        .section-divider {
+            width: 80px;
+            height: 2px;
+            background: var(--gold-light);
+            margin: 48px auto;
+            border-radius: 2px;
+        }
+        .cta-box {
+            background: linear-gradient(135deg, #241E2E, #1A1722);
+            border: 1px solid rgba(212,175,55,0.25);
+            border-radius: var(--radius);
+            padding: 34px;
+            text-align: center;
+            margin: 40px 0;
+        }
+        .cta-box h3 {
+            color: #fff;
+            margin-bottom: 10px;
+            font-size: 24px;
+        }
+        .cta-box p {
+            color: var(--gray);
+            font-size: 15px;
+            margin-bottom: 22px;
+        }
+        .btn-gold {
+            display: inline-block;
+            background: var(--gold);
+            color: var(--black-deep);
+            padding: 14px 34px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 14px;
+            letter-spacing: 0.6px;
+            transition: var(--transition);
+        }
+        .btn-gold:hover {
+            background: var(--gold-light);
+            transform: translateY(-2px);
+            box-shadow: var(--shadow);
+        }
+        footer {
+            border-top: 1px solid rgba(212,175,55,0.12);
+            padding: 48px 0;
+            text-align: center;
+            color: var(--gray);
+            font-size: 14px;
+        }
+        footer a {
+            color: var(--gold);
+            text-decoration: none;
+        }
+        @media(max-width: 768px) {
+            .product-grid { grid-template-columns: 1fr; }
+            .post-hero-inner h1 { font-size: 26px; }
+            .post-hero { height: 300px; padding: 0 22px; }
+            .deal-table { font-size: 13px; }
+            .deal-table th, .deal-table td { padding: 8px 6px; }
+            .verdict, .cta-box { padding: 24px 20px; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">LuxCurate</a>
+        <nav class="nav-links">
+            <a href="../index.html#featured">Reviews</a>
+            <a href="../index.html#categories">Categories</a>
+            <a href="../index.html#subscribe">Subscribe</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="breadcrumb"><a href="../index.html">Home</a> &mdash; <a href="../index.html#featured">Fashion</a> &mdash; Hampdenclothing</div>
+
+    <div class="post-hero">
+        <div class="post-hero-inner">
+            <div class="brand-tag">Hampdenclothing</div>
+            <h1>Hampden: one boutique, eleven dresses, one edit</h1>
+        </div>
+    </div>
+
+    <div class="post-meta">
+        <span class="rating">&#9733;&#9733;&#9733;&#9733;&#9734;</span>
+        <span class="cat">Fashion</span>
+        <span class="date">July 10, 2026 &middot; 7 min read</span>
+    </div>
+
+    <div class="post-body">
+        <p>Most boutiques of this size organise themselves by designer, and shoppers follow the labels they already trust. Hampden's homepage does the opposite: the dresses arrive in a single grid where a <strong>Lemlem</strong> V-neck sits next to an <strong>Alemais</strong> shirtdress, a <strong>Staud</strong> silk column and a <strong>Max Mara</strong> shift, and nothing in that grid tells you which name is supposed to be the expensive one. The grid is the useful part. Read it as a set of shapes and fabrics rather than as a list of names, and the price differences start to make sense.</p>
+        <h2>The dress wall, sorted by shape</h2>
+        <p>Seen as silhouettes rather than labels, the new-in dresses fall into four groups. Plunge and V-neck dresses in printed cotton from <strong>Lemlem</strong>, with the Edna V-neck, the Leila plunge and the Alem plunge. Shirtdresses from <strong>Alemais</strong>, in mini and full lengths and in navy or multi print. Strong-shouldered or bias-cut evening pieces from <strong>Staud</strong>, including the Wells dress, the Posy silk dress and the Azzurra maxi. And quiet, plain dresses from <strong>Max Mara</strong> and <strong>Another Tomorrow</strong>, where the shape is doing the work and print is not invited.</p>
+        <table class="deal-table">
+            <thead><tr><th>Group</th><th>Pieces on the page</th><th>Price band seen</th><th>Buy it for</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Printed cotton</td><td>Lemlem Edna V-neck, Leila plunge, Alem plunge</td><td>$245 to $325</td><td>Daylight events, warm rooms, travel</td></tr>
+            <tr>
+            <td>Shirtdress</td><td>Alemais Wayfairer mini, Lucena mini, Alba mini, Alessia midi</td><td>$295 to $395</td><td>Work-to-dinner, a dress that can be belted</td></tr>
+            <tr>
+            <td>Evening and silk</td><td>Staud Wells, Posy silk, Azzurra maxi</td><td>$425 to $895</td><td>A specific invitation, not a wardrobe filler</td></tr>
+            <tr>
+            <td>Quiet tailoring</td><td>Max Mara Agreste, Another Tomorrow fitted tee dress</td><td>$325 to $895</td><td>Repeat wear, minimal print, long life</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=832ehtHTuFdrnGZVvclhsTS9U8xrLWwLMnhFXegc0V52doi7IhF091iAMd2bZaAHuGG_a4vl2oiw5q_a_aqTAYtGXq1rVKZ2rnwXLg2Qw_c_c&new=https%3A%2F%2Fhampdenclothing.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Hampdenclothing</a>.</p>
+        <h2>Price tells you the fabric, not the occasion</h2>
+        <p>The figures on the page run from roughly <strong>$245</strong> to <strong>$895</strong>, and the spread inside a single silhouette is as wide as the spread between labels. A printed cotton dress and a silk column can cost the same; two dresses from the same designer can differ by hundreds. The number is a rough proxy for cloth and construction, and a poor proxy for how dressed-up a piece looks. If the event is specific, choose the shape first and accept the price that comes with the fabric. If the dress is for a season of unspecified occasions, the quiet end of the range earns its money back faster.</p>
+        <h2>The hat edit is not a joke</h2>
+        <p>One block on the homepage is given to hats, under a line about the best outfits starting from the top down. It reads like merchandising, and it is also the cheapest way to change a dress you already own. A hat moves a summer dress toward occasion and an evening dress toward daytime, and unlike a new dress it does not need to fit across the shoulders. If the budget is one purchase, the hat is the purchase that multiplies the wardrobe you have; if the budget is one outfit for one night, a hat will not save a dress that is wrong.</p>
+        <h2>Edits, stylists and guest editors are three different filters</h2>
+        <p>The page carries an <strong>A Very Hampden Holiday</strong> edit, a <strong>Holiday Gift Guide</strong>, two stylist selections from <strong>Stacy</strong> and <strong>Clayne</strong>, and a <strong>Guest Editors</strong> section featuring Jordan Soderholm on fragrance and Megan Pinckney Rutherford on classic dressing. These are not the same recommendation. The edits are seasonal merchandising, the stylist picks are one person's taste applied to the stock, and the guest editors are a point of view rather than a product list. Used together they answer different questions: what is new, what a professional would choose from it, and how somebody with a defined style would wear it.</p>
+        <h2>The $100 welcome offer, read carefully</h2>
+        <p>The promotion is specific and worth reading twice: <strong>$100 toward a first order of $500 or more</strong>, plus <strong>10% back</strong> when you pay with <strong>Croissant</strong> at checkout, with joining free. The credit is not cash and it is not a discount on the whole basket. It pays toward your items first, and the credit back is calculated on the portion charged to your card, before tax. In practice that means the offer is most valuable on an order already near $500 and least valuable on an order you inflated to get there, because the extra spend is real and the credit is not.</p>
+        <h2>What a multi-label floor does better than a single brand</h2>
+        <p>Buying from one designer teaches you that designer's fit. Buying from a floor like this one lets you compare four fits in an afternoon, which is the only reliable way to learn which shoulder line, waist height and length actually suit you. The <strong>In the Press</strong> section and the stylist links are useful for a different reason: they show the same clothes on different bodies and in different contexts, which is closer to how you will wear them than a product shot on a hanger.</p>
+        <ul>
+            <li>Choose the silhouette for the occasion before you choose the label.</li>
+            <li>Compare two labels at the same price rather than two prices at the same label.</li>
+            <li>Use the stylist picks to see how a dress is worn, not as a ranking of the stock.</li>
+            <li>Try the quiet dresses first if the purchase has to work for a whole season.</li>
+            <li>Check the $500 threshold against your real basket before chasing the welcome credit.</li>
+            <li>Look at the hats before buying a second dress for the same event.</li>
+        </ul>
+        <blockquote><p>In a room full of labels, the dress that fits is the expensive-looking one, whatever its price tag says.</p></blockquote>
+        <h2>The order to shop in</h2>
+        <p>Occasion, then silhouette, then fabric, then label, then price. That sequence keeps a $895 silk column from being bought for a garden lunch and a $245 cotton dress from being bought for a black-tie evening. Use the edits to find candidates, the stylist picks to see them worn, and the welcome offer only if the basket was already going to clear the threshold.</p>
+        <div class="cta-box">
+            <p><a class="btn-gold" href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=832ehtHTuFdrnGZVvclhsTS9U8xrLWwLMnhFXegc0V52doi7IhF091iAMd2bZaAHuGG_a4vl2oiw5q_a_aqTAYtGXq1rVKZ2rnwXLg2Qw_c_c&new=https%3A%2F%2Fhampdenclothing.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Hampden</a></p>
+        </div>
+        <p>Prices move with the season and promotional terms carry conditions, so the figure and the credit shown at checkout are the ones that decide the order. The silhouettes and the labels named above are the ones the page is showing now.</p>
+        <p style="font-size:13px;color:#888;">Hampdenclothing 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=832ehtHTuFdrnGZVvclhsTS9U8xrLWwLMnhFXegc0V52doi7IhF091iAMd2bZaAHuGG_a4vl2oiw5q_a_aqTAYtGXq1rVKZ2rnwXLg2Qw_c_c&new=https%3A%2F%2Fhampdenclothing.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer>
+    <div class="container">
+        <p><a href="../index.html">LuxCurate Reviews</a> &mdash; Independent reviews of premium lifestyle goods. &copy; 2026</p>
+    </div>
+</footer>
+
+</body>
+</html>

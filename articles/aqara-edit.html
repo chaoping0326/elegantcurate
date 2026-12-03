@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aqara: Buy the Hub Before the Lock, Then Add One Camera | LuxCurate Reviews</title>
+    <meta name="description" content="Hub M3 at $159.99, Smart Lock U400 at $269.99, a wired doorbell at $99.99. The build order that keeps a smart home working, and what to leave for later.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        :root {
+            --black-deep: #110F17; --black-light: #1A1722; --gold: #D4AF37; --gold-light: #E8CB88;
+            --cream: #F8F5F0; --gray: #77727A; --shadow: 0 8px 24px rgba(0,0,0,0.25);
+            --transition: all 0.35s ease; --radius: 10px;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background: var(--black-deep);
+            color: var(--cream);
+            line-height: 1.8;
+            background-image: radial-gradient(rgba(212,175,55,0.04) 1px, transparent 1px);
+            background-size: 30px 30px;
+        }
+        h1, h2, h3, h4 {
+            font-family: 'Playfair Display', serif;
+            font-weight: 500;
+        }
+        .container {
+            max-width: 1260px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 999;
+            background: rgba(17,15,23,0.92);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(212,175,55,0.12);
+        }
+        .nav-wrap {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 76px;
+        }
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 24px;
+            color: var(--gold);
+            text-decoration: none;
+        }
+        .nav-links a {
+            color: var(--cream);
+            text-decoration: none;
+            margin-left: 32px;
+            font-size: 15px;
+            transition: var(--transition);
+        }
+        .nav-links a:hover {
+            color: var(--gold);
+        }
+        .article-wrap {
+            max-width: 840px;
+            margin: 60px auto;
+        }
+        .breadcrumb {
+            color: var(--gray);
+            font-size: 13px;
+            margin-bottom: 16px;
+        }
+        .breadcrumb a {
+            color: var(--gray);
+            text-decoration: none;
+        }
+        .breadcrumb a:hover {
+            color: var(--gold);
+        }
+        .post-meta {
+            color: var(--gold);
+            font-size: 14px;
+            margin-bottom: 20px;
+            display: flex;
+            gap: 16px;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+        .post-meta .date {
+            color: var(--gray);
+        }
+        .post-hero {
+            width: 100%;
+            border-radius: var(--radius);
+            overflow: hidden;
+            margin-bottom: 40px;
+            position: relative;
+            background: linear-gradient(135deg, #2A2435 0%, #1F1B28 50%, #252030 100%);
+            height: 340px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .post-hero-inner {
+            text-align: center;
+            z-index: 1;
+        }
+        .post-hero-inner .brand-tag {
+            font-size: 13px;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: var(--gold);
+            margin-bottom: 12px;
+            font-family: 'Inter', sans-serif;
+            font-weight: 600;
+        }
+        .post-hero-inner h1 {
+            font-size: 36px;
+            color: #fff;
+            line-height: 1.25;
+            max-width: 620px;
+            margin: 0 auto;
+        }
+        .post-hero::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(ellipse at center, transparent 30%, var(--black-deep) 100%);
+        }
+        .post-body h2 {
+            font-size: 28px;
+            margin: 44px 0 18px;
+            color: var(--gold);
+        }
+        .post-body h3 {
+            font-size: 22px;
+            margin: 32px 0 14px;
+            color: #fff;
+        }
+        .post-body p {
+            color: var(--cream);
+            margin-bottom: 18px;
+            font-size: 16px;
+        }
+        .post-body ul, .post-body ol {
+            margin: 0 0 22px 20px;
+            color: var(--cream);
+        }
+        .post-body li {
+            margin-bottom: 10px;
+        }
+        .post-body li strong, .post-body p strong {
+            color: var(--gold);
+        }
+        .post-body a:not(.btn-gold) {
+            color: var(--gold-light);
+        }
+        .callout {
+            background: rgba(212,175,55,0.08);
+            border-left: 3px solid var(--gold);
+            padding: 22px 26px;
+            margin: 32px 0;
+            border-radius: 0 var(--radius) var(--radius) 0;
+        }
+        .callout p {
+            margin-bottom: 0;
+            color: var(--cream);
+        }
+        .callout strong {
+            color: var(--gold);
+        }
+        .verdict {
+            background: var(--black-light);
+            border: 1px solid rgba(212,175,55,0.2);
+            border-radius: var(--radius);
+            padding: 32px;
+            margin: 40px 0;
+            text-align: center;
+        }
+        .verdict h3 {
+            color: var(--gold);
+            margin-bottom: 12px;
+        }
+        .verdict .score {
+            font-size: 48px;
+            font-weight: 600;
+            background: var(--gold-light);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin: 12px 0;
+        }
+        .verdict p {
+            font-size: 15px;
+        }
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+            margin: 28px 0;
+        }
+        .product-card {
+            background: var(--black-light);
+            border: 1px solid rgba(212,175,55,0.12);
+            border-radius: var(--radius);
+            padding: 22px;
+            transition: var(--transition);
+        }
+        .product-card:hover {
+            border-color: var(--gold);
+            transform: translateY(-4px);
+        }
+        .product-card h4 {
+            color: #fff;
+            font-size: 17px;
+            margin-bottom: 8px;
+        }
+        .product-card .price {
+            color: var(--gold);
+            font-size: 18px;
+            font-weight: 600;
+            margin-bottom: 6px;
+        }
+        .product-card .price .was {
+            color: var(--gray);
+            text-decoration: line-through;
+            font-size: 14px;
+            margin-right: 8px;
+            font-weight: 400;
+        }
+        .product-card .off {
+            display: inline-block;
+            font-size: 11px;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            color: var(--black-deep);
+            background: var(--gold);
+            border-radius: 3px;
+            padding: 2px 8px;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+        .product-card p {
+            color: var(--gray);
+            font-size: 14px;
+        }
+        .product-card a {
+            color: var(--gold);
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 600;
+            display: inline-block;
+            margin-top: 10px;
+        }
+        .product-card a:hover {
+            color: var(--gold-light);
+        }
+        .deal-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 15px;
+            margin: 26px 0;
+        }
+        .deal-table th {
+            text-align: left;
+            font-size: 11px;
+            letter-spacing: 1.4px;
+            text-transform: uppercase;
+            color: var(--gold);
+            border-bottom: 1px solid rgba(212,175,55,0.25);
+            padding: 10px 12px;
+            font-weight: 600;
+        }
+        .deal-table td {
+            padding: 12px;
+            border-bottom: 1px solid rgba(212,175,55,0.1);
+            color: var(--cream);
+        }
+        .deal-table td.num {
+            color: var(--gold);
+            font-weight: 600;
+            white-space: nowrap;
+        }
+        .deal-table td .strike {
+            color: var(--gray);
+            text-decoration: line-through;
+            margin-right: 6px;
+            font-weight: 400;
+        }
+        .section-divider {
+            width: 80px;
+            height: 2px;
+            background: var(--gold-light);
+            margin: 48px auto;
+            border-radius: 2px;
+        }
+        .cta-box {
+            background: linear-gradient(135deg, #241E2E, #1A1722);
+            border: 1px solid rgba(212,175,55,0.25);
+            border-radius: var(--radius);
+            padding: 34px;
+            text-align: center;
+            margin: 40px 0;
+        }
+        .cta-box h3 {
+            color: #fff;
+            margin-bottom: 10px;
+            font-size: 24px;
+        }
+        .cta-box p {
+            color: var(--gray);
+            font-size: 15px;
+            margin-bottom: 22px;
+        }
+        .btn-gold {
+            display: inline-block;
+            background: var(--gold);
+            color: var(--black-deep);
+            padding: 14px 34px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 14px;
+            letter-spacing: 0.6px;
+            transition: var(--transition);
+        }
+        .btn-gold:hover {
+            background: var(--gold-light);
+            transform: translateY(-2px);
+            box-shadow: var(--shadow);
+        }
+        footer {
+            border-top: 1px solid rgba(212,175,55,0.12);
+            padding: 48px 0;
+            text-align: center;
+            color: var(--gray);
+            font-size: 14px;
+        }
+        footer a {
+            color: var(--gold);
+            text-decoration: none;
+        }
+        @media(max-width: 768px) {
+            .product-grid { grid-template-columns: 1fr; }
+            .post-hero-inner h1 { font-size: 26px; }
+            .post-hero { height: 300px; padding: 0 22px; }
+            .deal-table { font-size: 13px; }
+            .deal-table th, .deal-table td { padding: 8px 6px; }
+            .verdict, .cta-box { padding: 24px 20px; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">LuxCurate</a>
+        <nav class="nav-links">
+            <a href="../index.html#featured">Reviews</a>
+            <a href="../index.html#categories">Categories</a>
+            <a href="../index.html#subscribe">Subscribe</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="breadcrumb"><a href="../index.html">Home</a> &mdash; <a href="../index.html#featured">Lifestyle</a> &mdash; Aqara</div>
+
+    <div class="post-hero">
+        <div class="post-hero-inner">
+            <div class="brand-tag">Aqara</div>
+            <h1>Aqara: Buy the Hub Before the Lock, Then Add One Camera</h1>
+        </div>
+    </div>
+
+    <div class="post-meta">
+        <span class="rating">&#9733;&#9733;&#9733;&#9733;&#9734;</span>
+        <span class="cat">Lifestyle</span>
+        <span class="date">October 30, 2026 &middot; 7 min read</span>
+    </div>
+
+    <div class="post-body">
+        <p>Buy the hub before the lock. That one ordering decision prevents most of the regret in a smart-home build, because every device on this page is worth more once something is holding the automations together. The shop is arranged around locks, cameras, sensors and heating, and those categories are not alternatives to each other. They are stages, and the first stage is the one most people skip.</p>
+        <h2>The Hub Is the First Purchase, Not the Last</h2>
+        <p>Hub M3 at $159.99 is what turns a shelf of gadgets into a system: it gives every device one place to report and one place for the automations to live. A lock that reports to a hub can turn on a light; a lock without one is a lock with a phone app. The thermostat is the second consideration here, because its own name puts hub duty in the product - if heating is already on your list, compare the Thermostat Hub W200 at $159.99 against a separate hub instead of buying both on assumption.</p>
+        <h2>Locks: U400 and U600</h2>
+        <p>Smart Lock U400 at $269.99 is the flagship on this page, and the U600 is the other lock listed - its price and stock sit on its own product page rather than the front one, so check there before assuming the two are interchangeable. The practical difference between any two locks is rarely the app: it is whether the lock replaces the deadbolt you have or needs a new bore, and whether the door frame lines up with the strike without a carpenter. The store also publishes guidance on resetting a lock and changing a code, which matters more than it sounds - a code you have forgotten should never become a service call.</p>
+        <h2>Cameras and Doorbells: Wired or Not</h2>
+        <p>Doorbell Camera G400 is listed as wired at $99.99, and that word decides the installation: wired means it draws power from existing doorbell wiring, which is cheaper to live with and impossible if there is no wiring to draw from. Camera Hub G5 Pro at $199.99 carries hub duty in its name, so it can anchor a small setup on its own; Camera G100 and Camera Hub G2H Pro fill the cheaper and indoor ends of the same shelf. Buy one camera for the door and one for the room you worry about, not four for a coverage map you will never look at.</p>
+        <h2>The First Four Devices</h2>
+        <table class="deal-table">
+            <thead><tr><th>Device</th><th>Price</th><th>What it solves</th><th>Add it after</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Hub M3</td><td>$159.99</td><td>Holds the automations together</td><td>Nothing - start here</td></tr>
+            <tr>
+            <td>Smart Lock U400</td><td>$269.99</td><td>Keyless entry, codes you control</td><td>The hub</td></tr>
+            <tr>
+            <td>Doorbell Camera G400 (Wired)</td><td>$99.99</td><td>Seeing who is at the door</td><td>Checking your wiring</td></tr>
+            <tr>
+            <td>Camera Hub G5 Pro</td><td>$199.99</td><td>Watching a room or a path</td><td>The hub, or instead of one</td></tr>
+            <tr>
+            <td>Thermostat Hub W200</td><td>$159.99</td><td>Heating schedule plus hub duty</td><td>Deciding on a hub</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=1e693Y_bOVRU98TmHRnFZGUAlURBkK2bdC2ozaDfwgpT43IJju_aB6Xp3KR_b3z2GOW74GMRhsRZNjSqR5BvbTcHYf47gfiOOmj5HtnLA_c_c&new=https%3A%2F%2Fus.aqara.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Aqara</a>.</p>
+        <p>Read that table as a queue rather than a menu. Each row assumes the row above it exists, which is why the total on the first order should stay small: a hub and one lock teach you more about the system in a fortnight than four devices installed in one weekend.</p>
+        <h2>Sensors Do the Work the App Cannot</h2>
+        <p>A Door and Window Sensor and a Presence Sensor FP2 are the cheapest way to make a smart home feel automatic rather than remote-controlled, because they give the system something to react to. The store's own guidance on Zigbee presence sensors is worth reading before you choose one, since presence detection is the difference between a light that turns on when you walk in and a light that turns on when you wave at a switch. Sensors also fail quietly: a battery that dies at month eight looks exactly like a broken automation, so put the battery date in the calendar the day you install them.</p>
+        <h2>Heating, Including the Renter's Version</h2>
+        <p>The heating shelf is where the store is most useful to people who do not own the building. A Radiator Thermostat W600 fits an existing radiator valve, which means it can be removed when the tenancy ends, while a thermostat wired into a boiler is a permanent change. If you rent, buy the radiator version and leave the boiler alone. If you own, decide whether the thermostat's hub duty is part of the plan before buying a separate hub.</p>
+        <h2>What to Check Before the First Order</h2>
+        <ul>
+            <li>Measure the door and the existing deadbolt before choosing a lock.</li>
+            <li>Confirm whether the doorbell position has wiring, or plan for a battery model.</li>
+            <li>Check the hub you choose covers the devices you actually plan to add.</li>
+            <li>Set a battery reminder for every sensor on the day it is installed.</li>
+            <li>Add devices one at a time, naming each one in the app as you go.</li>
+            <li>Keep the old keys and the old doorbell for the first month.</li>
+        </ul>
+        <h2>What to Skip in the First Order</h2>
+        <p>Skip the extra cameras, skip the sensor for the room you never use, and skip any device whose job can be done by one you already bought. A camera that watches a corridor nobody walks through is a subscription to nothing. The homepage offers free shipping on eligible orders, easy returns and a one-year limited warranty, so the cost of correcting one wrong device is low - but the cost of correcting five is a weekend.</p>
+        <blockquote><p>Hub first, lock second, camera third, sensors fourth - and only then the devices that make the system look clever.</p></blockquote>
+        <h2>The Short Version</h2>
+        <p>Anchor the system with Hub M3, add one lock you have measured for, then one camera, then the sensors that give it something to react to. Heating comes last, and the radiator version is the one to choose if you rent. Everything on this page depends on the hub, so the hub is the purchase that should never be postponed.</p>
+        <div class="cta-box">
+            <p><a class="btn-gold" href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=1e693Y_bOVRU98TmHRnFZGUAlURBkK2bdC2ozaDfwgpT43IJju_aB6Xp3KR_b3z2GOW74GMRhsRZNjSqR5BvbTcHYf47gfiOOmj5HtnLA_c_c&new=https%3A%2F%2Fus.aqara.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Aqara</a></p>
+        </div>
+        <p>Prices and stock vary by product page, and compatibility with Apple Home and with the rest of the range is stated per device - confirm both for the model you are buying rather than for the family.</p>
+        <p style="font-size:13px;color:#888;">Aqara 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=1e693Y_bOVRU98TmHRnFZGUAlURBkK2bdC2ozaDfwgpT43IJju_aB6Xp3KR_b3z2GOW74GMRhsRZNjSqR5BvbTcHYf47gfiOOmj5HtnLA_c_c&new=https%3A%2F%2Fus.aqara.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer>
+    <div class="container">
+        <p><a href="../index.html">LuxCurate Reviews</a> &mdash; Independent reviews of premium lifestyle goods. &copy; 2026</p>
+    </div>
+</footer>
+
+</body>
+</html>

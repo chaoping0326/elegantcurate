@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buying makeup online: shade, finish and skin first | LuxCurate Reviews</title>
+    <meta name="description" content="A shade name tells you nothing about your face. How to read undertone, finish and coverage online, and what to check on delivery and returns.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        :root {
+            --black-deep: #110F17; --black-light: #1A1722; --gold: #D4AF37; --gold-light: #E8CB88;
+            --cream: #F8F5F0; --gray: #77727A; --shadow: 0 8px 24px rgba(0,0,0,0.25);
+            --transition: all 0.35s ease; --radius: 10px;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background: var(--black-deep);
+            color: var(--cream);
+            line-height: 1.8;
+            background-image: radial-gradient(rgba(212,175,55,0.04) 1px, transparent 1px);
+            background-size: 30px 30px;
+        }
+        h1, h2, h3, h4 {
+            font-family: 'Playfair Display', serif;
+            font-weight: 500;
+        }
+        .container {
+            max-width: 1260px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 999;
+            background: rgba(17,15,23,0.92);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(212,175,55,0.12);
+        }
+        .nav-wrap {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 76px;
+        }
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 24px;
+            color: var(--gold);
+            text-decoration: none;
+        }
+        .nav-links a {
+            color: var(--cream);
+            text-decoration: none;
+            margin-left: 32px;
+            font-size: 15px;
+            transition: var(--transition);
+        }
+        .nav-links a:hover {
+            color: var(--gold);
+        }
+        .article-wrap {
+            max-width: 840px;
+            margin: 60px auto;
+        }
+        .breadcrumb {
+            color: var(--gray);
+            font-size: 13px;
+            margin-bottom: 16px;
+        }
+        .breadcrumb a {
+            color: var(--gray);
+            text-decoration: none;
+        }
+        .breadcrumb a:hover {
+            color: var(--gold);
+        }
+        .post-meta {
+            color: var(--gold);
+            font-size: 14px;
+            margin-bottom: 20px;
+            display: flex;
+            gap: 16px;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+        .post-meta .date {
+            color: var(--gray);
+        }
+        .post-hero {
+            width: 100%;
+            border-radius: var(--radius);
+            overflow: hidden;
+            margin-bottom: 40px;
+            position: relative;
+            background: linear-gradient(135deg, #2A2435 0%, #1F1B28 50%, #252030 100%);
+            height: 340px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .post-hero-inner {
+            text-align: center;
+            z-index: 1;
+        }
+        .post-hero-inner .brand-tag {
+            font-size: 13px;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: var(--gold);
+            margin-bottom: 12px;
+            font-family: 'Inter', sans-serif;
+            font-weight: 600;
+        }
+        .post-hero-inner h1 {
+            font-size: 36px;
+            color: #fff;
+            line-height: 1.25;
+            max-width: 620px;
+            margin: 0 auto;
+        }
+        .post-hero::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(ellipse at center, transparent 30%, var(--black-deep) 100%);
+        }
+        .post-body h2 {
+            font-size: 28px;
+            margin: 44px 0 18px;
+            color: var(--gold);
+        }
+        .post-body h3 {
+            font-size: 22px;
+            margin: 32px 0 14px;
+            color: #fff;
+        }
+        .post-body p {
+            color: var(--cream);
+            margin-bottom: 18px;
+            font-size: 16px;
+        }
+        .post-body ul, .post-body ol {
+            margin: 0 0 22px 20px;
+            color: var(--cream);
+        }
+        .post-body li {
+            margin-bottom: 10px;
+        }
+        .post-body li strong, .post-body p strong {
+            color: var(--gold);
+        }
+        .post-body a:not(.btn-gold) {
+            color: var(--gold-light);
+        }
+        .callout {
+            background: rgba(212,175,55,0.08);
+            border-left: 3px solid var(--gold);
+            padding: 22px 26px;
+            margin: 32px 0;
+            border-radius: 0 var(--radius) var(--radius) 0;
+        }
+        .callout p {
+            margin-bottom: 0;
+            color: var(--cream);
+        }
+        .callout strong {
+            color: var(--gold);
+        }
+        .verdict {
+            background: var(--black-light);
+            border: 1px solid rgba(212,175,55,0.2);
+            border-radius: var(--radius);
+            padding: 32px;
+            margin: 40px 0;
+            text-align: center;
+        }
+        .verdict h3 {
+            color: var(--gold);
+            margin-bottom: 12px;
+        }
+        .verdict .score {
+            font-size: 48px;
+            font-weight: 600;
+            background: var(--gold-light);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin: 12px 0;
+        }
+        .verdict p {
+            font-size: 15px;
+        }
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+            margin: 28px 0;
+        }
+        .product-card {
+            background: var(--black-light);
+            border: 1px solid rgba(212,175,55,0.12);
+            border-radius: var(--radius);
+            padding: 22px;
+            transition: var(--transition);
+        }
+        .product-card:hover {
+            border-color: var(--gold);
+            transform: translateY(-4px);
+        }
+        .product-card h4 {
+            color: #fff;
+            font-size: 17px;
+            margin-bottom: 8px;
+        }
+        .product-card .price {
+            color: var(--gold);
+            font-size: 18px;
+            font-weight: 600;
+            margin-bottom: 6px;
+        }
+        .product-card .price .was {
+            color: var(--gray);
+            text-decoration: line-through;
+            font-size: 14px;
+            margin-right: 8px;
+            font-weight: 400;
+        }
+        .product-card .off {
+            display: inline-block;
+            font-size: 11px;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            color: var(--black-deep);
+            background: var(--gold);
+            border-radius: 3px;
+            padding: 2px 8px;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+        .product-card p {
+            color: var(--gray);
+            font-size: 14px;
+        }
+        .product-card a {
+            color: var(--gold);
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 600;
+            display: inline-block;
+            margin-top: 10px;
+        }
+        .product-card a:hover {
+            color: var(--gold-light);
+        }
+        .deal-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 15px;
+            margin: 26px 0;
+        }
+        .deal-table th {
+            text-align: left;
+            font-size: 11px;
+            letter-spacing: 1.4px;
+            text-transform: uppercase;
+            color: var(--gold);
+            border-bottom: 1px solid rgba(212,175,55,0.25);
+            padding: 10px 12px;
+            font-weight: 600;
+        }
+        .deal-table td {
+            padding: 12px;
+            border-bottom: 1px solid rgba(212,175,55,0.1);
+            color: var(--cream);
+        }
+        .deal-table td.num {
+            color: var(--gold);
+            font-weight: 600;
+            white-space: nowrap;
+        }
+        .deal-table td .strike {
+            color: var(--gray);
+            text-decoration: line-through;
+            margin-right: 6px;
+            font-weight: 400;
+        }
+        .section-divider {
+            width: 80px;
+            height: 2px;
+            background: var(--gold-light);
+            margin: 48px auto;
+            border-radius: 2px;
+        }
+        .cta-box {
+            background: linear-gradient(135deg, #241E2E, #1A1722);
+            border: 1px solid rgba(212,175,55,0.25);
+            border-radius: var(--radius);
+            padding: 34px;
+            text-align: center;
+            margin: 40px 0;
+        }
+        .cta-box h3 {
+            color: #fff;
+            margin-bottom: 10px;
+            font-size: 24px;
+        }
+        .cta-box p {
+            color: var(--gray);
+            font-size: 15px;
+            margin-bottom: 22px;
+        }
+        .btn-gold {
+            display: inline-block;
+            background: var(--gold);
+            color: var(--black-deep);
+            padding: 14px 34px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 14px;
+            letter-spacing: 0.6px;
+            transition: var(--transition);
+        }
+        .btn-gold:hover {
+            background: var(--gold-light);
+            transform: translateY(-2px);
+            box-shadow: var(--shadow);
+        }
+        footer {
+            border-top: 1px solid rgba(212,175,55,0.12);
+            padding: 48px 0;
+            text-align: center;
+            color: var(--gray);
+            font-size: 14px;
+        }
+        footer a {
+            color: var(--gold);
+            text-decoration: none;
+        }
+        @media(max-width: 768px) {
+            .product-grid { grid-template-columns: 1fr; }
+            .post-hero-inner h1 { font-size: 26px; }
+            .post-hero { height: 300px; padding: 0 22px; }
+            .deal-table { font-size: 13px; }
+            .deal-table th, .deal-table td { padding: 8px 6px; }
+            .verdict, .cta-box { padding: 24px 20px; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">LuxCurate</a>
+        <nav class="nav-links">
+            <a href="../index.html#featured">Reviews</a>
+            <a href="../index.html#categories">Categories</a>
+            <a href="../index.html#subscribe">Subscribe</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="breadcrumb"><a href="../index.html">Home</a> &mdash; <a href="../index.html#featured">Lifestyle</a> &mdash; Charlottetilbury</div>
+
+    <div class="post-hero">
+        <div class="post-hero-inner">
+            <div class="brand-tag">Charlottetilbury</div>
+            <h1>Buying makeup online: shade, finish and skin first</h1>
+        </div>
+    </div>
+
+    <div class="post-meta">
+        <span class="rating">&#9733;&#9733;&#9733;&#9733;&#9734;</span>
+        <span class="cat">Lifestyle</span>
+        <span class="date">September 12, 2026 &middot; 7 min read</span>
+    </div>
+
+    <div class="post-body">
+        <p>A shade name is a label on a warehouse shelf, not a description of your face. That is why two people who both call themselves light can end up with one bottle that disappears into the skin and one that sits on it like a mask. Colour cosmetics bought online are decided by three things that have nothing to do with the name on the box: undertone, finish and the condition of the skin underneath. Get those three in the right order and the shade number becomes a detail rather than a gamble.</p>
+        <h2>Undertone before shade name</h2>
+        <p><strong>Undertone</strong> is the temperature of the skin, not its depth. Look at the inside of the wrist in daylight: veins that read blue or purple suggest a cooler skin, veins that read green suggest a warmer one, and a mix of both usually means neutral. The neck is a better guide than the hand, because foundation has to meet it. If you burn before you tan, lean cool; if you tan easily, lean warm. Nothing about this is exact, which is why the next step is to pick two candidates rather than one.</p>
+        <h2>The light you buy in is not the light you wear it in</h2>
+        <p>Shop lighting flatters everything and phone screens add their own colour cast. A swatch photographed under a studio lamp will look warmer on the page and cooler on your face at eight in the morning. Judge a shade in indirect daylight near a window, on the jawline rather than the back of the hand, and look at it twice: once immediately, once after twenty minutes, because base products often settle and darken slightly as they dry. If a shade looks right only in a mirror under a warm bulb, it is not right.</p>
+        <h2>Finish decides where a product fails</h2>
+        <p>Matte, satin and glow are not preferences so much as compatibility tests. A matte base over dry skin emphasises every flake by mid-afternoon; a luminous base over oily skin slides off the nose first. The same logic applies to lips and cheeks: a <em>matte lip needs a smooth surface</em>, a gloss forgives texture. Before you choose a colour, decide which finish your skin can carry for a whole day, then look for that finish in the shades you are considering. Colour you love on a finish you cannot wear is a product you will not use.</p>
+        <ul>
+            <li>Test on the jawline, not the wrist, and blend downwards so you can see where the base stops matching.</li>
+            <li>Look at the shade in daylight near a window, then again under the lamp you actually get ready by.</li>
+            <li>Wait twenty minutes before deciding, because many bases oxidise as they set.</li>
+            <li>Compare against the neck, which is usually a half shade different from the face.</li>
+            <li>Buy the smaller size first if the range offers one, and treat it as the test rather than the purchase.</li>
+            <li>Keep the box and the seal until you have worn the product once in normal light.</li>
+        </ul>
+        <h2>Base: coverage against the skin underneath</h2>
+        <p>Coverage is a promise about how much skin shows through, and it only works if the skin is prepared for it. Full coverage over an untreated dry patch looks like paint; sheer coverage over active breakouts disappoints. Decide what you want the base to do on an ordinary Tuesday, not on the day of an event, and buy for that. A concealer matched to the base and a half shade lighter is a more useful second purchase than a second foundation in a different depth.</p>
+        <table class="deal-table">
+            <thead><tr><th>Category</th><th>What decides the choice</th><th>Check on the product page</th><th>Common mistake</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Foundation</td><td>Undertone, depth and finish</td><td>Shade description, finish, size of the bottle or tube</td><td>Matching to the hand instead of the neck</td></tr>
+            <tr>
+            <td>Concealer</td><td>The area it covers and how much it creases</td><td>Coverage level, finish, whether it is described as brightening</td><td>Buying a shade too light for the under-eye area</td></tr>
+            <tr>
+            <td>Lip colour</td><td>Undertone plus the texture of the lips</td><td>Finish, whether a liner is recommended, size of the bullet</td><td>Chasing a shade that only works on a smooth lip</td></tr>
+            <tr>
+            <td>Blush</td><td>How much pigment the formula carries</td><td>Whether it is described as buildable or intense, and the pan size</td><td>Building the look on a shade that is already intense</td></tr>
+            <tr>
+            <td>Skincare</td><td>Skin type and what else is in the routine</td><td>Full ingredient list, size, and any stated warnings</td><td>Buying three products that do the same job</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=3852Tz4lAJ43k2K69c3Px1UKGXrVhnHMR_bCMWeZg3_ab2cq7l84q4RzI_aWUrP5IGcdjxEabxJMADBRLpOca3d_aI_bgEctvtM4c8JrL_ag_c_c&new=https%3A%2F%2Fwww.charlottetilbury.com%2Fhk" target="_blank" rel="sponsored nofollow noopener">Shop Charlottetilbury</a>.</p>
+        <h2>Skincare: layering order and what not to stack</h2>
+        <p>A skincare order is not a marketing story, it is a sequence from thinnest to thickest, with the actives given room to work. Cleanser, then a treatment, then hydration, then protection in the morning. The mistake online buyers make is buying three products that do the same job because each page describes it differently. Read the ingredient list rather than the promise, check whether two products share the same active, and introduce one new thing at a time so that a reaction has an obvious cause. Skin that is already irritated will not tolerate a new routine added all at once.</p>
+        <h2>Sets, minis and the shade you cannot swatch</h2>
+        <p>A set is a way of buying several decisions at once, and the shade inside it is often the part you cannot choose. Check what size each item is, whether the shades are fixed or selectable, and whether the set is described as a gift or as a routine. Minis are the sensible way to test a finish; they are a poor way to judge value per millilitre, so compare the stated sizes rather than the number of pieces.</p>
+        <p>Where a shade cannot be swatched at all, buy the one that is described in the middle of its range rather than at the edge. Mid-range shades are the ones a brand builds a line around, and if the middle is wrong for you, the range is probably wrong too, which is useful information for the price of one order.</p>
+        <blockquote><p>Buy the shade that matches your neck in daylight, and let the name on the box be someone else's problem.</p></blockquote>
+        <h2>Delivery, duty and returns in Hong Kong</h2>
+        <p>Check whether the price shown includes delivery to Hong Kong or whether a shipping charge appears only at checkout, and whether the courier delivers to a home address or a pickup point. Parcels left with a building reception are convenient and hard to prove missing, so track the delivery rather than assuming it. For returns, find out where the item has to go back to, who pays the postage, and whether opened cosmetics are excluded, because a used product is usually not returnable whatever the window says.</p>
+        <div class="cta-box">
+            <p><a class="btn-gold" href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=3852Tz4lAJ43k2K69c3Px1UKGXrVhnHMR_bCMWeZg3_ab2cq7l84q4RzI_aWUrP5IGcdjxEabxJMADBRLpOca3d_aI_bgEctvtM4c8JrL_ag_c_c&new=https%3A%2F%2Fwww.charlottetilbury.com%2Fhk" target="_blank" rel="sponsored nofollow noopener">Shop Charlotte Tilbury</a></p>
+        </div>
+        <p>Shades, sizes and prices are the ones shown on the product page on the day you order; ranges are refreshed through the year, and a shade that sold out this week may not return in the same formula.</p>
+        <p style="font-size:13px;color:#888;">Charlottetilbury 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=3852Tz4lAJ43k2K69c3Px1UKGXrVhnHMR_bCMWeZg3_ab2cq7l84q4RzI_aWUrP5IGcdjxEabxJMADBRLpOca3d_aI_bgEctvtM4c8JrL_ag_c_c&new=https%3A%2F%2Fwww.charlottetilbury.com%2Fhk" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer>
+    <div class="container">
+        <p><a href="../index.html">LuxCurate Reviews</a> &mdash; Independent reviews of premium lifestyle goods. &copy; 2026</p>
+    </div>
+</footer>
+
+</body>
+</html>

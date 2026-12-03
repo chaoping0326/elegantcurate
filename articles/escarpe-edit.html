@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scarpe italiane: la forma giusta per ogni occasione | LuxCurate Reviews</title>
+    <meta name="description" content="Dalla punta alla pianta, dal tacco alla suola: come leggere una scheda prodotto su Escarpe e scegliere la scarpa giusta per ufficio, sera e tempo libero.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        :root {
+            --black-deep: #110F17; --black-light: #1A1722; --gold: #D4AF37; --gold-light: #E8CB88;
+            --cream: #F8F5F0; --gray: #77727A; --shadow: 0 8px 24px rgba(0,0,0,0.25);
+            --transition: all 0.35s ease; --radius: 10px;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background: var(--black-deep);
+            color: var(--cream);
+            line-height: 1.8;
+            background-image: radial-gradient(rgba(212,175,55,0.04) 1px, transparent 1px);
+            background-size: 30px 30px;
+        }
+        h1, h2, h3, h4 {
+            font-family: 'Playfair Display', serif;
+            font-weight: 500;
+        }
+        .container {
+            max-width: 1260px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 999;
+            background: rgba(17,15,23,0.92);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(212,175,55,0.12);
+        }
+        .nav-wrap {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 76px;
+        }
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 24px;
+            color: var(--gold);
+            text-decoration: none;
+        }
+        .nav-links a {
+            color: var(--cream);
+            text-decoration: none;
+            margin-left: 32px;
+            font-size: 15px;
+            transition: var(--transition);
+        }
+        .nav-links a:hover {
+            color: var(--gold);
+        }
+        .article-wrap {
+            max-width: 840px;
+            margin: 60px auto;
+        }
+        .breadcrumb {
+            color: var(--gray);
+            font-size: 13px;
+            margin-bottom: 16px;
+        }
+        .breadcrumb a {
+            color: var(--gray);
+            text-decoration: none;
+        }
+        .breadcrumb a:hover {
+            color: var(--gold);
+        }
+        .post-meta {
+            color: var(--gold);
+            font-size: 14px;
+            margin-bottom: 20px;
+            display: flex;
+            gap: 16px;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+        .post-meta .date {
+            color: var(--gray);
+        }
+        .post-hero {
+            width: 100%;
+            border-radius: var(--radius);
+            overflow: hidden;
+            margin-bottom: 40px;
+            position: relative;
+            background: linear-gradient(135deg, #2A2435 0%, #1F1B28 50%, #252030 100%);
+            height: 340px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .post-hero-inner {
+            text-align: center;
+            z-index: 1;
+        }
+        .post-hero-inner .brand-tag {
+            font-size: 13px;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: var(--gold);
+            margin-bottom: 12px;
+            font-family: 'Inter', sans-serif;
+            font-weight: 600;
+        }
+        .post-hero-inner h1 {
+            font-size: 36px;
+            color: #fff;
+            line-height: 1.25;
+            max-width: 620px;
+            margin: 0 auto;
+        }
+        .post-hero::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(ellipse at center, transparent 30%, var(--black-deep) 100%);
+        }
+        .post-body h2 {
+            font-size: 28px;
+            margin: 44px 0 18px;
+            color: var(--gold);
+        }
+        .post-body h3 {
+            font-size: 22px;
+            margin: 32px 0 14px;
+            color: #fff;
+        }
+        .post-body p {
+            color: var(--cream);
+            margin-bottom: 18px;
+            font-size: 16px;
+        }
+        .post-body ul, .post-body ol {
+            margin: 0 0 22px 20px;
+            color: var(--cream);
+        }
+        .post-body li {
+            margin-bottom: 10px;
+        }
+        .post-body li strong, .post-body p strong {
+            color: var(--gold);
+        }
+        .post-body a:not(.btn-gold) {
+            color: var(--gold-light);
+        }
+        .callout {
+            background: rgba(212,175,55,0.08);
+            border-left: 3px solid var(--gold);
+            padding: 22px 26px;
+            margin: 32px 0;
+            border-radius: 0 var(--radius) var(--radius) 0;
+        }
+        .callout p {
+            margin-bottom: 0;
+            color: var(--cream);
+        }
+        .callout strong {
+            color: var(--gold);
+        }
+        .verdict {
+            background: var(--black-light);
+            border: 1px solid rgba(212,175,55,0.2);
+            border-radius: var(--radius);
+            padding: 32px;
+            margin: 40px 0;
+            text-align: center;
+        }
+        .verdict h3 {
+            color: var(--gold);
+            margin-bottom: 12px;
+        }
+        .verdict .score {
+            font-size: 48px;
+            font-weight: 600;
+            background: var(--gold-light);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin: 12px 0;
+        }
+        .verdict p {
+            font-size: 15px;
+        }
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+            margin: 28px 0;
+        }
+        .product-card {
+            background: var(--black-light);
+            border: 1px solid rgba(212,175,55,0.12);
+            border-radius: var(--radius);
+            padding: 22px;
+            transition: var(--transition);
+        }
+        .product-card:hover {
+            border-color: var(--gold);
+            transform: translateY(-4px);
+        }
+        .product-card h4 {
+            color: #fff;
+            font-size: 17px;
+            margin-bottom: 8px;
+        }
+        .product-card .price {
+            color: var(--gold);
+            font-size: 18px;
+            font-weight: 600;
+            margin-bottom: 6px;
+        }
+        .product-card .price .was {
+            color: var(--gray);
+            text-decoration: line-through;
+            font-size: 14px;
+            margin-right: 8px;
+            font-weight: 400;
+        }
+        .product-card .off {
+            display: inline-block;
+            font-size: 11px;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            color: var(--black-deep);
+            background: var(--gold);
+            border-radius: 3px;
+            padding: 2px 8px;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+        .product-card p {
+            color: var(--gray);
+            font-size: 14px;
+        }
+        .product-card a {
+            color: var(--gold);
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 600;
+            display: inline-block;
+            margin-top: 10px;
+        }
+        .product-card a:hover {
+            color: var(--gold-light);
+        }
+        .deal-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 15px;
+            margin: 26px 0;
+        }
+        .deal-table th {
+            text-align: left;
+            font-size: 11px;
+            letter-spacing: 1.4px;
+            text-transform: uppercase;
+            color: var(--gold);
+            border-bottom: 1px solid rgba(212,175,55,0.25);
+            padding: 10px 12px;
+            font-weight: 600;
+        }
+        .deal-table td {
+            padding: 12px;
+            border-bottom: 1px solid rgba(212,175,55,0.1);
+            color: var(--cream);
+        }
+        .deal-table td.num {
+            color: var(--gold);
+            font-weight: 600;
+            white-space: nowrap;
+        }
+        .deal-table td .strike {
+            color: var(--gray);
+            text-decoration: line-through;
+            margin-right: 6px;
+            font-weight: 400;
+        }
+        .section-divider {
+            width: 80px;
+            height: 2px;
+            background: var(--gold-light);
+            margin: 48px auto;
+            border-radius: 2px;
+        }
+        .cta-box {
+            background: linear-gradient(135deg, #241E2E, #1A1722);
+            border: 1px solid rgba(212,175,55,0.25);
+            border-radius: var(--radius);
+            padding: 34px;
+            text-align: center;
+            margin: 40px 0;
+        }
+        .cta-box h3 {
+            color: #fff;
+            margin-bottom: 10px;
+            font-size: 24px;
+        }
+        .cta-box p {
+            color: var(--gray);
+            font-size: 15px;
+            margin-bottom: 22px;
+        }
+        .btn-gold {
+            display: inline-block;
+            background: var(--gold);
+            color: var(--black-deep);
+            padding: 14px 34px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 14px;
+            letter-spacing: 0.6px;
+            transition: var(--transition);
+        }
+        .btn-gold:hover {
+            background: var(--gold-light);
+            transform: translateY(-2px);
+            box-shadow: var(--shadow);
+        }
+        footer {
+            border-top: 1px solid rgba(212,175,55,0.12);
+            padding: 48px 0;
+            text-align: center;
+            color: var(--gray);
+            font-size: 14px;
+        }
+        footer a {
+            color: var(--gold);
+            text-decoration: none;
+        }
+        @media(max-width: 768px) {
+            .product-grid { grid-template-columns: 1fr; }
+            .post-hero-inner h1 { font-size: 26px; }
+            .post-hero { height: 300px; padding: 0 22px; }
+            .deal-table { font-size: 13px; }
+            .deal-table th, .deal-table td { padding: 8px 6px; }
+            .verdict, .cta-box { padding: 24px 20px; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">LuxCurate</a>
+        <nav class="nav-links">
+            <a href="../index.html#featured">Reviews</a>
+            <a href="../index.html#categories">Categories</a>
+            <a href="../index.html#subscribe">Subscribe</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="breadcrumb"><a href="../index.html">Home</a> &mdash; <a href="../index.html#featured">Footwear</a> &mdash; Escarpe</div>
+
+    <div class="post-hero">
+        <div class="post-hero-inner">
+            <div class="brand-tag">Escarpe</div>
+            <h1>Scarpe italiane: la forma giusta per ogni occasione</h1>
+        </div>
+    </div>
+
+    <div class="post-meta">
+        <span class="rating">&#9733;&#9733;&#9733;&#9733;&#9734;</span>
+        <span class="cat">Footwear</span>
+        <span class="date">November 4, 2026 &middot; 7 min read</span>
+    </div>
+
+    <div class="post-body">
+        <p>Su escarpe.it la vetrina si apre con una promessa da prendere alla lettera: tantissimi brand in un unico posto, presentata come la piattaforma e-commerce numero uno per le calzature. Un catalogo largo è però anche il posto dove si compra peggio: la tentazione è scegliere il modello che salta all'occhio, non la forma che serve al piede. Il filtro da usare non è il gusto: è l'occasione. Dall'occasione si risale alla forma, e solo alla fine si sceglie il colore.</p>
+        <h2>La forma prima del modello</h2>
+        <p>In calzatura la forma — il <em>last</em>, per usare il termine dei laboratori — è lo stampo su cui la scarpa viene costruita. Determina tre cose che nessuna foto mostra: dove poggia la pianta del piede, quanto spazio resta davanti alle dita, e se il tallone rimane fermo mentre si cammina. Due scarpe che nella vetrina sembrano gemelle possono avere forme opposte: una larga in punta e stretta di tallone, l'altra esattamente il contrario. Per questo conviene partire dall'uso: un conto è una scarpa che si porta sei ore in ufficio, un conto è quella che si indossa per una cena e si toglie sotto il tavolo.</p>
+        <p>La punta è l'indizio più onesto. Una punta arrotondata lascia spazio alle dita e regge le giornate lunghe; una punta a mandorla stringe un po' ma resta indossabile per mezza giornata; una punta affilata è una scelta di stile, non di comfort, e va comprata nella taglia esatta perché non perdona. La pianta, cioè la larghezza nel punto più ampio del piede, conta quanto la lunghezza: chi ha il piede largo e compra una forma stretta finisce per prendere una taglia in più e ritrovarsi con una scarpa lunga e comunque scomoda.</p>
+        <h2>Tre forme, tre occasioni</h2>
+        <table class="deal-table">
+            <thead><tr><th>Forma</th><th>Occasione</th><th>Cosa controllare</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Punta arrotondata, pianta ampia</td><td>Ufficio, tutti i giorni, molto cammino</td><td>Spazio in punta, suola in gomma, tacco basso</td></tr>
+            <tr>
+            <td>Punta a mandorla, pianta media</td><td>Cena, appuntamento, mezza giornata in piedi</td><td>Tacco 5-6 cm, tomaia morbida, tallone trattenuto</td></tr>
+            <tr>
+            <td>Punta affilata, pianta stretta</td><td>Sera, cerimonia, poche ore</td><td>Calzata precisa, materiale che cede poco, tacco stabile</td></tr>
+            <tr>
+            <td>Stivaletto a punta tonda</td><td>Mezza stagione, pioggia leggera</td><td>Altezza del gambale, chiusura, suola scolpita</td></tr>
+            <tr>
+            <td>Mocassino a pianta morbida</td><td>Tempo libero, viaggio</td><td>Cuciture morbide, peso, spazio sulle dita</td></tr>
+            </tbody>
+        </table>
+        <p>Tutta la collezione e i prezzi attuali: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=df2d2A3WeZd1iFOD6Cib2B9oXBzVnFZDP5LEmqJ_bjmH4NwBSLweAtEsgL5Nf2etdh73jinskgZG5PaVdtM3GhW9_azPVlfCFuUZbf_bA_c_c&new=https%3A%2F%2Fescarpe.it%2F" target="_blank" rel="sponsored nofollow noopener">Scopri Escarpe</a>.</p>
+        <p>La tabella va letta come una scala di compromesso: più la punta si allunga, più l'occasione si restringe e più si riducono le ore di porto. Non è un difetto, è la ragione per cui in un armadio sensato convivono una forma comoda e una forma elegante. Chi cerca <strong>la</strong> scarpa che risolve ogni situazione compra un modello medio che non regge la giornata in ufficio e non è elegante la sera.</p>
+        <h2>Quattro occasioni, quattro scarpe</h2>
+        <p>Il lavoro quotidiano chiede una pianta comoda e un tacco basso o assente, meglio con una tomaia che si pulisce con un panno. La mezza stagione chiede uno stivaletto a punta tonda con suola scolpita, che regge le mattine fredde e i marciapiedi bagnati. La sera chiede una forma a mandorla con tacco di cinque o sei centimetri: è il compromesso che si porta tre ore senza dolore. Il tempo libero chiede un mocassino morbido, che batte la sneaker ogni volta che il look deve restare ordinato. Chi aggiunge una quinta scarpa di solito la compra per un matrimonio: lì la punta affilata ha senso, ma va provata seduta e poi in piedi.</p>
+        <h2>Come leggere la scheda prodotto</h2>
+        <p>Le schede della piattaforma riportano pochi dati, e sono sempre gli stessi: composizione della tomaia, altezza del tacco, tipo di suola, chiusura, vestibilità dichiarata. Sono i cinque campi che contano davvero. L'altezza del tacco va letta in centimetri, non a occhio: due scarpe con lo stesso profilo possono stare a tre centimetri di distanza. La chiusura dice se la scarpa resta al piede da sola o ha bisogno di un cinturino: un décolleté senza cinturino è elegante e instabile, un sandalo con cinturino è meno pulito e molto più sicuro su un pavimento liscio.</p>
+        <p>La suola decide la stagione. Una suola in cuoio è la più elegante e la meno affidabile sul bagnato; una in gomma regge l'asfalto e il pavimento del bar; una scolpita è per l'inverno. Sulla tomaia, il punto è la tenuta: i materiali naturali si allargano con l'uso e prendono la forma del piede, quelli sintetici tengono la forma ma non cedono mai. Se la scarpa stringe in negozio, stringerà anche a casa.</p>
+        <h2>Taglie, calzata e resi</h2>
+        <p>Online la taglia è l'unico vero rischio. Misura il piede a fine giornata, quando è leggermente gonfio, appoggiando il foglio al muro e segnando la punta del dito più lungo: la lunghezza in centimetri vale più del numero che porti di solito, perché i numeri cambiano da marca a marca. Se la scheda dichiara una forma stretta, sali di mezza taglia solo se il piede è largo; se dichiara una forma comoda, resta sulla tua. Le scarpe di pelle si provano con il calzino sottile che userai davvero, e il tallone deve stare fermo senza stringere: se balla, la scarpa è grande, e nessun plantare risolve un tallone largo.</p>
+        <blockquote><p>La scarpa giusta non è quella che sta bene nella foto: è quella che ti dimentichi di avere ai piedi fino a sera.</p></blockquote>
+        <h2>Cosa non comprare</h2>
+        <ul>
+            <li>Una punta affilata per camminare tutto il giorno: è una scarpa da sera, non da ufficio.</li>
+            <li>Due paia della stessa forma comoda in colori diversi: meglio variare la forma che il colore.</li>
+            <li>Una taglia in più per compensare la larghezza: si guadagna lunghezza, non spazio.</li>
+            <li>Una suola in cuoio come unica scarpa invernale, se cammini su marciapiedi bagnati.</li>
+            <li>Il modello in promozione se la forma non è la tua: il prezzo conveniente non si recupera col dolore.</li>
+        </ul>
+        <h2>L'ordine in cui riempire il carrello</h2>
+        <p>Parti dalla scarpa che porti più ore a settimana e scegli lì la forma più comoda che il tuo lavoro permette. Aggiungi poi la scarpa da sera, quella che serve poche volte e può permettersi una punta più affilata. Chiudi con la scarpa da mezza stagione, che è quella che lavora di più nei mesi di transizione. In questo ordine il carrello resta corto e ogni paio ha una funzione: è il contrario di comprare per impressione, ed è l'unico modo per non ritrovarsi con tre scarpe che fanno lo stesso lavoro.</p>
+        <div class="cta-box">
+            <p><a class="btn-gold" href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=df2d2A3WeZd1iFOD6Cib2B9oXBzVnFZDP5LEmqJ_bjmH4NwBSLweAtEsgL5Nf2etdh73jinskgZG5PaVdtM3GhW9_azPVlfCFuUZbf_bA_c_c&new=https%3A%2F%2Fescarpe.it%2F" target="_blank" rel="sponsored nofollow noopener">Vai allo shop Escarpe</a></p>
+        </div>
+        <p>I marchi disponibili, i modelli e le disponibilità cambiano con le stagioni, e la home segnala anche delle categorie in promozione. I prezzi non sono riportati qui: si leggono sulla pagina di ogni prodotto, insieme alla taglia e ai tempi di consegna, ed è lì che vanno verificati prima di ordinare.</p>
+        <p style="font-size:13px;color:#888;">Escarpe 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=df2d2A3WeZd1iFOD6Cib2B9oXBzVnFZDP5LEmqJ_bjmH4NwBSLweAtEsgL5Nf2etdh73jinskgZG5PaVdtM3GhW9_azPVlfCFuUZbf_bA_c_c&new=https%3A%2F%2Fescarpe.it%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer>
+    <div class="container">
+        <p><a href="../index.html">LuxCurate Reviews</a> &mdash; Independent reviews of premium lifestyle goods. &copy; 2026</p>
+    </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Canvasback Cargo Liners: Order the Right Fit Before the Trip | LuxCurate Reviews</title>
+    <meta name="description" content="Made to order in 2-3 weeks, cut for your make, model and year: how to choose coverage, add the bumper flap, and order before the dogs and gear go in.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        :root {
+            --black-deep: #110F17; --black-light: #1A1722; --gold: #D4AF37; --gold-light: #E8CB88;
+            --cream: #F8F5F0; --gray: #77727A; --shadow: 0 8px 24px rgba(0,0,0,0.25);
+            --transition: all 0.35s ease; --radius: 10px;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background: var(--black-deep);
+            color: var(--cream);
+            line-height: 1.8;
+            background-image: radial-gradient(rgba(212,175,55,0.04) 1px, transparent 1px);
+            background-size: 30px 30px;
+        }
+        h1, h2, h3, h4 {
+            font-family: 'Playfair Display', serif;
+            font-weight: 500;
+        }
+        .container {
+            max-width: 1260px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 999;
+            background: rgba(17,15,23,0.92);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(212,175,55,0.12);
+        }
+        .nav-wrap {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 76px;
+        }
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 24px;
+            color: var(--gold);
+            text-decoration: none;
+        }
+        .nav-links a {
+            color: var(--cream);
+            text-decoration: none;
+            margin-left: 32px;
+            font-size: 15px;
+            transition: var(--transition);
+        }
+        .nav-links a:hover {
+            color: var(--gold);
+        }
+        .article-wrap {
+            max-width: 840px;
+            margin: 60px auto;
+        }
+        .breadcrumb {
+            color: var(--gray);
+            font-size: 13px;
+            margin-bottom: 16px;
+        }
+        .breadcrumb a {
+            color: var(--gray);
+            text-decoration: none;
+        }
+        .breadcrumb a:hover {
+            color: var(--gold);
+        }
+        .post-meta {
+            color: var(--gold);
+            font-size: 14px;
+            margin-bottom: 20px;
+            display: flex;
+            gap: 16px;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+        .post-meta .date {
+            color: var(--gray);
+        }
+        .post-hero {
+            width: 100%;
+            border-radius: var(--radius);
+            overflow: hidden;
+            margin-bottom: 40px;
+            position: relative;
+            background: linear-gradient(135deg, #2A2435 0%, #1F1B28 50%, #252030 100%);
+            height: 340px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .post-hero-inner {
+            text-align: center;
+            z-index: 1;
+        }
+        .post-hero-inner .brand-tag {
+            font-size: 13px;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: var(--gold);
+            margin-bottom: 12px;
+            font-family: 'Inter', sans-serif;
+            font-weight: 600;
+        }
+        .post-hero-inner h1 {
+            font-size: 36px;
+            color: #fff;
+            line-height: 1.25;
+            max-width: 620px;
+            margin: 0 auto;
+        }
+        .post-hero::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(ellipse at center, transparent 30%, var(--black-deep) 100%);
+        }
+        .post-body h2 {
+            font-size: 28px;
+            margin: 44px 0 18px;
+            color: var(--gold);
+        }
+        .post-body h3 {
+            font-size: 22px;
+            margin: 32px 0 14px;
+            color: #fff;
+        }
+        .post-body p {
+            color: var(--cream);
+            margin-bottom: 18px;
+            font-size: 16px;
+        }
+        .post-body ul, .post-body ol {
+            margin: 0 0 22px 20px;
+            color: var(--cream);
+        }
+        .post-body li {
+            margin-bottom: 10px;
+        }
+        .post-body li strong, .post-body p strong {
+            color: var(--gold);
+        }
+        .post-body a:not(.btn-gold) {
+            color: var(--gold-light);
+        }
+        .callout {
+            background: rgba(212,175,55,0.08);
+            border-left: 3px solid var(--gold);
+            padding: 22px 26px;
+            margin: 32px 0;
+            border-radius: 0 var(--radius) var(--radius) 0;
+        }
+        .callout p {
+            margin-bottom: 0;
+            color: var(--cream);
+        }
+        .callout strong {
+            color: var(--gold);
+        }
+        .verdict {
+            background: var(--black-light);
+            border: 1px solid rgba(212,175,55,0.2);
+            border-radius: var(--radius);
+            padding: 32px;
+            margin: 40px 0;
+            text-align: center;
+        }
+        .verdict h3 {
+            color: var(--gold);
+            margin-bottom: 12px;
+        }
+        .verdict .score {
+            font-size: 48px;
+            font-weight: 600;
+            background: var(--gold-light);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin: 12px 0;
+        }
+        .verdict p {
+            font-size: 15px;
+        }
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+            margin: 28px 0;
+        }
+        .product-card {
+            background: var(--black-light);
+            border: 1px solid rgba(212,175,55,0.12);
+            border-radius: var(--radius);
+            padding: 22px;
+            transition: var(--transition);
+        }
+        .product-card:hover {
+            border-color: var(--gold);
+            transform: translateY(-4px);
+        }
+        .product-card h4 {
+            color: #fff;
+            font-size: 17px;
+            margin-bottom: 8px;
+        }
+        .product-card .price {
+            color: var(--gold);
+            font-size: 18px;
+            font-weight: 600;
+            margin-bottom: 6px;
+        }
+        .product-card .price .was {
+            color: var(--gray);
+            text-decoration: line-through;
+            font-size: 14px;
+            margin-right: 8px;
+            font-weight: 400;
+        }
+        .product-card .off {
+            display: inline-block;
+            font-size: 11px;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            color: var(--black-deep);
+            background: var(--gold);
+            border-radius: 3px;
+            padding: 2px 8px;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+        .product-card p {
+            color: var(--gray);
+            font-size: 14px;
+        }
+        .product-card a {
+            color: var(--gold);
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 600;
+            display: inline-block;
+            margin-top: 10px;
+        }
+        .product-card a:hover {
+            color: var(--gold-light);
+        }
+        .deal-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 15px;
+            margin: 26px 0;
+        }
+        .deal-table th {
+            text-align: left;
+            font-size: 11px;
+            letter-spacing: 1.4px;
+            text-transform: uppercase;
+            color: var(--gold);
+            border-bottom: 1px solid rgba(212,175,55,0.25);
+            padding: 10px 12px;
+            font-weight: 600;
+        }
+        .deal-table td {
+            padding: 12px;
+            border-bottom: 1px solid rgba(212,175,55,0.1);
+            color: var(--cream);
+        }
+        .deal-table td.num {
+            color: var(--gold);
+            font-weight: 600;
+            white-space: nowrap;
+        }
+        .deal-table td .strike {
+            color: var(--gray);
+            text-decoration: line-through;
+            margin-right: 6px;
+            font-weight: 400;
+        }
+        .section-divider {
+            width: 80px;
+            height: 2px;
+            background: var(--gold-light);
+            margin: 48px auto;
+            border-radius: 2px;
+        }
+        .cta-box {
+            background: linear-gradient(135deg, #241E2E, #1A1722);
+            border: 1px solid rgba(212,175,55,0.25);
+            border-radius: var(--radius);
+            padding: 34px;
+            text-align: center;
+            margin: 40px 0;
+        }
+        .cta-box h3 {
+            color: #fff;
+            margin-bottom: 10px;
+            font-size: 24px;
+        }
+        .cta-box p {
+            color: var(--gray);
+            font-size: 15px;
+            margin-bottom: 22px;
+        }
+        .btn-gold {
+            display: inline-block;
+            background: var(--gold);
+            color: var(--black-deep);
+            padding: 14px 34px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 14px;
+            letter-spacing: 0.6px;
+            transition: var(--transition);
+        }
+        .btn-gold:hover {
+            background: var(--gold-light);
+            transform: translateY(-2px);
+            box-shadow: var(--shadow);
+        }
+        footer {
+            border-top: 1px solid rgba(212,175,55,0.12);
+            padding: 48px 0;
+            text-align: center;
+            color: var(--gray);
+            font-size: 14px;
+        }
+        footer a {
+            color: var(--gold);
+            text-decoration: none;
+        }
+        @media(max-width: 768px) {
+            .product-grid { grid-template-columns: 1fr; }
+            .post-hero-inner h1 { font-size: 26px; }
+            .post-hero { height: 300px; padding: 0 22px; }
+            .deal-table { font-size: 13px; }
+            .deal-table th, .deal-table td { padding: 8px 6px; }
+            .verdict, .cta-box { padding: 24px 20px; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">LuxCurate</a>
+        <nav class="nav-links">
+            <a href="../index.html#featured">Reviews</a>
+            <a href="../index.html#categories">Categories</a>
+            <a href="../index.html#subscribe">Subscribe</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="breadcrumb"><a href="../index.html">Home</a> &mdash; <a href="../index.html#featured">Bags</a> &mdash; Canvasback</div>
+
+    <div class="post-hero">
+        <div class="post-hero-inner">
+            <div class="brand-tag">Canvasback</div>
+            <h1>Canvasback Cargo Liners: Order the Right Fit Before the Trip</h1>
+        </div>
+    </div>
+
+    <div class="post-meta">
+        <span class="rating">&#9733;&#9733;&#9733;&#9733;&#9734;</span>
+        <span class="cat">Bags</span>
+        <span class="date">September 26, 2026 &middot; 7 min read</span>
+    </div>
+
+    <div class="post-body">
+        <p>A cargo liner is one of the few car purchases where the fit is the product. Buy a universal mat and it slides, curls at the edges and leaves the corners of the boot exposed; buy one cut for your vehicle and it stays put because it was made for that floor. Canvasback works the second way — every liner is made to order for a specific make, model and year — which also means the buying process has a timeline you need to respect. Two to three weeks of production is fine in March and useless the day before a holiday.</p>
+        <h2>Find your fit first, then look at anything else</h2>
+        <p>The site opens with a fit finder: pick the make from a list that runs from Acura and Alfa Romeo through Rivian, Tesla and Volvo, then the model, then the year. Nothing else should happen until that is done, because the liner is cut from those three answers. If your vehicle is not listed, there is a form to ask rather than a workaround, and that is the honest option — a liner that almost fits will bunch at the seat backs and let dirt down the gap. Write the year down as it appears on the registration, not as you remember it.</p>
+        <h2>Three levels of coverage, one decision</h2>
+        <p>The range is organised by how much of the interior you want to protect. The core product is a custom-fit cargo liner for the boot floor, with add-ons that extend coverage up the back of the rear seats; additional vehicle protection covers door panels, seats and barriers; accessories cover the smaller things like hats, tote bags and pet gear. Most buyers need the cargo liner plus the seat-back coverage, because the seat backs are what a wet dog presses against on the way home. Buy the barrier only if the dog travels loose rather than in a crate.</p>
+        <table class="deal-table">
+            <thead><tr><th>What you carry</th><th>What to order</th><th>Why it matters</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Muddy dog, weekly</td><td>Cargo liner plus seat-back coverage</td><td>The seat backs take the dirt, not the floor</td></tr>
+            <tr>
+            <td>Hiking and camping gear</td><td>Cargo liner, full coverage</td><td>Sharp edges and wet boots sit in one place</td></tr>
+            <tr>
+            <td>Dogs that jump in and out</td><td>Add the bumper flap</td><td>Owners single it out as worth the extra money</td></tr>
+            <tr>
+            <td>Bikes, tools, tip runs</td><td>Cargo liner plus door protection</td><td>Loading damage happens at the door edge</td></tr>
+            <tr>
+            <td>Children and car seats</td><td>Seat covers plus cargo liner</td><td>Crumbs travel forward, mud travels back</td></tr>
+            <tr>
+            <td>Passengers in the back</td><td>Seat-back coverage only</td><td>Keeps the cabin usable while protecting the trim</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=4d074Jq79dIQszqnkXzRoF5w2eWxfS0Snc4K8yrnzn8XDoJSqj9G3MRMXhZ_betWeq_bnZVPurNa_adJTFfy3ckoqWKyUdkwZnTZFfP0Q_c_c&new=https%3A%2F%2Fwww.canvasback.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Canvasback</a>.</p>
+        <h2>Why the hook-and-loop backing is the whole point</h2>
+        <p>The liner is held by hook tabs underneath that grab the vehicle's carpet, so it stays where it is put without drilling, clips or adhesive. That is why a custom cut matters more than fabric weight: a liner that is 2 cm short has nothing to grip at the edge and will lift the first time something heavy slides across it. It also explains the cleaning routine owners describe — the surface wipes down, and because the backing is water repellant, a wet load does not soak through to the carpet underneath.</p>
+        <h2>Made in Minnesota, and what that means for a return</h2>
+        <p>The liners are made in Minnesota, in solid colours and patterns rather than one universal black. Made-to-order production means the piece is cut for you, so the return window is not a free trial: check the fit as soon as it arrives, before the dog has been in the car, and keep the packaging until you are sure. Owners describe the look as close to original equipment, which is the point of the colour and pattern choice — the liner should read as part of the car, not as an accessory bolted in.</p>
+        <h2>Trust, in numbers and in reviews</h2>
+        <p>The site states that the liners are trusted by more than 75,100 vehicle owners, and the review wall is dominated by the same few themes: fit, easy cleaning, and holding position. The specific complaints you will not find are the useful part of the exercise, so read for the vehicle rather than the star rating — a liner for a large SUV and one for a small hatchback are reviewed by different owners with different expectations. The bumper flap and the seat-back coverage come up repeatedly as the two additions people were glad they paid for.</p>
+        <h2>Timing and the $10 sign-up offer</h2>
+        <p>Two production messages appear on the site: a 2-3 week production time and a 2 week production time on some items, so the honest planning assumption is three weeks door to door. Order before the season, not during it. The sign-up offer of $10 off is a small discount on a product that starts around $149.99, so treat it as a nudge rather than a reason: it will not change the decision, but it is worth taking if you are ordering anyway. Check whether it applies to made-to-order items before you count on it.</p>
+        <ul>
+            <li>Run the fit finder with the exact year before comparing anything.</li>
+            <li>Decide coverage by where the dirt lands, not by price.</li>
+            <li>Add the bumper flap if a dog loads itself.</li>
+            <li>Order three weeks before you need it — production is made to order.</li>
+            <li>Check the fit the day it arrives, before anything dirty goes in.</li>
+            <li>Keep the packaging until you are certain, because the cut is yours.</li>
+        </ul>
+        <blockquote><p>With a custom-cut liner, the fit is the feature — everything else is fabric.</p></blockquote>
+        <h2>The short version</h2>
+        <p>Enter make, model and year, then choose the cargo liner as the base and add seat-back coverage. Add the bumper flap if a dog jumps in unaided, and door protection if you load bikes or tools. Expect two to three weeks of production, so order before the trip rather than for it. The rest — colour, pattern, accessories — is taste, and taste is the only part of this purchase that can be decided late.</p>
+        <div class="cta-box">
+            <p><a class="btn-gold" href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=4d074Jq79dIQszqnkXzRoF5w2eWxfS0Snc4K8yrnzn8XDoJSqj9G3MRMXhZ_betWeq_bnZVPurNa_adJTFfy3ckoqWKyUdkwZnTZFfP0Q_c_c&new=https%3A%2F%2Fwww.canvasback.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Canvasback</a></p>
+        </div>
+        <p>The price quoted here is the figure listed on the site at the time of writing; exact pricing depends on vehicle and coverage, so confirm it in the fit finder before ordering. Production times, offer terms and the vehicle list are also subject to change, and a vehicle that is missing from the list needs a direct enquiry rather than a guess.</p>
+        <p style="font-size:13px;color:#888;">Canvasback 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=4d074Jq79dIQszqnkXzRoF5w2eWxfS0Snc4K8yrnzn8XDoJSqj9G3MRMXhZ_betWeq_bnZVPurNa_adJTFfy3ckoqWKyUdkwZnTZFfP0Q_c_c&new=https%3A%2F%2Fwww.canvasback.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer>
+    <div class="container">
+        <p><a href="../index.html">LuxCurate Reviews</a> &mdash; Independent reviews of premium lifestyle goods. &copy; 2026</p>
+    </div>
+</footer>
+
+</body>
+</html>

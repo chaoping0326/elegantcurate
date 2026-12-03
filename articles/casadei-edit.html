@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Casadei: scegliere lo stivale e il tacco giusto per l'occasione | LuxCurate Reviews</title>
+    <meta name="description" content="Sopra il ginocchio, al polpaccio o pump: come orientarsi tra Blade, Nadja e Mammouth, leggere i mezzi numeri e valutare la selezione in saldo.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        :root {
+            --black-deep: #110F17; --black-light: #1A1722; --gold: #D4AF37; --gold-light: #E8CB88;
+            --cream: #F8F5F0; --gray: #77727A; --shadow: 0 8px 24px rgba(0,0,0,0.25);
+            --transition: all 0.35s ease; --radius: 10px;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background: var(--black-deep);
+            color: var(--cream);
+            line-height: 1.8;
+            background-image: radial-gradient(rgba(212,175,55,0.04) 1px, transparent 1px);
+            background-size: 30px 30px;
+        }
+        h1, h2, h3, h4 {
+            font-family: 'Playfair Display', serif;
+            font-weight: 500;
+        }
+        .container {
+            max-width: 1260px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 999;
+            background: rgba(17,15,23,0.92);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(212,175,55,0.12);
+        }
+        .nav-wrap {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 76px;
+        }
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 24px;
+            color: var(--gold);
+            text-decoration: none;
+        }
+        .nav-links a {
+            color: var(--cream);
+            text-decoration: none;
+            margin-left: 32px;
+            font-size: 15px;
+            transition: var(--transition);
+        }
+        .nav-links a:hover {
+            color: var(--gold);
+        }
+        .article-wrap {
+            max-width: 840px;
+            margin: 60px auto;
+        }
+        .breadcrumb {
+            color: var(--gray);
+            font-size: 13px;
+            margin-bottom: 16px;
+        }
+        .breadcrumb a {
+            color: var(--gray);
+            text-decoration: none;
+        }
+        .breadcrumb a:hover {
+            color: var(--gold);
+        }
+        .post-meta {
+            color: var(--gold);
+            font-size: 14px;
+            margin-bottom: 20px;
+            display: flex;
+            gap: 16px;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+        .post-meta .date {
+            color: var(--gray);
+        }
+        .post-hero {
+            width: 100%;
+            border-radius: var(--radius);
+            overflow: hidden;
+            margin-bottom: 40px;
+            position: relative;
+            background: linear-gradient(135deg, #2A2435 0%, #1F1B28 50%, #252030 100%);
+            height: 340px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .post-hero-inner {
+            text-align: center;
+            z-index: 1;
+        }
+        .post-hero-inner .brand-tag {
+            font-size: 13px;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: var(--gold);
+            margin-bottom: 12px;
+            font-family: 'Inter', sans-serif;
+            font-weight: 600;
+        }
+        .post-hero-inner h1 {
+            font-size: 36px;
+            color: #fff;
+            line-height: 1.25;
+            max-width: 620px;
+            margin: 0 auto;
+        }
+        .post-hero::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(ellipse at center, transparent 30%, var(--black-deep) 100%);
+        }
+        .post-body h2 {
+            font-size: 28px;
+            margin: 44px 0 18px;
+            color: var(--gold);
+        }
+        .post-body h3 {
+            font-size: 22px;
+            margin: 32px 0 14px;
+            color: #fff;
+        }
+        .post-body p {
+            color: var(--cream);
+            margin-bottom: 18px;
+            font-size: 16px;
+        }
+        .post-body ul, .post-body ol {
+            margin: 0 0 22px 20px;
+            color: var(--cream);
+        }
+        .post-body li {
+            margin-bottom: 10px;
+        }
+        .post-body li strong, .post-body p strong {
+            color: var(--gold);
+        }
+        .post-body a:not(.btn-gold) {
+            color: var(--gold-light);
+        }
+        .callout {
+            background: rgba(212,175,55,0.08);
+            border-left: 3px solid var(--gold);
+            padding: 22px 26px;
+            margin: 32px 0;
+            border-radius: 0 var(--radius) var(--radius) 0;
+        }
+        .callout p {
+            margin-bottom: 0;
+            color: var(--cream);
+        }
+        .callout strong {
+            color: var(--gold);
+        }
+        .verdict {
+            background: var(--black-light);
+            border: 1px solid rgba(212,175,55,0.2);
+            border-radius: var(--radius);
+            padding: 32px;
+            margin: 40px 0;
+            text-align: center;
+        }
+        .verdict h3 {
+            color: var(--gold);
+            margin-bottom: 12px;
+        }
+        .verdict .score {
+            font-size: 48px;
+            font-weight: 600;
+            background: var(--gold-light);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin: 12px 0;
+        }
+        .verdict p {
+            font-size: 15px;
+        }
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+            margin: 28px 0;
+        }
+        .product-card {
+            background: var(--black-light);
+            border: 1px solid rgba(212,175,55,0.12);
+            border-radius: var(--radius);
+            padding: 22px;
+            transition: var(--transition);
+        }
+        .product-card:hover {
+            border-color: var(--gold);
+            transform: translateY(-4px);
+        }
+        .product-card h4 {
+            color: #fff;
+            font-size: 17px;
+            margin-bottom: 8px;
+        }
+        .product-card .price {
+            color: var(--gold);
+            font-size: 18px;
+            font-weight: 600;
+            margin-bottom: 6px;
+        }
+        .product-card .price .was {
+            color: var(--gray);
+            text-decoration: line-through;
+            font-size: 14px;
+            margin-right: 8px;
+            font-weight: 400;
+        }
+        .product-card .off {
+            display: inline-block;
+            font-size: 11px;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            color: var(--black-deep);
+            background: var(--gold);
+            border-radius: 3px;
+            padding: 2px 8px;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+        .product-card p {
+            color: var(--gray);
+            font-size: 14px;
+        }
+        .product-card a {
+            color: var(--gold);
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 600;
+            display: inline-block;
+            margin-top: 10px;
+        }
+        .product-card a:hover {
+            color: var(--gold-light);
+        }
+        .deal-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 15px;
+            margin: 26px 0;
+        }
+        .deal-table th {
+            text-align: left;
+            font-size: 11px;
+            letter-spacing: 1.4px;
+            text-transform: uppercase;
+            color: var(--gold);
+            border-bottom: 1px solid rgba(212,175,55,0.25);
+            padding: 10px 12px;
+            font-weight: 600;
+        }
+        .deal-table td {
+            padding: 12px;
+            border-bottom: 1px solid rgba(212,175,55,0.1);
+            color: var(--cream);
+        }
+        .deal-table td.num {
+            color: var(--gold);
+            font-weight: 600;
+            white-space: nowrap;
+        }
+        .deal-table td .strike {
+            color: var(--gray);
+            text-decoration: line-through;
+            margin-right: 6px;
+            font-weight: 400;
+        }
+        .section-divider {
+            width: 80px;
+            height: 2px;
+            background: var(--gold-light);
+            margin: 48px auto;
+            border-radius: 2px;
+        }
+        .cta-box {
+            background: linear-gradient(135deg, #241E2E, #1A1722);
+            border: 1px solid rgba(212,175,55,0.25);
+            border-radius: var(--radius);
+            padding: 34px;
+            text-align: center;
+            margin: 40px 0;
+        }
+        .cta-box h3 {
+            color: #fff;
+            margin-bottom: 10px;
+            font-size: 24px;
+        }
+        .cta-box p {
+            color: var(--gray);
+            font-size: 15px;
+            margin-bottom: 22px;
+        }
+        .btn-gold {
+            display: inline-block;
+            background: var(--gold);
+            color: var(--black-deep);
+            padding: 14px 34px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 14px;
+            letter-spacing: 0.6px;
+            transition: var(--transition);
+        }
+        .btn-gold:hover {
+            background: var(--gold-light);
+            transform: translateY(-2px);
+            box-shadow: var(--shadow);
+        }
+        footer {
+            border-top: 1px solid rgba(212,175,55,0.12);
+            padding: 48px 0;
+            text-align: center;
+            color: var(--gray);
+            font-size: 14px;
+        }
+        footer a {
+            color: var(--gold);
+            text-decoration: none;
+        }
+        @media(max-width: 768px) {
+            .product-grid { grid-template-columns: 1fr; }
+            .post-hero-inner h1 { font-size: 26px; }
+            .post-hero { height: 300px; padding: 0 22px; }
+            .deal-table { font-size: 13px; }
+            .deal-table th, .deal-table td { padding: 8px 6px; }
+            .verdict, .cta-box { padding: 24px 20px; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">LuxCurate</a>
+        <nav class="nav-links">
+            <a href="../index.html#featured">Reviews</a>
+            <a href="../index.html#categories">Categories</a>
+            <a href="../index.html#subscribe">Subscribe</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="breadcrumb"><a href="../index.html">Home</a> &mdash; <a href="../index.html#featured">Footwear</a> &mdash; Casadei</div>
+
+    <div class="post-hero">
+        <div class="post-hero-inner">
+            <div class="brand-tag">Casadei</div>
+            <h1>Casadei: scegliere lo stivale e il tacco giusto per l'occasione</h1>
+        </div>
+    </div>
+
+    <div class="post-meta">
+        <span class="rating">&#9733;&#9733;&#9733;&#9733;&#9734;</span>
+        <span class="cat">Footwear</span>
+        <span class="date">September 18, 2026 &middot; 7 min read</span>
+    </div>
+
+    <div class="post-body">
+        <p>Il primo errore, quando si compra un paio di scarpe alte online, non è scegliere il tacco sbagliato: è scegliere la lunghezza sbagliata. Uno stivale sopra il ginocchio e uno stivaletto al polpaccio rispondono a due esigenze diverse, si portano con due guardaroba diversi e, soprattutto, richiedono due misure diverse del polpaccio. Casadei lavora su entrambe le famiglie – Blade Nomad Over The Knee, Blade Nomad Boot, Mammouth Boot – più le pump e i sandali. Partire dalla lunghezza, e non dal modello, dimezza il tempo di scelta.</p>
+        <h2>Prima l'occasione, poi il tacco</h2>
+        <p>Un tacco alto si giustifica in tre situazioni: una serata seduta, un evento fotografico, un ufficio dove si sta in piedi poco. Fuori da queste, il tacco diventa un oggetto che si porta in mano a metà serata. Vale la pena decidere prima se il paio servirà per camminare o per stare: nel primo caso conviene uno stivaletto con tacco pieno o un sandalo con plateau, nel secondo una pump. La differenza non è estetica, è la distanza che si è disposti a percorrere dal taxi alla porta. Se la risposta è «poca», il tacco pieno è la scelta giusta e non c'è nulla da giustificare.</p>
+        <h2>Tre famiglie, tre diverse misure da controllare</h2>
+        <p>La famiglia Blade dà il nome a buona parte dei modelli – Blade Nomad Over The Knee, Blade Nomad Boot, Blade Kitana Pump, Blade Goldfinger Pump – e si riconosce per una costruzione che torna in più stagioni. La linea Nadja raccoglie pump e sandali, con varianti Shiny e On Fire Tiffany. La Mammouth è lo stivale pieno, proposto in forest, nero e bianco. Ognuna ha una misura critica: il polpaccio per lo stivale alto, il collo del piede per la pump, la caviglia per lo stivaletto.</p>
+        <table class="deal-table">
+            <thead><tr><th>Occasione</th><th>Modello da guardare</th><th>Cosa verificare prima</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Serata elegante, si sta seduti</td><td>Blade Kitana Pump, Blade Goldfinger Pump</td><td>Altezza del tacco e vestibilità del collo del piede</td></tr>
+            <tr>
+            <td>Inverno in città, si cammina</td><td>Blade Nomad Boot, Mammouth Boot</td><td>Circonferenza del polpaccio e suola</td></tr>
+            <tr>
+            <td>Gonna o abito sopra il ginocchio</td><td>Blade Nomad Over The Knee</td><td>Tenuta della gamba: non deve scendere camminando</td></tr>
+            <tr>
+            <td>Cerimonia estiva</td><td>Nadja Shiny Sandal</td><td>Cinturino alla caviglia e plateau</td></tr>
+            <tr>
+            <td>Serata con tacco alto ma stabile</td><td>Nadja On Fire Tiffany Pump</td><td>Altezza reale e appoggio del tallone</td></tr>
+            <tr>
+            <td>Ufficio, uso frequente</td><td>Nadja Shiny Pump</td><td>Comfort dopo due ore in piedi</td></tr>
+            <tr>
+            <td>Look monocromatico</td><td>Mammouth Boot bianco o nero</td><td>Come si comporta la tomaia con l'uso quotidiano</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=9e1exXcliVpxYAaoUKbl0KtomPRGcVTSf4n4pWfPTQ8yUpTnMY2haMo1pF6uphpEx8n36XNaBGrH6eN6k2wM40CWkpJ0sKOdpgZzqQ_c_c&new=https%3A%2F%2Fwww.casadei.com" target="_blank" rel="sponsored nofollow noopener">Shop Casadei</a>.</p>
+        <h2>Il mezzo numero conta più del numero</h2>
+        <p>Il sito propone le taglie dal 5 al 9.5 con i mezzi numeri, e questa è l'informazione più utile di tutta la scheda. In una scarpa col tacco il mezzo numero cambia l'appoggio: se il piede scivola in avanti, il peso finisce sulle dita e la scarpa diventa inutilizzabile dopo un'ora. Meglio un mezzo numero in meno se il tallone esce, un mezzo in più se le dita toccano la punta. Se siete tra due misure, scegliete quella che tiene il tallone, non quella che sembra più comoda da nuova.</p>
+        <h2>Leggere il saldo senza farsi ingannare</h2>
+        <p>La pagina segnala una selezione con sconti fino al 40% sui modelli della stagione. Nel listino consultato i prezzi vanno da 437,50 a 1.725 dollari, e i valori più bassi corrispondono agli articoli in saldo: è la ragione per cui due modelli simili possono stare a 400 e a 1.500. Prima di acquistare, verificate se il prezzo pieno è ancora indicato accanto a quello scontato e se la taglia disponibile è la vostra: un saldo su una taglia sbagliata non è un affare, è una restituzione.</p>
+        <h2>Made in Italy e heritage: cosa cambia davvero</h2>
+        <p>Il sito dedica una sezione al Made in Italy e una all'heritage del marchio, oltre a una pagina intitolata al mondo di Casadei. Per chi compra, queste pagine servono a due cose concrete: capire se un modello appartiene a una linea storica, quindi pensata per restare in produzione, e sapere che la scarpa è costruita in Italia, il che influisce sulla possibilità di ripararla invece di sostituirla. Non servono, invece, a giustificare da sole un prezzo: quello lo fa la costruzione, che si giudica in mano. Un paio che si può risuolare e ritacchettare vale più di un paio che dopo due stagioni va buttato, anche se il primo costa il doppio.</p>
+        <h2>Cura: le tre cose che allungano la vita del paio</h2>
+        <p>Ruotare i tacchi è la prima: un paio portato due giorni di fila si consuma più di due paia portati a giorni alterni. La seconda è il tacco: quando lo strato di gomma sotto il tacco si consuma in modo asimmetrico, la scarpa cammina storta e va rifatto subito, non a fine stagione. La terza è la forma: riporre lo stivale alto con un supporto evita che la gamba si pieghi e si crepi lungo la piega. Sono tre abitudini, non tre prodotti.</p>
+        <ul>
+            <li>Scegliere la lunghezza dello stivale prima del modello.</li>
+            <li>Misurare il polpaccio per lo stivale alto e il collo del piede per la pump.</li>
+            <li>Provare il mezzo numero in meno e in più prima di decidere.</li>
+            <li>Controllare se il prezzo pieno è indicato accanto a quello in saldo.</li>
+            <li>Verificare la disponibilità della propria taglia prima di innamorarsi del modello.</li>
+            <li>Far rifare il tacco appena si consuma in modo asimmetrico.</li>
+        </ul>
+        <blockquote><p>Un tacco giusto è quello che si dimentica di avere ai piedi: tutto il resto è una scelta di lunghezza.</p></blockquote>
+        <h2>In sintesi</h2>
+        <p>Per camminare, uno stivaletto della famiglia Blade Nomad o la Mammouth; per stare seduti, una pump Blade o Nadja; per l'estate, il sandalo Nadja. Se il budget è la variabile principale, partite dalla selezione in saldo e verificate la taglia prima del prezzo. Se invece dovete scegliere un solo paio per molte occasioni, lo stivaletto al polpaccio è la scelta più flessibile: si porta con pantaloni, con gonna e con abito, e non richiede la misura del polpaccio dello stivale alto.</p>
+        <div class="cta-box">
+            <p><a class="btn-gold" href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=9e1exXcliVpxYAaoUKbl0KtomPRGcVTSf4n4pWfPTQ8yUpTnMY2haMo1pF6uphpEx8n36XNaBGrH6eN6k2wM40CWkpJ0sKOdpgZzqQ_c_c&new=https%3A%2F%2Fwww.casadei.com" target="_blank" rel="sponsored nofollow noopener">Vai allo shop Casadei</a></p>
+        </div>
+        <p>I prezzi citati sono quelli del listino internazionale in dollari consultato sul sito in versione en-US al momento della ricerca, e cambiano con la stagione, la valuta e la selezione in saldo. Verificate prezzo, taglia disponibile e condizioni di reso sulla scheda del singolo modello prima di ordinare.</p>
+        <p style="font-size:13px;color:#888;">Casadei 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=9e1exXcliVpxYAaoUKbl0KtomPRGcVTSf4n4pWfPTQ8yUpTnMY2haMo1pF6uphpEx8n36XNaBGrH6eN6k2wM40CWkpJ0sKOdpgZzqQ_c_c&new=https%3A%2F%2Fwww.casadei.com" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer>
+    <div class="container">
+        <p><a href="../index.html">LuxCurate Reviews</a> &mdash; Independent reviews of premium lifestyle goods. &copy; 2026</p>
+    </div>
+</footer>
+
+</body>
+</html>

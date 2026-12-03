@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Norma Kamali: two gowns, one name, a $160 gap | LuxCurate Reviews</title>
+    <meta name="description" content="The Diana Gown is listed at $140 and the strapless version at $300. How to read the price ladder of the label before you buy a single piece.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        :root {
+            --black-deep: #110F17; --black-light: #1A1722; --gold: #D4AF37; --gold-light: #E8CB88;
+            --cream: #F8F5F0; --gray: #77727A; --shadow: 0 8px 24px rgba(0,0,0,0.25);
+            --transition: all 0.35s ease; --radius: 10px;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background: var(--black-deep);
+            color: var(--cream);
+            line-height: 1.8;
+            background-image: radial-gradient(rgba(212,175,55,0.04) 1px, transparent 1px);
+            background-size: 30px 30px;
+        }
+        h1, h2, h3, h4 {
+            font-family: 'Playfair Display', serif;
+            font-weight: 500;
+        }
+        .container {
+            max-width: 1260px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 999;
+            background: rgba(17,15,23,0.92);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(212,175,55,0.12);
+        }
+        .nav-wrap {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 76px;
+        }
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 24px;
+            color: var(--gold);
+            text-decoration: none;
+        }
+        .nav-links a {
+            color: var(--cream);
+            text-decoration: none;
+            margin-left: 32px;
+            font-size: 15px;
+            transition: var(--transition);
+        }
+        .nav-links a:hover {
+            color: var(--gold);
+        }
+        .article-wrap {
+            max-width: 840px;
+            margin: 60px auto;
+        }
+        .breadcrumb {
+            color: var(--gray);
+            font-size: 13px;
+            margin-bottom: 16px;
+        }
+        .breadcrumb a {
+            color: var(--gray);
+            text-decoration: none;
+        }
+        .breadcrumb a:hover {
+            color: var(--gold);
+        }
+        .post-meta {
+            color: var(--gold);
+            font-size: 14px;
+            margin-bottom: 20px;
+            display: flex;
+            gap: 16px;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+        .post-meta .date {
+            color: var(--gray);
+        }
+        .post-hero {
+            width: 100%;
+            border-radius: var(--radius);
+            overflow: hidden;
+            margin-bottom: 40px;
+            position: relative;
+            background: linear-gradient(135deg, #2A2435 0%, #1F1B28 50%, #252030 100%);
+            height: 340px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .post-hero-inner {
+            text-align: center;
+            z-index: 1;
+        }
+        .post-hero-inner .brand-tag {
+            font-size: 13px;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: var(--gold);
+            margin-bottom: 12px;
+            font-family: 'Inter', sans-serif;
+            font-weight: 600;
+        }
+        .post-hero-inner h1 {
+            font-size: 36px;
+            color: #fff;
+            line-height: 1.25;
+            max-width: 620px;
+            margin: 0 auto;
+        }
+        .post-hero::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(ellipse at center, transparent 30%, var(--black-deep) 100%);
+        }
+        .post-body h2 {
+            font-size: 28px;
+            margin: 44px 0 18px;
+            color: var(--gold);
+        }
+        .post-body h3 {
+            font-size: 22px;
+            margin: 32px 0 14px;
+            color: #fff;
+        }
+        .post-body p {
+            color: var(--cream);
+            margin-bottom: 18px;
+            font-size: 16px;
+        }
+        .post-body ul, .post-body ol {
+            margin: 0 0 22px 20px;
+            color: var(--cream);
+        }
+        .post-body li {
+            margin-bottom: 10px;
+        }
+        .post-body li strong, .post-body p strong {
+            color: var(--gold);
+        }
+        .post-body a:not(.btn-gold) {
+            color: var(--gold-light);
+        }
+        .callout {
+            background: rgba(212,175,55,0.08);
+            border-left: 3px solid var(--gold);
+            padding: 22px 26px;
+            margin: 32px 0;
+            border-radius: 0 var(--radius) var(--radius) 0;
+        }
+        .callout p {
+            margin-bottom: 0;
+            color: var(--cream);
+        }
+        .callout strong {
+            color: var(--gold);
+        }
+        .verdict {
+            background: var(--black-light);
+            border: 1px solid rgba(212,175,55,0.2);
+            border-radius: var(--radius);
+            padding: 32px;
+            margin: 40px 0;
+            text-align: center;
+        }
+        .verdict h3 {
+            color: var(--gold);
+            margin-bottom: 12px;
+        }
+        .verdict .score {
+            font-size: 48px;
+            font-weight: 600;
+            background: var(--gold-light);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin: 12px 0;
+        }
+        .verdict p {
+            font-size: 15px;
+        }
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+            margin: 28px 0;
+        }
+        .product-card {
+            background: var(--black-light);
+            border: 1px solid rgba(212,175,55,0.12);
+            border-radius: var(--radius);
+            padding: 22px;
+            transition: var(--transition);
+        }
+        .product-card:hover {
+            border-color: var(--gold);
+            transform: translateY(-4px);
+        }
+        .product-card h4 {
+            color: #fff;
+            font-size: 17px;
+            margin-bottom: 8px;
+        }
+        .product-card .price {
+            color: var(--gold);
+            font-size: 18px;
+            font-weight: 600;
+            margin-bottom: 6px;
+        }
+        .product-card .price .was {
+            color: var(--gray);
+            text-decoration: line-through;
+            font-size: 14px;
+            margin-right: 8px;
+            font-weight: 400;
+        }
+        .product-card .off {
+            display: inline-block;
+            font-size: 11px;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            color: var(--black-deep);
+            background: var(--gold);
+            border-radius: 3px;
+            padding: 2px 8px;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+        .product-card p {
+            color: var(--gray);
+            font-size: 14px;
+        }
+        .product-card a {
+            color: var(--gold);
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 600;
+            display: inline-block;
+            margin-top: 10px;
+        }
+        .product-card a:hover {
+            color: var(--gold-light);
+        }
+        .deal-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 15px;
+            margin: 26px 0;
+        }
+        .deal-table th {
+            text-align: left;
+            font-size: 11px;
+            letter-spacing: 1.4px;
+            text-transform: uppercase;
+            color: var(--gold);
+            border-bottom: 1px solid rgba(212,175,55,0.25);
+            padding: 10px 12px;
+            font-weight: 600;
+        }
+        .deal-table td {
+            padding: 12px;
+            border-bottom: 1px solid rgba(212,175,55,0.1);
+            color: var(--cream);
+        }
+        .deal-table td.num {
+            color: var(--gold);
+            font-weight: 600;
+            white-space: nowrap;
+        }
+        .deal-table td .strike {
+            color: var(--gray);
+            text-decoration: line-through;
+            margin-right: 6px;
+            font-weight: 400;
+        }
+        .section-divider {
+            width: 80px;
+            height: 2px;
+            background: var(--gold-light);
+            margin: 48px auto;
+            border-radius: 2px;
+        }
+        .cta-box {
+            background: linear-gradient(135deg, #241E2E, #1A1722);
+            border: 1px solid rgba(212,175,55,0.25);
+            border-radius: var(--radius);
+            padding: 34px;
+            text-align: center;
+            margin: 40px 0;
+        }
+        .cta-box h3 {
+            color: #fff;
+            margin-bottom: 10px;
+            font-size: 24px;
+        }
+        .cta-box p {
+            color: var(--gray);
+            font-size: 15px;
+            margin-bottom: 22px;
+        }
+        .btn-gold {
+            display: inline-block;
+            background: var(--gold);
+            color: var(--black-deep);
+            padding: 14px 34px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 14px;
+            letter-spacing: 0.6px;
+            transition: var(--transition);
+        }
+        .btn-gold:hover {
+            background: var(--gold-light);
+            transform: translateY(-2px);
+            box-shadow: var(--shadow);
+        }
+        footer {
+            border-top: 1px solid rgba(212,175,55,0.12);
+            padding: 48px 0;
+            text-align: center;
+            color: var(--gray);
+            font-size: 14px;
+        }
+        footer a {
+            color: var(--gold);
+            text-decoration: none;
+        }
+        @media(max-width: 768px) {
+            .product-grid { grid-template-columns: 1fr; }
+            .post-hero-inner h1 { font-size: 26px; }
+            .post-hero { height: 300px; padding: 0 22px; }
+            .deal-table { font-size: 13px; }
+            .deal-table th, .deal-table td { padding: 8px 6px; }
+            .verdict, .cta-box { padding: 24px 20px; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">LuxCurate</a>
+        <nav class="nav-links">
+            <a href="../index.html#featured">Reviews</a>
+            <a href="../index.html#categories">Categories</a>
+            <a href="../index.html#subscribe">Subscribe</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="breadcrumb"><a href="../index.html">Home</a> &mdash; <a href="../index.html#featured">Lifestyle</a> &mdash; Normakamali</div>
+
+    <div class="post-hero">
+        <div class="post-hero-inner">
+            <div class="brand-tag">Normakamali</div>
+            <h1>Norma Kamali: two gowns, one name, a $160 gap</h1>
+        </div>
+    </div>
+
+    <div class="post-meta">
+        <span class="rating">&#9733;&#9733;&#9733;&#9733;&#9734;</span>
+        <span class="cat">Lifestyle</span>
+        <span class="date">July 16, 2026 &middot; 7 min read</span>
+    </div>
+
+    <div class="post-body">
+        <p>Two dresses on the Norma Kamali site share a name and do not share a price. The Diana Gown is listed at $140. The Strapless Diana Gown W Bow is listed at $300. Same house, same name, $160 apart. That gap is the most useful thing on the page, because it explains how the label prices a silhouette: the name is the shape, the price is the construction and the detail. Anyone shopping this site should start by reading it that way — the range is not a ladder of quality, it is a handful of silhouettes repeated at different degrees of elaboration.</p>
+        <h2>The $140 gown and the $300 gown</h2>
+        <p>At $140 the Diana Gown is the entry point to the evening side of the range, and at $300 the strapless version with the bow is the same idea carried further. The difference is not a mystery to solve; it is a decision to make about the event. If you need one evening dress for a specific date and you will wear it twice, $140 is the rational purchase. If the dress is the outfit — a wedding, a formal dinner, a night where the photographs matter — the $300 version buys the detail that the $140 one does not have. Buy the price that matches the number of occasions, not the one that feels safer.</p>
+        <h2>The oversized shirt bodysuit is the other anchor</h2>
+        <p>The Oversized NK Shirt Bodysuit W Bow at $250 is the piece the daywear side of the range is built around, and it is doing a different job from the gowns. A bodysuit is a base layer that behaves like a top, which means everything worn over it changes with a single garment rather than a full outfit. That makes it the most cost-efficient thing on the page if you wear separates, and the least useful if you do not. The bow puts it in the same family as the strapless gown; the shirt cut keeps it wearable in daylight. It is the one item here that can serve both halves of a wardrobe.</p>
+        <table class="deal-table">
+            <thead><tr><th>Piece</th><th>Price on the page</th><th>Role in an outfit</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Diana Gown</td><td>$140</td><td>The evening entry point: one silhouette, no extra construction</td></tr>
+            <tr>
+            <td>Strapless Diana Gown W Bow</td><td>$300</td><td>The same silhouette with the detail that photographs well</td></tr>
+            <tr>
+            <td>Oversized NK Shirt Bodysuit W Bow</td><td>$250</td><td>A base layer that reads as a finished top</td></tr>
+            <tr>
+            <td>Boot Pant</td><td>$300</td><td>The trouser that sets the length for the whole silhouette</td></tr>
+            <tr>
+            <td>Spat Legging</td><td>$215</td><td>The fitted leg that makes an oversized top read as deliberate</td></tr>
+            <tr>
+            <td>Oversized Double Breasted Jacket</td><td>$670</td><td>The outer layer that carries the volume</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=e984h9y9yNki3MvuFewoabirXdP44Br1KNuHGB4rWkLyMaSPwJvi_b517NTPo6shLRp0JM_bNUpPJpHQDtkobpMAA2fueUrLmBWqzkXA_c_c&new=https%3A%2F%2Fnormakamali.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Normakamali</a>.</p>
+        <h2>Oversized is a sizing decision</h2>
+        <p>Three items in the range use the word oversized, and it should be read as a fit instruction rather than a style label. An oversized jacket over a fitted leg is a silhouette; an oversized jacket over an oversized trouser is a lot of fabric and no shape. That is why the Boot Pant at $300 and the Spat Legging at $215 sit next to the volume pieces: they are the counterweight. If you are buying the $670 double breasted jacket, budget for a fitted bottom half at the same time, or accept that it will hang rather than shape. The jacket is the most expensive item on the page and the one most likely to be bought alone and worn wrong.</p>
+        <h2>The bow is the through-line</h2>
+        <p>The strapless gown and the oversized bodysuit both carry a bow, and that detail is what connects the two halves of the range rather than the fabric or the price. It also tells you how to build a wardrobe from the page without buying the same idea twice: the bow is already present at $250 and at $300, so a third bow piece adds repetition rather than range. If you own one, the next purchase should be a counterweight — the $300 boot pant or the $215 spat legging — because those are the items the volume pieces are designed to sit over.</p>
+        <h2>Two campaigns, two deliveries</h2>
+        <p>The page runs a Resort 2026/27 featured campaign and a Fall 2026 featured campaign side by side, plus a piece called the Sleeping Bag Coat. Two campaigns on one homepage means two deliveries of stock with different weights and different intent: resort is the lighter, more decorative end, fall is the outerwear and layering end. Before you buy, work out which of the two you are actually shopping. A resort piece bought in the middle of a cold season is a purchase for a trip; a fall coat bought in spring is a purchase for storage. Neither is wrong, but the two should not be budgeted as if they were the same thing.</p>
+        <h2>Six checks before you choose</h2>
+        <ul>
+            <li>Decide which Diana you need by counting occasions, not by comparing the two prices.</li>
+            <li>Budget the jacket with a fitted bottom, or it will not read as a silhouette.</li>
+            <li>Treat oversized as a fit instruction and size accordingly.</li>
+            <li>Use the bodysuit as the flexible piece if you wear separates often.</li>
+            <li>Check which campaign the item belongs to before you buy it out of season.</li>
+            <li>Read the price on the product page, since the campaign pages group pieces rather than price them.</li>
+        </ul>
+        <blockquote><p>The name tells you the shape and the price tells you the construction. Buy the shape you want, then decide how much construction the occasion deserves.</p></blockquote>
+        <h2>The order that makes sense</h2>
+        <p>Start with the silhouette you will wear most. If that is evening, choose between the $140 Diana and the $300 strapless version on the basis of the event, not the discount. If it is daywear, the $250 bodysuit is the anchor and the $215 spat legging or $300 boot pant is the counterweight. Add the $670 jacket last, when you already know what it will be worn over. Buying in that order keeps every purchase attached to something you own, which is the only defence against a range built on strong single pieces.</p>
+        <div class="cta-box">
+            <p><a class="btn-gold" href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=e984h9y9yNki3MvuFewoabirXdP44Br1KNuHGB4rWkLyMaSPwJvi_b517NTPo6shLRp0JM_bNUpPJpHQDtkobpMAA2fueUrLmBWqzkXA_c_c&new=https%3A%2F%2Fnormakamali.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Norma Kamali</a></p>
+        </div>
+        <p>Prices are the figures shown on the product pages at the time you order, and campaign pages group pieces rather than price them; confirm the current price before checkout.</p>
+        <p style="font-size:13px;color:#888;">Normakamali 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=e984h9y9yNki3MvuFewoabirXdP44Br1KNuHGB4rWkLyMaSPwJvi_b517NTPo6shLRp0JM_bNUpPJpHQDtkobpMAA2fueUrLmBWqzkXA_c_c&new=https%3A%2F%2Fnormakamali.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer>
+    <div class="container">
+        <p><a href="../index.html">LuxCurate Reviews</a> &mdash; Independent reviews of premium lifestyle goods. &copy; 2026</p>
+    </div>
+</footer>
+
+</body>
+</html>

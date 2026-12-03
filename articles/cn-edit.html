@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ITESHOP: how to shop a multi-brand store without guessing | LuxCurate Reviews</title>
+    <meta name="description" content="A checklist for a store you have not ordered from: read the sizing chart, the return window and the stock status on the site itself before you commit.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        :root {
+            --black-deep: #110F17; --black-light: #1A1722; --gold: #D4AF37; --gold-light: #E8CB88;
+            --cream: #F8F5F0; --gray: #77727A; --shadow: 0 8px 24px rgba(0,0,0,0.25);
+            --transition: all 0.35s ease; --radius: 10px;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background: var(--black-deep);
+            color: var(--cream);
+            line-height: 1.8;
+            background-image: radial-gradient(rgba(212,175,55,0.04) 1px, transparent 1px);
+            background-size: 30px 30px;
+        }
+        h1, h2, h3, h4 {
+            font-family: 'Playfair Display', serif;
+            font-weight: 500;
+        }
+        .container {
+            max-width: 1260px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 999;
+            background: rgba(17,15,23,0.92);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(212,175,55,0.12);
+        }
+        .nav-wrap {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 76px;
+        }
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 24px;
+            color: var(--gold);
+            text-decoration: none;
+        }
+        .nav-links a {
+            color: var(--cream);
+            text-decoration: none;
+            margin-left: 32px;
+            font-size: 15px;
+            transition: var(--transition);
+        }
+        .nav-links a:hover {
+            color: var(--gold);
+        }
+        .article-wrap {
+            max-width: 840px;
+            margin: 60px auto;
+        }
+        .breadcrumb {
+            color: var(--gray);
+            font-size: 13px;
+            margin-bottom: 16px;
+        }
+        .breadcrumb a {
+            color: var(--gray);
+            text-decoration: none;
+        }
+        .breadcrumb a:hover {
+            color: var(--gold);
+        }
+        .post-meta {
+            color: var(--gold);
+            font-size: 14px;
+            margin-bottom: 20px;
+            display: flex;
+            gap: 16px;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+        .post-meta .date {
+            color: var(--gray);
+        }
+        .post-hero {
+            width: 100%;
+            border-radius: var(--radius);
+            overflow: hidden;
+            margin-bottom: 40px;
+            position: relative;
+            background: linear-gradient(135deg, #2A2435 0%, #1F1B28 50%, #252030 100%);
+            height: 340px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .post-hero-inner {
+            text-align: center;
+            z-index: 1;
+        }
+        .post-hero-inner .brand-tag {
+            font-size: 13px;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: var(--gold);
+            margin-bottom: 12px;
+            font-family: 'Inter', sans-serif;
+            font-weight: 600;
+        }
+        .post-hero-inner h1 {
+            font-size: 36px;
+            color: #fff;
+            line-height: 1.25;
+            max-width: 620px;
+            margin: 0 auto;
+        }
+        .post-hero::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(ellipse at center, transparent 30%, var(--black-deep) 100%);
+        }
+        .post-body h2 {
+            font-size: 28px;
+            margin: 44px 0 18px;
+            color: var(--gold);
+        }
+        .post-body h3 {
+            font-size: 22px;
+            margin: 32px 0 14px;
+            color: #fff;
+        }
+        .post-body p {
+            color: var(--cream);
+            margin-bottom: 18px;
+            font-size: 16px;
+        }
+        .post-body ul, .post-body ol {
+            margin: 0 0 22px 20px;
+            color: var(--cream);
+        }
+        .post-body li {
+            margin-bottom: 10px;
+        }
+        .post-body li strong, .post-body p strong {
+            color: var(--gold);
+        }
+        .post-body a:not(.btn-gold) {
+            color: var(--gold-light);
+        }
+        .callout {
+            background: rgba(212,175,55,0.08);
+            border-left: 3px solid var(--gold);
+            padding: 22px 26px;
+            margin: 32px 0;
+            border-radius: 0 var(--radius) var(--radius) 0;
+        }
+        .callout p {
+            margin-bottom: 0;
+            color: var(--cream);
+        }
+        .callout strong {
+            color: var(--gold);
+        }
+        .verdict {
+            background: var(--black-light);
+            border: 1px solid rgba(212,175,55,0.2);
+            border-radius: var(--radius);
+            padding: 32px;
+            margin: 40px 0;
+            text-align: center;
+        }
+        .verdict h3 {
+            color: var(--gold);
+            margin-bottom: 12px;
+        }
+        .verdict .score {
+            font-size: 48px;
+            font-weight: 600;
+            background: var(--gold-light);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin: 12px 0;
+        }
+        .verdict p {
+            font-size: 15px;
+        }
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+            margin: 28px 0;
+        }
+        .product-card {
+            background: var(--black-light);
+            border: 1px solid rgba(212,175,55,0.12);
+            border-radius: var(--radius);
+            padding: 22px;
+            transition: var(--transition);
+        }
+        .product-card:hover {
+            border-color: var(--gold);
+            transform: translateY(-4px);
+        }
+        .product-card h4 {
+            color: #fff;
+            font-size: 17px;
+            margin-bottom: 8px;
+        }
+        .product-card .price {
+            color: var(--gold);
+            font-size: 18px;
+            font-weight: 600;
+            margin-bottom: 6px;
+        }
+        .product-card .price .was {
+            color: var(--gray);
+            text-decoration: line-through;
+            font-size: 14px;
+            margin-right: 8px;
+            font-weight: 400;
+        }
+        .product-card .off {
+            display: inline-block;
+            font-size: 11px;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            color: var(--black-deep);
+            background: var(--gold);
+            border-radius: 3px;
+            padding: 2px 8px;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+        .product-card p {
+            color: var(--gray);
+            font-size: 14px;
+        }
+        .product-card a {
+            color: var(--gold);
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 600;
+            display: inline-block;
+            margin-top: 10px;
+        }
+        .product-card a:hover {
+            color: var(--gold-light);
+        }
+        .deal-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 15px;
+            margin: 26px 0;
+        }
+        .deal-table th {
+            text-align: left;
+            font-size: 11px;
+            letter-spacing: 1.4px;
+            text-transform: uppercase;
+            color: var(--gold);
+            border-bottom: 1px solid rgba(212,175,55,0.25);
+            padding: 10px 12px;
+            font-weight: 600;
+        }
+        .deal-table td {
+            padding: 12px;
+            border-bottom: 1px solid rgba(212,175,55,0.1);
+            color: var(--cream);
+        }
+        .deal-table td.num {
+            color: var(--gold);
+            font-weight: 600;
+            white-space: nowrap;
+        }
+        .deal-table td .strike {
+            color: var(--gray);
+            text-decoration: line-through;
+            margin-right: 6px;
+            font-weight: 400;
+        }
+        .section-divider {
+            width: 80px;
+            height: 2px;
+            background: var(--gold-light);
+            margin: 48px auto;
+            border-radius: 2px;
+        }
+        .cta-box {
+            background: linear-gradient(135deg, #241E2E, #1A1722);
+            border: 1px solid rgba(212,175,55,0.25);
+            border-radius: var(--radius);
+            padding: 34px;
+            text-align: center;
+            margin: 40px 0;
+        }
+        .cta-box h3 {
+            color: #fff;
+            margin-bottom: 10px;
+            font-size: 24px;
+        }
+        .cta-box p {
+            color: var(--gray);
+            font-size: 15px;
+            margin-bottom: 22px;
+        }
+        .btn-gold {
+            display: inline-block;
+            background: var(--gold);
+            color: var(--black-deep);
+            padding: 14px 34px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 14px;
+            letter-spacing: 0.6px;
+            transition: var(--transition);
+        }
+        .btn-gold:hover {
+            background: var(--gold-light);
+            transform: translateY(-2px);
+            box-shadow: var(--shadow);
+        }
+        footer {
+            border-top: 1px solid rgba(212,175,55,0.12);
+            padding: 48px 0;
+            text-align: center;
+            color: var(--gray);
+            font-size: 14px;
+        }
+        footer a {
+            color: var(--gold);
+            text-decoration: none;
+        }
+        @media(max-width: 768px) {
+            .product-grid { grid-template-columns: 1fr; }
+            .post-hero-inner h1 { font-size: 26px; }
+            .post-hero { height: 300px; padding: 0 22px; }
+            .deal-table { font-size: 13px; }
+            .deal-table th, .deal-table td { padding: 8px 6px; }
+            .verdict, .cta-box { padding: 24px 20px; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">LuxCurate</a>
+        <nav class="nav-links">
+            <a href="../index.html#featured">Reviews</a>
+            <a href="../index.html#categories">Categories</a>
+            <a href="../index.html#subscribe">Subscribe</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="breadcrumb"><a href="../index.html">Home</a> &mdash; <a href="../index.html#featured">Fashion</a> &mdash; Cn</div>
+
+    <div class="post-hero">
+        <div class="post-hero-inner">
+            <div class="brand-tag">Cn</div>
+            <h1>ITESHOP: how to shop a multi-brand store without guessing</h1>
+        </div>
+    </div>
+
+    <div class="post-meta">
+        <span class="rating">&#9733;&#9733;&#9733;&#9733;&#9734;</span>
+        <span class="cat">Fashion</span>
+        <span class="date">August 25, 2026 &middot; 7 min read</span>
+    </div>
+
+    <div class="post-body">
+        <p>Buying from a multi-brand store you have not used before is mostly an information problem, not a taste problem. The item is usually the easy part; what catches people out is the four or five pages nobody reads — the size chart, the return window, the shipping table, the stock note, the release date. Every one of those is on the site, in the store's own words, and reading them in the right order is the difference between a normal order and a month of email.</p>
+        <h2>Read the pages the store controls first</h2>
+        <p>A marketplace listing, a social post and a search snippet are all second-hand accounts of the same product. The product page and the policy pages are the only places where the store states its own terms, and they are the only places worth quoting to yourself before checkout. If a detail matters — the return window, whether a size runs small, whether an item ships now or later — find it there or treat it as unknown.</p>
+        <p>This is not caution for its own sake. Multi-brand stores differ enormously from one another on exactly the points that decide whether an order is reversible, and the differences are rarely advertised on the home page. Two stores selling the same item can have completely different answers on returns, dispatch time and whether an out-of-stock size can be ordered at all.</p>
+        <h2>The five things to settle before your first order</h2>
+        <table class="deal-table">
+            <thead><tr><th>Question</th><th>Where the answer lives</th><th>Why it decides the order</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>What size do I need in this specific item?</td><td>The size chart on the product page, plus any fit note in the description</td><td>A brand's own chart and a store's conversion table can disagree by a full size</td></tr>
+            <tr>
+            <td>Can I send it back, and for how long?</td><td>The returns policy page</td><td>A short window changes what you are willing to try</td></tr>
+            <tr>
+            <td>Is this in stock, or a pre-order?</td><td>The stock line on the item page, not the collection grid</td><td>Collection pages often show sold-out items as available</td></tr>
+            <tr>
+            <td>What does shipping actually cost and take?</td><td>The shipping table, including any threshold</td><td>A threshold decides whether a second item saves money or adds it</td></tr>
+            <tr>
+            <td>Who handles a faulty item?</td><td>The returns or support page</td><td>This is the one case where a marketplace listing is useless</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=db39q1SVGzGKIH6d_bysVQfafKz34_aHvA9DyJ4V3x6cVvww55GfL9tMFGdB0_a6lu_bGd_buF9ujJXI3MdzsqQj2gKNTtwMyiixMKpyxrg_c_c&new=https%3A%2F%2Fcn.iteshop.com" target="_blank" rel="sponsored nofollow noopener">Shop Cn</a>.</p>
+        <p>One more check belongs on the item page: whether the description is specific enough to be useful. A listing that names the material, the measurements and the care instructions was written by someone who handled the product. A listing that repeats the colour name four times is a template. That difference predicts how well the store will answer a question after the sale, and on a first order it is worth more than a small discount.</p>
+        <h2>Sizing: the chart beats the label every time</h2>
+        <p>The single most common cause of a return is buying the size you wear in one brand and assuming it carries across a store that stocks dozens. Measure once, write the numbers down, and compare them against the specific chart on the specific product page. Where a description adds a fit note — runs small, relaxed through the shoulder, narrow at the waist — believe the note over the number, because the note is written by someone who handled the item.</p>
+        <p>If the chart is missing or ambiguous, do not guess upward or downward to be safe. Either ask before ordering or skip the item. A store that does not publish measurements is telling you something about the level of detail you will get after the sale as well.</p>
+        <p>Treat every price as an estimate, too. A multi-brand store carries stock it does not hold indefinitely, and a figure on a collection page can belong to a variant that has already gone. The only numbers that matter are the ones on the confirmation screen: item, size, shipping and total.</p>
+        <h2>Stock status and release timing</h2>
+        <p>On a multi-brand site, the collection page and the product page are often not in sync. The collection grid is built for browsing and may keep showing an item after its sizes have gone, sometimes because a single size remains. The product page is where availability is actually stated. Before you plan a purchase around a date, open the item itself and look for a stock line, a dispatch estimate, or a note about a later release.</p>
+        <p>The same applies to anything described as a new arrival. Newness is a sorting order, not a promise of dispatch speed. If an order has to arrive by a particular date, the date to trust is the one printed on the shipping and dispatch information, and the only safe plan is to leave a margin between the two.</p>
+        <h2>A first-order routine</h2>
+        <ul>
+            <li>Open the returns policy before the product page, and note the deadline in days from delivery rather than from order.</li>
+            <li>Measure yourself once against the chart on the exact item, and record the number you chose.</li>
+            <li>Check the stock line on the product page rather than the collection grid.</li>
+            <li>Confirm whether the shipping threshold counts before or after a discount.</li>
+            <li>Order one item, not three, on a first order from a store you have not used.</li>
+            <li>Keep the packing slip and the confirmation email until the return window closes.</li>
+        </ul>
+        <h2>What to skip</h2>
+        <p>Skip the second colour of the same item before the first has arrived. Skip buying two sizes to try unless you have read the return terms and are willing to pay for the return. Skip any item whose measurements you cannot find. Skip ordering to hit a shipping threshold — the threshold is a pricing device, and the extra item is usually worth less than the shipping you avoided. And skip judging availability from a search result, which can be days out of date.</p>
+        <blockquote><p>The store's own product page is the only description that the store is accountable for.</p></blockquote>
+        <h2>Order of decision</h2>
+        <p>Read the returns and shipping pages, then the product page, then the size chart, then the stock line. Decide the item last, once those four are settled, and place a single-item order the first time. Terms, stock and prices on a multi-brand site change constantly, so check the item page and the policy pages again on the day you buy rather than trusting a screenshot.</p>
+        <div class="cta-box">
+            <p><a class="btn-gold" href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=db39q1SVGzGKIH6d_bysVQfafKz34_aHvA9DyJ4V3x6cVvww55GfL9tMFGdB0_a6lu_bGd_buF9ujJXI3MdzsqQj2gKNTtwMyiixMKpyxrg_c_c&new=https%3A%2F%2Fcn.iteshop.com" target="_blank" rel="sponsored nofollow noopener">Shop ITESHOP</a></p>
+        </div>
+        <p>This guide is method rather than catalogue: it makes no claim about specific products, prices or current terms, because those belong to the store's own pages and change. Confirm every detail there before checkout.</p>
+        <p style="font-size:13px;color:#888;">Cn 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=db39q1SVGzGKIH6d_bysVQfafKz34_aHvA9DyJ4V3x6cVvww55GfL9tMFGdB0_a6lu_bGd_buF9ujJXI3MdzsqQj2gKNTtwMyiixMKpyxrg_c_c&new=https%3A%2F%2Fcn.iteshop.com" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer>
+    <div class="container">
+        <p><a href="../index.html">LuxCurate Reviews</a> &mdash; Independent reviews of premium lifestyle goods. &copy; 2026</p>
+    </div>
+</footer>
+
+</body>
+</html>

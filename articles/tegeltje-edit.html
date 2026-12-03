@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tegeltje.nl : choisir son carreau personnalisé | LuxCurate Reviews</title>
+    <meta name="description" content="Carreaux en céramique à partir de 8,95 €, formats du 10 × 10 au 20 × 20, texte ou photo : comment préparer sa commande sur Tegeltje.nl sans se tromper.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        :root {
+            --black-deep: #110F17; --black-light: #1A1722; --gold: #D4AF37; --gold-light: #E8CB88;
+            --cream: #F8F5F0; --gray: #77727A; --shadow: 0 8px 24px rgba(0,0,0,0.25);
+            --transition: all 0.35s ease; --radius: 10px;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background: var(--black-deep);
+            color: var(--cream);
+            line-height: 1.8;
+            background-image: radial-gradient(rgba(212,175,55,0.04) 1px, transparent 1px);
+            background-size: 30px 30px;
+        }
+        h1, h2, h3, h4 {
+            font-family: 'Playfair Display', serif;
+            font-weight: 500;
+        }
+        .container {
+            max-width: 1260px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 999;
+            background: rgba(17,15,23,0.92);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(212,175,55,0.12);
+        }
+        .nav-wrap {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 76px;
+        }
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 24px;
+            color: var(--gold);
+            text-decoration: none;
+        }
+        .nav-links a {
+            color: var(--cream);
+            text-decoration: none;
+            margin-left: 32px;
+            font-size: 15px;
+            transition: var(--transition);
+        }
+        .nav-links a:hover {
+            color: var(--gold);
+        }
+        .article-wrap {
+            max-width: 840px;
+            margin: 60px auto;
+        }
+        .breadcrumb {
+            color: var(--gray);
+            font-size: 13px;
+            margin-bottom: 16px;
+        }
+        .breadcrumb a {
+            color: var(--gray);
+            text-decoration: none;
+        }
+        .breadcrumb a:hover {
+            color: var(--gold);
+        }
+        .post-meta {
+            color: var(--gold);
+            font-size: 14px;
+            margin-bottom: 20px;
+            display: flex;
+            gap: 16px;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+        .post-meta .date {
+            color: var(--gray);
+        }
+        .post-hero {
+            width: 100%;
+            border-radius: var(--radius);
+            overflow: hidden;
+            margin-bottom: 40px;
+            position: relative;
+            background: linear-gradient(135deg, #2A2435 0%, #1F1B28 50%, #252030 100%);
+            height: 340px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .post-hero-inner {
+            text-align: center;
+            z-index: 1;
+        }
+        .post-hero-inner .brand-tag {
+            font-size: 13px;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: var(--gold);
+            margin-bottom: 12px;
+            font-family: 'Inter', sans-serif;
+            font-weight: 600;
+        }
+        .post-hero-inner h1 {
+            font-size: 36px;
+            color: #fff;
+            line-height: 1.25;
+            max-width: 620px;
+            margin: 0 auto;
+        }
+        .post-hero::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(ellipse at center, transparent 30%, var(--black-deep) 100%);
+        }
+        .post-body h2 {
+            font-size: 28px;
+            margin: 44px 0 18px;
+            color: var(--gold);
+        }
+        .post-body h3 {
+            font-size: 22px;
+            margin: 32px 0 14px;
+            color: #fff;
+        }
+        .post-body p {
+            color: var(--cream);
+            margin-bottom: 18px;
+            font-size: 16px;
+        }
+        .post-body ul, .post-body ol {
+            margin: 0 0 22px 20px;
+            color: var(--cream);
+        }
+        .post-body li {
+            margin-bottom: 10px;
+        }
+        .post-body li strong, .post-body p strong {
+            color: var(--gold);
+        }
+        .post-body a:not(.btn-gold) {
+            color: var(--gold-light);
+        }
+        .callout {
+            background: rgba(212,175,55,0.08);
+            border-left: 3px solid var(--gold);
+            padding: 22px 26px;
+            margin: 32px 0;
+            border-radius: 0 var(--radius) var(--radius) 0;
+        }
+        .callout p {
+            margin-bottom: 0;
+            color: var(--cream);
+        }
+        .callout strong {
+            color: var(--gold);
+        }
+        .verdict {
+            background: var(--black-light);
+            border: 1px solid rgba(212,175,55,0.2);
+            border-radius: var(--radius);
+            padding: 32px;
+            margin: 40px 0;
+            text-align: center;
+        }
+        .verdict h3 {
+            color: var(--gold);
+            margin-bottom: 12px;
+        }
+        .verdict .score {
+            font-size: 48px;
+            font-weight: 600;
+            background: var(--gold-light);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin: 12px 0;
+        }
+        .verdict p {
+            font-size: 15px;
+        }
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+            margin: 28px 0;
+        }
+        .product-card {
+            background: var(--black-light);
+            border: 1px solid rgba(212,175,55,0.12);
+            border-radius: var(--radius);
+            padding: 22px;
+            transition: var(--transition);
+        }
+        .product-card:hover {
+            border-color: var(--gold);
+            transform: translateY(-4px);
+        }
+        .product-card h4 {
+            color: #fff;
+            font-size: 17px;
+            margin-bottom: 8px;
+        }
+        .product-card .price {
+            color: var(--gold);
+            font-size: 18px;
+            font-weight: 600;
+            margin-bottom: 6px;
+        }
+        .product-card .price .was {
+            color: var(--gray);
+            text-decoration: line-through;
+            font-size: 14px;
+            margin-right: 8px;
+            font-weight: 400;
+        }
+        .product-card .off {
+            display: inline-block;
+            font-size: 11px;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            color: var(--black-deep);
+            background: var(--gold);
+            border-radius: 3px;
+            padding: 2px 8px;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+        .product-card p {
+            color: var(--gray);
+            font-size: 14px;
+        }
+        .product-card a {
+            color: var(--gold);
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 600;
+            display: inline-block;
+            margin-top: 10px;
+        }
+        .product-card a:hover {
+            color: var(--gold-light);
+        }
+        .deal-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 15px;
+            margin: 26px 0;
+        }
+        .deal-table th {
+            text-align: left;
+            font-size: 11px;
+            letter-spacing: 1.4px;
+            text-transform: uppercase;
+            color: var(--gold);
+            border-bottom: 1px solid rgba(212,175,55,0.25);
+            padding: 10px 12px;
+            font-weight: 600;
+        }
+        .deal-table td {
+            padding: 12px;
+            border-bottom: 1px solid rgba(212,175,55,0.1);
+            color: var(--cream);
+        }
+        .deal-table td.num {
+            color: var(--gold);
+            font-weight: 600;
+            white-space: nowrap;
+        }
+        .deal-table td .strike {
+            color: var(--gray);
+            text-decoration: line-through;
+            margin-right: 6px;
+            font-weight: 400;
+        }
+        .section-divider {
+            width: 80px;
+            height: 2px;
+            background: var(--gold-light);
+            margin: 48px auto;
+            border-radius: 2px;
+        }
+        .cta-box {
+            background: linear-gradient(135deg, #241E2E, #1A1722);
+            border: 1px solid rgba(212,175,55,0.25);
+            border-radius: var(--radius);
+            padding: 34px;
+            text-align: center;
+            margin: 40px 0;
+        }
+        .cta-box h3 {
+            color: #fff;
+            margin-bottom: 10px;
+            font-size: 24px;
+        }
+        .cta-box p {
+            color: var(--gray);
+            font-size: 15px;
+            margin-bottom: 22px;
+        }
+        .btn-gold {
+            display: inline-block;
+            background: var(--gold);
+            color: var(--black-deep);
+            padding: 14px 34px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 14px;
+            letter-spacing: 0.6px;
+            transition: var(--transition);
+        }
+        .btn-gold:hover {
+            background: var(--gold-light);
+            transform: translateY(-2px);
+            box-shadow: var(--shadow);
+        }
+        footer {
+            border-top: 1px solid rgba(212,175,55,0.12);
+            padding: 48px 0;
+            text-align: center;
+            color: var(--gray);
+            font-size: 14px;
+        }
+        footer a {
+            color: var(--gold);
+            text-decoration: none;
+        }
+        @media(max-width: 768px) {
+            .product-grid { grid-template-columns: 1fr; }
+            .post-hero-inner h1 { font-size: 26px; }
+            .post-hero { height: 300px; padding: 0 22px; }
+            .deal-table { font-size: 13px; }
+            .deal-table th, .deal-table td { padding: 8px 6px; }
+            .verdict, .cta-box { padding: 24px 20px; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">LuxCurate</a>
+        <nav class="nav-links">
+            <a href="../index.html#featured">Reviews</a>
+            <a href="../index.html#categories">Categories</a>
+            <a href="../index.html#subscribe">Subscribe</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="breadcrumb"><a href="../index.html">Home</a> &mdash; <a href="../index.html#featured">Lifestyle</a> &mdash; Tegeltje</div>
+
+    <div class="post-hero">
+        <div class="post-hero-inner">
+            <div class="brand-tag">Tegeltje</div>
+            <h1>Tegeltje.nl : choisir son carreau personnalisé</h1>
+        </div>
+    </div>
+
+    <div class="post-meta">
+        <span class="rating">&#9733;&#9733;&#9733;&#9733;&#9734;</span>
+        <span class="cat">Lifestyle</span>
+        <span class="date">January 1, 2026 &middot; 7 min read</span>
+    </div>
+
+    <div class="post-body">
+        <p>Un carreau de 15 × 15 à 8,95 €, un 10 × 10 à 11,95 €, un XL de 20 × 20 à 13,95 € : sur Tegeltje.nl, l'écart de prix entre les formats est modeste, alors que l'écart d'usage ne l'est pas. Un carreau posé sur un bureau, un carreau offert pour une naissance et un carreau accroché au mur ne demandent ni la même taille, ni le même dessin, ni le même cadrage de photo. La première décision n'est donc pas le motif, mais le format - et c'est celle que la page laisse le plus facilement de côté.</p>
+        <h2>Le format décide du reste</h2>
+        <table class="deal-table">
+            <thead><tr><th>Type de carreau</th><th>Dimensions</th><th>À partir de</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Standard mat ou HD brillant</td><td>15 × 15 cm</td><td>8,95 €</td></tr>
+            <tr>
+            <td>Petit format HD brillant</td><td>10 × 10 cm</td><td>11,95 €</td></tr>
+            <tr>
+            <td>XL</td><td>20 × 20 cm</td><td>13,95 €</td></tr>
+            <tr>
+            <td>Avec cadre ou listel</td><td>selon le format choisi</td><td>23,95 €</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=11f8JIPm6jiSBeIAuBK1wsyw0eF21MqjRrYV0VYQsmw5eEP0udRAiQlov_bWZnPoBKVPqQoGOfff_bljpskfcpXJOg_bN9cELNcYGPpWg_c_c&new=https%3A%2F%2Ftegeltje.nl%2F" target="_blank" rel="sponsored nofollow noopener">Shop Tegeltje</a>.</p>
+        <h2>Texte ou photo : deux méthodes, deux préparations</h2>
+        <p>La page sépare clairement les deux voies. Pour un carreau avec texte, on choisit soi-même la couleur de fond, les couleurs et la police, ce qui permet d'écrire aussi bien un proverbe qu'un message privé. Pour un carreau avec photo, l'image est imprimée en couleur sur la céramique, et l'on ajoute ensuite des formes, des couleurs ou du texte pour la mettre en scène. La préparation n'est pas la même : côté texte, il faut arriver avec la phrase définitive, parce qu'une virgule déplacée se voit sur la céramique ; côté photo, il faut une image assez grande et un cadrage déjà réfléchi, parce que le format carré coupe les bords.</p>
+        <h2>Delfts Blauw et l'éditeur en ligne</h2>
+        <p>La collection Delfts Blauw occupe une place à part : elle reprend le bleu et le blanc des carreaux traditionnels néerlandais, ce qui donne aux proverbes une allure d'objet ancien. Les autres familles sont les carreaux avec texte, les carreaux avec photo, les carreaux de proverbes et les carreaux internationaux. Le passage à la commande se fait en quatre étapes : choisir le carreau, téléverser le texte ou la photo, composer le motif dans l'éditeur en ligne, puis valider la commande. L'éditeur est donc le vrai lieu de la décision - c'est là qu'on voit si le format tient la promesse qu'on lui prête.</p>
+        <h2>Les occasions qui reviennent</h2>
+        <p>Les mêmes situations reviennent sur la page : anniversaire, mariage, naissance, baby shower, jubilé, départ à la retraite, et les voeux de nouvel an. Ce ne sont pas des catégories de produits mais des usages, et c'est précisément ce qui rend le format facile à choisir. Un carreau de 10 × 10 tient dans la main et se pose sur un bureau ; un 15 × 15 est la taille classique d'un carreau de cuisine ; un XL de 20 × 20 se voit de loin et convient à un mur ou à une entrée. Pour un cadeau de naissance, la taille petite évite l'effet d'affiche ; pour un jubilé, le format standard laisse de la place au texte.</p>
+        <h2>Le carreau comme cadeau à plusieurs</h2>
+        <p>Beaucoup de commandes ne sont pas des cadeaux individuels mais des cadeaux collectifs : une équipe qui offre un carreau à un collègue qui part, une famille qui en offre un aux jeunes mariés. La page ne prévoit pas de commande groupée, mais la logique des formats s'y prête bien. Trois carreaux de 10 × 10 coûtent un peu plus de 35 € et forment une petite série, tandis qu'un seul 15 × 15 à 8,95 € reste le choix le plus sûr quand on ne connaît pas les goûts du destinataire. Pour un proverbe commun à plusieurs personnes, mieux vaut un format standard et une phrase courte qu'un XL avec un texte long : à l'impression, les lettres fines se lisent mal sur la céramique.</p>
+        <h2>Ce qu'il faut vérifier avant de valider</h2>
+        <ul>
+            <li>Le format et les dimensions, en centimètres, avant de composer le motif.</li>
+            <li>Le texte définitif, orthographe comprise, car il n'y a pas de seconde chance après impression.</li>
+            <li>La qualité et le cadrage de la photo, puisque l'impression couleur ne pardonne pas le flou.</li>
+            <li>La présence ou non d'un cadre, qui change à la fois le prix et la façon de poser le carreau.</li>
+            <li>Le délai souhaité, si le carreau doit arriver avant une date précise.</li>
+        </ul>
+        <h2>Prix : ce que « à partir de » signifie</h2>
+        <p>Les prix affichés sont des prix de départ. Le 8,95 € correspond au carreau standard ; le 10 × 10 monte à 11,95 €, le XL à 13,95 €, et la version avec cadre à 23,95 €. Autrement dit, le format et l'encadrement sont les deux seules variables de prix visibles sur la page, et ils suffisent à doubler la facture d'un carreau à l'autre. Il n'y a donc pas de raison de choisir un petit format pour économiser quelques euros : l'écart entre un 10 × 10 et un 15 × 15 est de trois euros, alors que l'écart d'usage peut être beaucoup plus grand. La version encadrée, elle, se justifie surtout pour un carreau destiné à être posé sur un meuble plutôt qu'accroché : le cadre tient l'objet debout et remplace un support.</p>
+        <blockquote><p>Sur un carreau personnalisé, ce n'est pas le motif qui coûte cher, c'est le fait de devoir recommencer.</p></blockquote>
+        <h2>En résumé</h2>
+        <p>Pour un proverbe ou un message, prenez le format standard de 15 × 15 et écrivez la phrase définitive avant d'ouvrir l'éditeur. Pour une photo, choisissez le format en fonction du cadrage disponible plutôt que de l'inverse, et vérifiez la netteté avant le téléversement. Pour un cadeau de naissance ou de bureau, le 10 × 10 suffit et coûte 11,95 € ; pour un mur, le XL à 13,95 € se voit mieux. Et si le carreau doit être posé ou suspendu, comptez le cadre dès le départ : 23,95 € pour la version encadrée, au lieu d'un achat séparé plus tard.</p>
+        <div class="cta-box">
+            <p><a class="btn-gold" href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=11f8JIPm6jiSBeIAuBK1wsyw0eF21MqjRrYV0VYQsmw5eEP0udRAiQlov_bWZnPoBKVPqQoGOfff_bljpskfcpXJOg_bN9cELNcYGPpWg_c_c&new=https%3A%2F%2Ftegeltje.nl%2F" target="_blank" rel="sponsored nofollow noopener">Découvrir Tegeltje</a></p>
+        </div>
+        <p>Les formats, les tarifs de départ et les étapes de commande sont ceux affichés sur le site ; l'assortiment et les prix évoluent, ce sont donc les montants visibles au moment de la commande qui s'appliquent.</p>
+        <p style="font-size:13px;color:#888;">Tegeltje 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=11f8JIPm6jiSBeIAuBK1wsyw0eF21MqjRrYV0VYQsmw5eEP0udRAiQlov_bWZnPoBKVPqQoGOfff_bljpskfcpXJOg_bN9cELNcYGPpWg_c_c&new=https%3A%2F%2Ftegeltje.nl%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer>
+    <div class="container">
+        <p><a href="../index.html">LuxCurate Reviews</a> &mdash; Independent reviews of premium lifestyle goods. &copy; 2026</p>
+    </div>
+</footer>
+
+</body>
+</html>
