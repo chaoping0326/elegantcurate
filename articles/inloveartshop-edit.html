@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Building a Die Library: What to Buy First at In Love Art Shop | LuxCurate Reviews</title>
+    <meta name="description" content="Words and borders before themed sets: how to build a cutting die collection that gets used, what each price band buys, and how the $29 and $40 lines work.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        :root {
+            --black-deep: #110F17; --black-light: #1A1722; --gold: #D4AF37; --gold-light: #E8CB88;
+            --cream: #F8F5F0; --gray: #77727A; --shadow: 0 8px 24px rgba(0,0,0,0.25);
+            --transition: all 0.35s ease; --radius: 10px;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background: var(--black-deep);
+            color: var(--cream);
+            line-height: 1.8;
+            background-image: radial-gradient(rgba(212,175,55,0.04) 1px, transparent 1px);
+            background-size: 30px 30px;
+        }
+        h1, h2, h3, h4 {
+            font-family: 'Playfair Display', serif;
+            font-weight: 500;
+        }
+        .container {
+            max-width: 1260px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 999;
+            background: rgba(17,15,23,0.92);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(212,175,55,0.12);
+        }
+        .nav-wrap {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 76px;
+        }
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 24px;
+            color: var(--gold);
+            text-decoration: none;
+        }
+        .nav-links a {
+            color: var(--cream);
+            text-decoration: none;
+            margin-left: 32px;
+            font-size: 15px;
+            transition: var(--transition);
+        }
+        .nav-links a:hover {
+            color: var(--gold);
+        }
+        .article-wrap {
+            max-width: 840px;
+            margin: 60px auto;
+        }
+        .breadcrumb {
+            color: var(--gray);
+            font-size: 13px;
+            margin-bottom: 16px;
+        }
+        .breadcrumb a {
+            color: var(--gray);
+            text-decoration: none;
+        }
+        .breadcrumb a:hover {
+            color: var(--gold);
+        }
+        .post-meta {
+            color: var(--gold);
+            font-size: 14px;
+            margin-bottom: 20px;
+            display: flex;
+            gap: 16px;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+        .post-meta .date {
+            color: var(--gray);
+        }
+        .post-hero {
+            width: 100%;
+            border-radius: var(--radius);
+            overflow: hidden;
+            margin-bottom: 40px;
+            position: relative;
+            background: linear-gradient(135deg, #2A2435 0%, #1F1B28 50%, #252030 100%);
+            height: 340px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .post-hero-inner {
+            text-align: center;
+            z-index: 1;
+        }
+        .post-hero-inner .brand-tag {
+            font-size: 13px;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: var(--gold);
+            margin-bottom: 12px;
+            font-family: 'Inter', sans-serif;
+            font-weight: 600;
+        }
+        .post-hero-inner h1 {
+            font-size: 36px;
+            color: #fff;
+            line-height: 1.25;
+            max-width: 620px;
+            margin: 0 auto;
+        }
+        .post-hero::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(ellipse at center, transparent 30%, var(--black-deep) 100%);
+        }
+        .post-body h2 {
+            font-size: 28px;
+            margin: 44px 0 18px;
+            color: var(--gold);
+        }
+        .post-body h3 {
+            font-size: 22px;
+            margin: 32px 0 14px;
+            color: #fff;
+        }
+        .post-body p {
+            color: var(--cream);
+            margin-bottom: 18px;
+            font-size: 16px;
+        }
+        .post-body ul, .post-body ol {
+            margin: 0 0 22px 20px;
+            color: var(--cream);
+        }
+        .post-body li {
+            margin-bottom: 10px;
+        }
+        .post-body li strong, .post-body p strong {
+            color: var(--gold);
+        }
+        .post-body a:not(.btn-gold) {
+            color: var(--gold-light);
+        }
+        .callout {
+            background: rgba(212,175,55,0.08);
+            border-left: 3px solid var(--gold);
+            padding: 22px 26px;
+            margin: 32px 0;
+            border-radius: 0 var(--radius) var(--radius) 0;
+        }
+        .callout p {
+            margin-bottom: 0;
+            color: var(--cream);
+        }
+        .callout strong {
+            color: var(--gold);
+        }
+        .verdict {
+            background: var(--black-light);
+            border: 1px solid rgba(212,175,55,0.2);
+            border-radius: var(--radius);
+            padding: 32px;
+            margin: 40px 0;
+            text-align: center;
+        }
+        .verdict h3 {
+            color: var(--gold);
+            margin-bottom: 12px;
+        }
+        .verdict .score {
+            font-size: 48px;
+            font-weight: 600;
+            background: var(--gold-light);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin: 12px 0;
+        }
+        .verdict p {
+            font-size: 15px;
+        }
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+            margin: 28px 0;
+        }
+        .product-card {
+            background: var(--black-light);
+            border: 1px solid rgba(212,175,55,0.12);
+            border-radius: var(--radius);
+            padding: 22px;
+            transition: var(--transition);
+        }
+        .product-card:hover {
+            border-color: var(--gold);
+            transform: translateY(-4px);
+        }
+        .product-card h4 {
+            color: #fff;
+            font-size: 17px;
+            margin-bottom: 8px;
+        }
+        .product-card .price {
+            color: var(--gold);
+            font-size: 18px;
+            font-weight: 600;
+            margin-bottom: 6px;
+        }
+        .product-card .price .was {
+            color: var(--gray);
+            text-decoration: line-through;
+            font-size: 14px;
+            margin-right: 8px;
+            font-weight: 400;
+        }
+        .product-card .off {
+            display: inline-block;
+            font-size: 11px;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            color: var(--black-deep);
+            background: var(--gold);
+            border-radius: 3px;
+            padding: 2px 8px;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+        .product-card p {
+            color: var(--gray);
+            font-size: 14px;
+        }
+        .product-card a {
+            color: var(--gold);
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 600;
+            display: inline-block;
+            margin-top: 10px;
+        }
+        .product-card a:hover {
+            color: var(--gold-light);
+        }
+        .deal-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 15px;
+            margin: 26px 0;
+        }
+        .deal-table th {
+            text-align: left;
+            font-size: 11px;
+            letter-spacing: 1.4px;
+            text-transform: uppercase;
+            color: var(--gold);
+            border-bottom: 1px solid rgba(212,175,55,0.25);
+            padding: 10px 12px;
+            font-weight: 600;
+        }
+        .deal-table td {
+            padding: 12px;
+            border-bottom: 1px solid rgba(212,175,55,0.1);
+            color: var(--cream);
+        }
+        .deal-table td.num {
+            color: var(--gold);
+            font-weight: 600;
+            white-space: nowrap;
+        }
+        .deal-table td .strike {
+            color: var(--gray);
+            text-decoration: line-through;
+            margin-right: 6px;
+            font-weight: 400;
+        }
+        .section-divider {
+            width: 80px;
+            height: 2px;
+            background: var(--gold-light);
+            margin: 48px auto;
+            border-radius: 2px;
+        }
+        .cta-box {
+            background: linear-gradient(135deg, #241E2E, #1A1722);
+            border: 1px solid rgba(212,175,55,0.25);
+            border-radius: var(--radius);
+            padding: 34px;
+            text-align: center;
+            margin: 40px 0;
+        }
+        .cta-box h3 {
+            color: #fff;
+            margin-bottom: 10px;
+            font-size: 24px;
+        }
+        .cta-box p {
+            color: var(--gray);
+            font-size: 15px;
+            margin-bottom: 22px;
+        }
+        .btn-gold {
+            display: inline-block;
+            background: var(--gold);
+            color: var(--black-deep);
+            padding: 14px 34px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 14px;
+            letter-spacing: 0.6px;
+            transition: var(--transition);
+        }
+        .btn-gold:hover {
+            background: var(--gold-light);
+            transform: translateY(-2px);
+            box-shadow: var(--shadow);
+        }
+        footer {
+            border-top: 1px solid rgba(212,175,55,0.12);
+            padding: 48px 0;
+            text-align: center;
+            color: var(--gray);
+            font-size: 14px;
+        }
+        footer a {
+            color: var(--gold);
+            text-decoration: none;
+        }
+        @media(max-width: 768px) {
+            .product-grid { grid-template-columns: 1fr; }
+            .post-hero-inner h1 { font-size: 26px; }
+            .post-hero { height: 300px; padding: 0 22px; }
+            .deal-table { font-size: 13px; }
+            .deal-table th, .deal-table td { padding: 8px 6px; }
+            .verdict, .cta-box { padding: 24px 20px; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">LuxCurate</a>
+        <nav class="nav-links">
+            <a href="../index.html#featured">Reviews</a>
+            <a href="../index.html#categories">Categories</a>
+            <a href="../index.html#subscribe">Subscribe</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="breadcrumb"><a href="../index.html">Home</a> &mdash; <a href="../index.html#featured">Crafts</a> &mdash; Inloveartshop</div>
+
+    <div class="post-hero">
+        <div class="post-hero-inner">
+            <div class="brand-tag">Inloveartshop</div>
+            <h1>Building a Die Library: What to Buy First at In Love Art Shop</h1>
+        </div>
+    </div>
+
+    <div class="post-meta">
+        <span class="rating">&#9733;&#9733;&#9733;&#9733;&#9734;</span>
+        <span class="cat">Crafts</span>
+        <span class="date">October 23, 2026 &middot; 7 min read</span>
+    </div>
+
+    <div class="post-body">
+        <p>The die that ruins a craft budget is never the expensive one. It is the two-dollar novelty shape bought on impulse, used once, and then stored in a box where it hides for three years. In Love Art Shop sells metal cutting dies at prices from $3.99 to $12.99, which makes that mistake very easy to repeat. A die library only becomes useful when it is built in a deliberate order, and that order starts with the components you reach for on every single project.</p>
+        <h2>Start with words and borders, not themes</h2>
+        <p>Word dies are the most reused item in any die collection, because a birthday card, a thank-you note and a scrapbook page all need text. The Happy Easter Word die at $9.99 is a good example of the category: one purchase that works on cards, tags and gift boxes. Borders come next, because a border die finishes an edge and makes a plain panel look intentional. Buy the words and borders before you buy the theme, and everything you make afterwards has a place to put the message.</p>
+        <h2>Backgrounds do more work than characters</h2>
+        <p>Background dies are the quiet workhorses. The Happy Easter Rabbit Background Board at $7.99, or the Brick Heart at $8.99, produces a full panel from one pass, which means one die replaces a stack of patterned paper. That is why a background is usually better value than a character: a small character die adds one accent, while a background die changes the entire card. If you only buy three dies this month, make one of them a background.</p>
+        <h2>What each price band actually buys</h2>
+        <table class="deal-table">
+            <thead><tr><th>Price band</th><th>Example from the shop</th><th>What you get</th><th>Buy first?</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>$3.99</td><td>Snowman with Hat</td><td>a single small motif, seasonal</td><td>as an add-on, not a plan</td></tr>
+            <tr>
+            <td>$5.99</td><td>Circle Body Cats, Glass Bottle Metal</td><td>one small shape or a simple outline</td><td>yes, as accents</td></tr>
+            <tr>
+            <td>$7.99</td><td>HOP Bunny, Happy Easter Rabbit Background</td><td>a small set or a full background panel</td><td>yes, backgrounds especially</td></tr>
+            <tr>
+            <td>$8.99</td><td>Butterfly Note, Brick Heart, Girl Sending Letter</td><td>a mid-size motif with detail</td><td>yes, if it repeats across projects</td></tr>
+            <tr>
+            <td>$9.99</td><td>Happy Easter Word</td><td>a full word or phrase</td><td>yes, words are the best value here</td></tr>
+            <tr>
+            <td>$10.99 to $12.99</td><td>Long Leg Cock, Can Cats</td><td>large or multi-part designs</td><td>only once you know the style you use</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=0348tsugda6JqgDuTS29l2wWqktAQdS_a5CBzbM54KLrtd_bnjXWz77b9fmUztM_bb2kyNWWoxCtgsXhMoGRFSVWd7Gtgs0Namd3_b57hw_c_c&new=https%3A%2F%2Finloveartshop.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Inloveartshop</a>.</p>
+        <p>Read the table down the middle rather than at the prices. The $7.99 background and the $9.99 word die will each be used dozens of times. A $12.99 novelty design will be used twice, which makes it the most expensive item in the list on a cost-per-use basis.</p>
+        <h2>The shipping thresholds change the maths</h2>
+        <p>The shop advertises free shipping over $29, with a note that US orders moved to a $40 free-shipping threshold and that postage rises to $9.99. Those two numbers decide how you should order. Below the threshold you are paying $9.99 in postage, which is more than most single dies cost, so a one-die order is almost always bad value. Three $9.99 dies clear $29 and turn the postage into another die. If you are in the US, plan around $40 rather than $29, because that is the line that actually applies to you.</p>
+        <h2>A starter set that stays useful</h2>
+        <ul>
+            <li>One word or phrase die, such as the Happy Easter Word at $9.99, for cards and tags.</li>
+            <li>One background die, such as the Happy Easter Rabbit Background at $7.99, to make panels in one pass.</li>
+            <li>One or two small accent dies in the $5.99 range, like the Glass Bottle or Circle Body Cats.</li>
+            <li>One border or frame die so edges never look unfinished.</li>
+            <li>Only one themed set, and only if you make that kind of project more than twice a year.</li>
+        </ul>
+        <p>That list lands near $30 and clears the $29 line, which is not a coincidence: the threshold is roughly the price of a coherent starter collection. Buying to the threshold with items you chose deliberately is very different from topping up with a novelty die you did not want.</p>
+        <h2>What not to buy</h2>
+        <p>Do not buy a themed set in January for a project you make in April; the shop restocks themes regularly and your taste will move. Do not buy three character dies in the same style, because one would have covered the idea. Do not buy a large multi-part design as your first purchase, since multi-part dies need more practice to align. And do not buy a single die on its own if it puts you under the free-shipping line, because the postage costs more than the die.</p>
+        <h2>Storage and compatibility before quantity</h2>
+        <p>Metal dies need to be stored flat and labelled, or you will rebuy shapes you already own. Magnetic sheets in a ring binder work well and let you see the outline at a glance. Check that each die suits the machine you own before ordering, especially the larger background panels, because a die that does not fit your machine is a $7.99 mistake you cannot fix with a shim.</p>
+        <h2>The rule that keeps a die box healthy</h2>
+        <blockquote><p>A die you use twice a month is worth more than five you use once.</p></blockquote>
+        <p>That is the whole discipline. The shop's catalogue is wide enough that you can always find something new; the useful question is whether the new thing replaces a step in your workflow or just adds another box to the shelf. Words, backgrounds and one good border will carry most projects, and the seasonal shapes are decoration on top of that foundation rather than the foundation itself.</p>
+        <h2>How to place the first order</h2>
+        <p>Choose a word die, a background die and one accent, check the total against the $29 line, and add a border if you are short. Keep the seasonal items on a wish list and revisit them when the project is actually on your table. Ordered that way, the first delivery is a working toolkit rather than a pile of shapes, and every later order is an upgrade to a system you already use.</p>
+        <div class="cta-box">
+            <p><a class="btn-gold" href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=0348tsugda6JqgDuTS29l2wWqktAQdS_a5CBzbM54KLrtd_bnjXWz77b9fmUztM_bb2kyNWWoxCtgsXhMoGRFSVWd7Gtgs0Namd3_b57hw_c_c&new=https%3A%2F%2Finloveartshop.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop In Love Art Shop</a></p>
+        </div>
+        <p>Buy the dies that finish a project, not the ones that start a collection. Words, backgrounds and borders first; themes once you know what you actually make.</p>
+        <p style="font-size:13px;color:#888;">Inloveartshop 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=0348tsugda6JqgDuTS29l2wWqktAQdS_a5CBzbM54KLrtd_bnjXWz77b9fmUztM_bb2kyNWWoxCtgsXhMoGRFSVWd7Gtgs0Namd3_b57hw_c_c&new=https%3A%2F%2Finloveartshop.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer>
+    <div class="container">
+        <p><a href="../index.html">LuxCurate Reviews</a> &mdash; Independent reviews of premium lifestyle goods. &copy; 2026</p>
+    </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bildelaronline24: så väljer du rätt del till bilen | LuxCurate Reviews</title>
+    <meta name="description" content="Så handlar du reservdelar på Bildelaronline24.se: sök på registreringsnummer, välj rätt skick, jämför bromsdelar och däck – och undvik de dyra fällorna.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        :root {
+            --black-deep: #110F17; --black-light: #1A1722; --gold: #D4AF37; --gold-light: #E8CB88;
+            --cream: #F8F5F0; --gray: #77727A; --shadow: 0 8px 24px rgba(0,0,0,0.25);
+            --transition: all 0.35s ease; --radius: 10px;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background: var(--black-deep);
+            color: var(--cream);
+            line-height: 1.8;
+            background-image: radial-gradient(rgba(212,175,55,0.04) 1px, transparent 1px);
+            background-size: 30px 30px;
+        }
+        h1, h2, h3, h4 {
+            font-family: 'Playfair Display', serif;
+            font-weight: 500;
+        }
+        .container {
+            max-width: 1260px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 999;
+            background: rgba(17,15,23,0.92);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(212,175,55,0.12);
+        }
+        .nav-wrap {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 76px;
+        }
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 24px;
+            color: var(--gold);
+            text-decoration: none;
+        }
+        .nav-links a {
+            color: var(--cream);
+            text-decoration: none;
+            margin-left: 32px;
+            font-size: 15px;
+            transition: var(--transition);
+        }
+        .nav-links a:hover {
+            color: var(--gold);
+        }
+        .article-wrap {
+            max-width: 840px;
+            margin: 60px auto;
+        }
+        .breadcrumb {
+            color: var(--gray);
+            font-size: 13px;
+            margin-bottom: 16px;
+        }
+        .breadcrumb a {
+            color: var(--gray);
+            text-decoration: none;
+        }
+        .breadcrumb a:hover {
+            color: var(--gold);
+        }
+        .post-meta {
+            color: var(--gold);
+            font-size: 14px;
+            margin-bottom: 20px;
+            display: flex;
+            gap: 16px;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+        .post-meta .date {
+            color: var(--gray);
+        }
+        .post-hero {
+            width: 100%;
+            border-radius: var(--radius);
+            overflow: hidden;
+            margin-bottom: 40px;
+            position: relative;
+            background: linear-gradient(135deg, #2A2435 0%, #1F1B28 50%, #252030 100%);
+            height: 340px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .post-hero-inner {
+            text-align: center;
+            z-index: 1;
+        }
+        .post-hero-inner .brand-tag {
+            font-size: 13px;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: var(--gold);
+            margin-bottom: 12px;
+            font-family: 'Inter', sans-serif;
+            font-weight: 600;
+        }
+        .post-hero-inner h1 {
+            font-size: 36px;
+            color: #fff;
+            line-height: 1.25;
+            max-width: 620px;
+            margin: 0 auto;
+        }
+        .post-hero::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(ellipse at center, transparent 30%, var(--black-deep) 100%);
+        }
+        .post-body h2 {
+            font-size: 28px;
+            margin: 44px 0 18px;
+            color: var(--gold);
+        }
+        .post-body h3 {
+            font-size: 22px;
+            margin: 32px 0 14px;
+            color: #fff;
+        }
+        .post-body p {
+            color: var(--cream);
+            margin-bottom: 18px;
+            font-size: 16px;
+        }
+        .post-body ul, .post-body ol {
+            margin: 0 0 22px 20px;
+            color: var(--cream);
+        }
+        .post-body li {
+            margin-bottom: 10px;
+        }
+        .post-body li strong, .post-body p strong {
+            color: var(--gold);
+        }
+        .post-body a:not(.btn-gold) {
+            color: var(--gold-light);
+        }
+        .callout {
+            background: rgba(212,175,55,0.08);
+            border-left: 3px solid var(--gold);
+            padding: 22px 26px;
+            margin: 32px 0;
+            border-radius: 0 var(--radius) var(--radius) 0;
+        }
+        .callout p {
+            margin-bottom: 0;
+            color: var(--cream);
+        }
+        .callout strong {
+            color: var(--gold);
+        }
+        .verdict {
+            background: var(--black-light);
+            border: 1px solid rgba(212,175,55,0.2);
+            border-radius: var(--radius);
+            padding: 32px;
+            margin: 40px 0;
+            text-align: center;
+        }
+        .verdict h3 {
+            color: var(--gold);
+            margin-bottom: 12px;
+        }
+        .verdict .score {
+            font-size: 48px;
+            font-weight: 600;
+            background: var(--gold-light);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin: 12px 0;
+        }
+        .verdict p {
+            font-size: 15px;
+        }
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+            margin: 28px 0;
+        }
+        .product-card {
+            background: var(--black-light);
+            border: 1px solid rgba(212,175,55,0.12);
+            border-radius: var(--radius);
+            padding: 22px;
+            transition: var(--transition);
+        }
+        .product-card:hover {
+            border-color: var(--gold);
+            transform: translateY(-4px);
+        }
+        .product-card h4 {
+            color: #fff;
+            font-size: 17px;
+            margin-bottom: 8px;
+        }
+        .product-card .price {
+            color: var(--gold);
+            font-size: 18px;
+            font-weight: 600;
+            margin-bottom: 6px;
+        }
+        .product-card .price .was {
+            color: var(--gray);
+            text-decoration: line-through;
+            font-size: 14px;
+            margin-right: 8px;
+            font-weight: 400;
+        }
+        .product-card .off {
+            display: inline-block;
+            font-size: 11px;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            color: var(--black-deep);
+            background: var(--gold);
+            border-radius: 3px;
+            padding: 2px 8px;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+        .product-card p {
+            color: var(--gray);
+            font-size: 14px;
+        }
+        .product-card a {
+            color: var(--gold);
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 600;
+            display: inline-block;
+            margin-top: 10px;
+        }
+        .product-card a:hover {
+            color: var(--gold-light);
+        }
+        .deal-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 15px;
+            margin: 26px 0;
+        }
+        .deal-table th {
+            text-align: left;
+            font-size: 11px;
+            letter-spacing: 1.4px;
+            text-transform: uppercase;
+            color: var(--gold);
+            border-bottom: 1px solid rgba(212,175,55,0.25);
+            padding: 10px 12px;
+            font-weight: 600;
+        }
+        .deal-table td {
+            padding: 12px;
+            border-bottom: 1px solid rgba(212,175,55,0.1);
+            color: var(--cream);
+        }
+        .deal-table td.num {
+            color: var(--gold);
+            font-weight: 600;
+            white-space: nowrap;
+        }
+        .deal-table td .strike {
+            color: var(--gray);
+            text-decoration: line-through;
+            margin-right: 6px;
+            font-weight: 400;
+        }
+        .section-divider {
+            width: 80px;
+            height: 2px;
+            background: var(--gold-light);
+            margin: 48px auto;
+            border-radius: 2px;
+        }
+        .cta-box {
+            background: linear-gradient(135deg, #241E2E, #1A1722);
+            border: 1px solid rgba(212,175,55,0.25);
+            border-radius: var(--radius);
+            padding: 34px;
+            text-align: center;
+            margin: 40px 0;
+        }
+        .cta-box h3 {
+            color: #fff;
+            margin-bottom: 10px;
+            font-size: 24px;
+        }
+        .cta-box p {
+            color: var(--gray);
+            font-size: 15px;
+            margin-bottom: 22px;
+        }
+        .btn-gold {
+            display: inline-block;
+            background: var(--gold);
+            color: var(--black-deep);
+            padding: 14px 34px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 14px;
+            letter-spacing: 0.6px;
+            transition: var(--transition);
+        }
+        .btn-gold:hover {
+            background: var(--gold-light);
+            transform: translateY(-2px);
+            box-shadow: var(--shadow);
+        }
+        footer {
+            border-top: 1px solid rgba(212,175,55,0.12);
+            padding: 48px 0;
+            text-align: center;
+            color: var(--gray);
+            font-size: 14px;
+        }
+        footer a {
+            color: var(--gold);
+            text-decoration: none;
+        }
+        @media(max-width: 768px) {
+            .product-grid { grid-template-columns: 1fr; }
+            .post-hero-inner h1 { font-size: 26px; }
+            .post-hero { height: 300px; padding: 0 22px; }
+            .deal-table { font-size: 13px; }
+            .deal-table th, .deal-table td { padding: 8px 6px; }
+            .verdict, .cta-box { padding: 24px 20px; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">LuxCurate</a>
+        <nav class="nav-links">
+            <a href="../index.html#featured">Reviews</a>
+            <a href="../index.html#categories">Categories</a>
+            <a href="../index.html#subscribe">Subscribe</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="breadcrumb"><a href="../index.html">Home</a> &mdash; <a href="../index.html#featured">Auto Parts</a> &mdash; Bildelaronline24</div>
+
+    <div class="post-hero">
+        <div class="post-hero-inner">
+            <div class="brand-tag">Bildelaronline24</div>
+            <h1>Bildelaronline24: så väljer du rätt del till bilen</h1>
+        </div>
+    </div>
+
+    <div class="post-meta">
+        <span class="rating">&#9733;&#9733;&#9733;&#9733;&#9734;</span>
+        <span class="cat">Auto Parts</span>
+        <span class="date">October 11, 2026 &middot; 7 min read</span>
+    </div>
+
+    <div class="post-body">
+        <p>Bildelaronline24.se är byggd kring ett enda antagande: du vet vilken bil du har och du vill inte bläddra i onödan. Sökfältet högst upp tar registreringsnummer, och katalogen kan också filtreras på märke, modell och motor. Bakom sökningen ligger ett sortiment som sajten själv anger till över 5 000 000 reservdelar. Det gör butiken bred, men det gör också att den som börjar i kategoriträdet i stället för hos sitt eget fordon oftast hamnar i fel del. Börja därför alltid med bilen och låt kategorierna komma efteråt.</p>
+        <h2>Så hittar du rätt del</h2>
+        <p>Välj märke, modell och motor, eller sök på registreringsnummer, innan du tittar på pris. Först när fordonet är valt blir kategorierna meningsfulla: bromsskivor, bromsbelägg, stötdämpare, hjullager, kamremssats, filter, avgassystem och hjulupphängning visas då bara i de utföranden som faktiskt passar. Sajten har också ett däckcenter där du väljer efter säsong, bilmärke och storlek, samt egna avdelningar för biltillbehör, bilvårdsprodukter, verktyg och utrustning samt motorolja. Hittar du inte bilen i katalogen finns en kundtjänst som hjälper dig att hitta rätt, och det går snabbare än att gissa bland närliggande modeller.</p>
+        <h2>Tre delar att börja med</h2>
+        <table class="deal-table">
+            <thead><tr><th>Del</th><th>Varför just den</th><th>Pris på sidan</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>BOSCH bromsbelägg BP041</td><td>Den slitdel som byts oftast och där kvaliteten märks direkt.</td><td>183,38 kr</td></tr>
+            <tr>
+            <td>BREMBO bromsskiva 09.B436.51</td><td>Framaxel, 295x28 mm, hålad och ventilerad invändigt.</td><td>777,58 kr</td></tr>
+            <tr>
+            <td>MANNOL motorolja 5W-30, 5 liter</td><td>Delsyntet som täcker många vanliga tillverkarspecifikationer.</td><td>393,88 kr</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=b530WeUZ5oDvQCyjfYN7alz3b8KOoRiD6nXg37rtflYMQD0FxPky8sQYIvSb74_bFVnkz8_b8E0YbRnERe_a6XH_aCrDJ6SnWTSx9oK2Fw_c_c&new=https%3A%2F%2Fwww.bildelaronline24.se%2F" target="_blank" rel="sponsored nofollow noopener">Shop Bildelaronline24</a>.</p>
+        <p>Ta bromsarna först om pedalen redan känns svag, oljan först om du servar själv, och skivor och belägg tillsammans om hjulet ändå ska av. Alla priser på sidan anges inklusive 25 procents moms men exklusive leveranskostnad, så jämför slutsumman i kassan och inte bara artikelpriset. En billig del som tillkommer med frakt och stomavgift kan bli dyrare än en dyrare del med fri frakt.</p>
+        <h2>Däck eller delar – två olika köp</h2>
+        <p>Däcken är en egen butik inuti butiken. Du väljer sommardäck, vinterdäck eller helårsdäck och filtrerar sedan på bilmärke och storlek. Den ordningen är rätt, eftersom storleken styr utbudet långt mer än märket gör. För reservdelar gäller motsatsen: där är det artikeln som styr, och tillverkaren avgör ofta hur länge delen håller. BREMBO och ATE på bromssidan, SKF på lager och kamrem, SACHS och TRW på fjädring och dämpning, BOSCH och HELLA på el och belysning, MANNOL och febi bilstein på service. Välj tillverkare efter hur länge du tänker behålla bilen, inte efter vad som råkar ligga först i listan.</p>
+        <h2>Artikelnummer och OEM-koder</h2>
+        <p>Varje artikel visas med tillverkarens objektnummer, och för många delar även med den rekommenderade originalkoden. Det är den uppgiften du ska jämföra med, inte produktnamnet. Bromsbelägg från BOSCH kan heta samma sak i flera utföranden men ha olika artikelnummer beroende på bromssystem, och ett hjullager kan skilja sig på antal fälghål och flänsdiameter mellan två bilar som ser likadana ut. Skriv av numret från den gamla delen eller slå upp det i bilens dokumentation och sök på det direkt i butiken. Sajten har också listor över populära modeller och mest köpta originalkoder om du vill se vad andra köpt till samma bil.</p>
+        <h2>Bromsar, fjädring och kamrem</h2>
+        <p>Det är inom de tre områdena som prisskillnaderna är störst och där ett felköp kostar mest. En kamremssats med vattenpump och packningar ligger betydligt högre i pris än en enkel sats, men bytet är dyrare än delen och en komplett sats sparar en andra nedmontering. Stötdämpare byts parvis per axel, så räkna två delar även när bara den ena läcker. Bromsskivor finns i flera nivåer, från enkel ventilerad till slitsad och hålad, och den dyrare skivan ger ingen nytta om belägget inte matchar den. Kontrollera därför alltid mått, position och antal hål innan du lägger delarna i varukorgen.</p>
+        <h2>Vad du bör kontrollera före köp</h2>
+        <ul>
+            <li>Att delen är listad för din exakta motor och inte bara för modellen.</li>
+            <li>Att skicket står som helt nytt om du inte medvetet köper en återtillverkad del.</li>
+            <li>Att priset är inklusive moms men exklusive frakt – frakten tillkommer i kassan.</li>
+            <li>Att det finns en returväg om delen inte passar, innan du monterar den.</li>
+        </ul>
+        <p>Skicket är den uppgift som oftast förbises. Ett bromsok kan listas som återtillverkat och då anges priset exklusive en stomavgift, vilket gör att slutsumman blir märkbart högre än artikelpriset. En ny del, som SKF VKBA 7479 hjullagersats med inbyggd ABS-sensor för 1 050,28 kr, har ingen sådan efterräkning och är därför det enklare köpet om du vill kunna räkna ut totalsumman i förväg. Läs också igenom de tekniska uppgifterna, eftersom mått och gängor skiljer sig mellan årsmodeller som ser identiska ut.</p>
+        <blockquote><p>Börja med bilen, inte med kategorin – resten av butiken är byggd för att följa det valet.</p></blockquote>
+        <h2>Vad du inte ska köpa</h2>
+        <p>Köp inte bromsbelägg utan att kontrollera om bilen har slitvarnare, och blanda inte skivor och belägg från två olika bromssystem om du inte vet att de passar ihop. Köp inte en kamremssats enbart på pris när bilen ska behållas länge. Köp inte motorolja i storpack om oljan inte uppfyller tillverkarens krav, även om viskositeten står rätt på etiketten. Och köp inte verktyg du bara behöver en gång – låna eller hyr först, särskilt specialverktyg som bara används vid ett enda byte.</p>
+        <h2>Leverans och retur</h2>
+        <p>Sajten lyfter fram expressfrakt och snabb leverans över hela Sverige, med PostNord som angivet leveranssätt. Tänk också på att alla priser anges inklusive moms men exklusive leveranskostnad, vilket är värt att komma ihåg på tunga delar som bromsskivor och stötdämpare. Beställ därför delar som hör ihop i samma order, så att du inte står med halva bromsbytet när helgen kommer. Retur och ångerrätt regleras av butikens villkor, men en del som redan är monterad är svårare att lämna tillbaka, så kontrollera artikelnummer mot den gamla delen innan du börjar skruva.</p>
+        <h2>Kortversionen</h2>
+        <p>Sök på registreringsnummer, välj del, kontrollera skick, moms och frakt, och räkna klart totalsumman innan du betalar. Däck köper du efter säsong och storlek, reservdelar efter fordon och tillverkare. Priser och lager förändras hela tiden, så bekräfta den aktuella listningen på sidan innan du beställer, särskilt på delar där stomavgift eller frakt påverkar slutpriset.</p>
+        <div class="cta-box">
+            <p><a class="btn-gold" href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=b530WeUZ5oDvQCyjfYN7alz3b8KOoRiD6nXg37rtflYMQD0FxPky8sQYIvSb74_bFVnkz8_b8E0YbRnERe_a6XH_aCrDJ6SnWTSx9oK2Fw_c_c&new=https%3A%2F%2Fwww.bildelaronline24.se%2F" target="_blank" rel="sponsored nofollow noopener">Handla på Bildelaronline24</a></p>
+        </div>
+        <p>Bilen först, delen sedan, och slutsumman sist – då blir ett köp av reservdelar på nätet ungefär så enkelt som det är tänkt att vara. Kontrollera alltid den aktuella listningen för pris, skick och leveranstid innan du slutför ordern.</p>
+        <p style="font-size:13px;color:#888;">Bildelaronline24 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=b530WeUZ5oDvQCyjfYN7alz3b8KOoRiD6nXg37rtflYMQD0FxPky8sQYIvSb74_bFVnkz8_b8E0YbRnERe_a6XH_aCrDJ6SnWTSx9oK2Fw_c_c&new=https%3A%2F%2Fwww.bildelaronline24.se%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer>
+    <div class="container">
+        <p><a href="../index.html">LuxCurate Reviews</a> &mdash; Independent reviews of premium lifestyle goods. &copy; 2026</p>
+    </div>
+</footer>
+
+</body>
+</html>

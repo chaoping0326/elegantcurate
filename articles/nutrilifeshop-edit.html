@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nutrilife : choisir ses compléments par objectif, pas par rayon | LuxCurate Reviews</title>
+    <meta name="description" content="Vision, équilibre masculin, digestion, peau, énergie : comment lire le catalogue Nutrilife, dont les prix vont de 12,25 à 43,00 euros, et composer sa commande.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        :root {
+            --black-deep: #110F17; --black-light: #1A1722; --gold: #D4AF37; --gold-light: #E8CB88;
+            --cream: #F8F5F0; --gray: #77727A; --shadow: 0 8px 24px rgba(0,0,0,0.25);
+            --transition: all 0.35s ease; --radius: 10px;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background: var(--black-deep);
+            color: var(--cream);
+            line-height: 1.8;
+            background-image: radial-gradient(rgba(212,175,55,0.04) 1px, transparent 1px);
+            background-size: 30px 30px;
+        }
+        h1, h2, h3, h4 {
+            font-family: 'Playfair Display', serif;
+            font-weight: 500;
+        }
+        .container {
+            max-width: 1260px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 999;
+            background: rgba(17,15,23,0.92);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(212,175,55,0.12);
+        }
+        .nav-wrap {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 76px;
+        }
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 24px;
+            color: var(--gold);
+            text-decoration: none;
+        }
+        .nav-links a {
+            color: var(--cream);
+            text-decoration: none;
+            margin-left: 32px;
+            font-size: 15px;
+            transition: var(--transition);
+        }
+        .nav-links a:hover {
+            color: var(--gold);
+        }
+        .article-wrap {
+            max-width: 840px;
+            margin: 60px auto;
+        }
+        .breadcrumb {
+            color: var(--gray);
+            font-size: 13px;
+            margin-bottom: 16px;
+        }
+        .breadcrumb a {
+            color: var(--gray);
+            text-decoration: none;
+        }
+        .breadcrumb a:hover {
+            color: var(--gold);
+        }
+        .post-meta {
+            color: var(--gold);
+            font-size: 14px;
+            margin-bottom: 20px;
+            display: flex;
+            gap: 16px;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+        .post-meta .date {
+            color: var(--gray);
+        }
+        .post-hero {
+            width: 100%;
+            border-radius: var(--radius);
+            overflow: hidden;
+            margin-bottom: 40px;
+            position: relative;
+            background: linear-gradient(135deg, #2A2435 0%, #1F1B28 50%, #252030 100%);
+            height: 340px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .post-hero-inner {
+            text-align: center;
+            z-index: 1;
+        }
+        .post-hero-inner .brand-tag {
+            font-size: 13px;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: var(--gold);
+            margin-bottom: 12px;
+            font-family: 'Inter', sans-serif;
+            font-weight: 600;
+        }
+        .post-hero-inner h1 {
+            font-size: 36px;
+            color: #fff;
+            line-height: 1.25;
+            max-width: 620px;
+            margin: 0 auto;
+        }
+        .post-hero::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(ellipse at center, transparent 30%, var(--black-deep) 100%);
+        }
+        .post-body h2 {
+            font-size: 28px;
+            margin: 44px 0 18px;
+            color: var(--gold);
+        }
+        .post-body h3 {
+            font-size: 22px;
+            margin: 32px 0 14px;
+            color: #fff;
+        }
+        .post-body p {
+            color: var(--cream);
+            margin-bottom: 18px;
+            font-size: 16px;
+        }
+        .post-body ul, .post-body ol {
+            margin: 0 0 22px 20px;
+            color: var(--cream);
+        }
+        .post-body li {
+            margin-bottom: 10px;
+        }
+        .post-body li strong, .post-body p strong {
+            color: var(--gold);
+        }
+        .post-body a:not(.btn-gold) {
+            color: var(--gold-light);
+        }
+        .callout {
+            background: rgba(212,175,55,0.08);
+            border-left: 3px solid var(--gold);
+            padding: 22px 26px;
+            margin: 32px 0;
+            border-radius: 0 var(--radius) var(--radius) 0;
+        }
+        .callout p {
+            margin-bottom: 0;
+            color: var(--cream);
+        }
+        .callout strong {
+            color: var(--gold);
+        }
+        .verdict {
+            background: var(--black-light);
+            border: 1px solid rgba(212,175,55,0.2);
+            border-radius: var(--radius);
+            padding: 32px;
+            margin: 40px 0;
+            text-align: center;
+        }
+        .verdict h3 {
+            color: var(--gold);
+            margin-bottom: 12px;
+        }
+        .verdict .score {
+            font-size: 48px;
+            font-weight: 600;
+            background: var(--gold-light);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin: 12px 0;
+        }
+        .verdict p {
+            font-size: 15px;
+        }
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+            margin: 28px 0;
+        }
+        .product-card {
+            background: var(--black-light);
+            border: 1px solid rgba(212,175,55,0.12);
+            border-radius: var(--radius);
+            padding: 22px;
+            transition: var(--transition);
+        }
+        .product-card:hover {
+            border-color: var(--gold);
+            transform: translateY(-4px);
+        }
+        .product-card h4 {
+            color: #fff;
+            font-size: 17px;
+            margin-bottom: 8px;
+        }
+        .product-card .price {
+            color: var(--gold);
+            font-size: 18px;
+            font-weight: 600;
+            margin-bottom: 6px;
+        }
+        .product-card .price .was {
+            color: var(--gray);
+            text-decoration: line-through;
+            font-size: 14px;
+            margin-right: 8px;
+            font-weight: 400;
+        }
+        .product-card .off {
+            display: inline-block;
+            font-size: 11px;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            color: var(--black-deep);
+            background: var(--gold);
+            border-radius: 3px;
+            padding: 2px 8px;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+        .product-card p {
+            color: var(--gray);
+            font-size: 14px;
+        }
+        .product-card a {
+            color: var(--gold);
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 600;
+            display: inline-block;
+            margin-top: 10px;
+        }
+        .product-card a:hover {
+            color: var(--gold-light);
+        }
+        .deal-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 15px;
+            margin: 26px 0;
+        }
+        .deal-table th {
+            text-align: left;
+            font-size: 11px;
+            letter-spacing: 1.4px;
+            text-transform: uppercase;
+            color: var(--gold);
+            border-bottom: 1px solid rgba(212,175,55,0.25);
+            padding: 10px 12px;
+            font-weight: 600;
+        }
+        .deal-table td {
+            padding: 12px;
+            border-bottom: 1px solid rgba(212,175,55,0.1);
+            color: var(--cream);
+        }
+        .deal-table td.num {
+            color: var(--gold);
+            font-weight: 600;
+            white-space: nowrap;
+        }
+        .deal-table td .strike {
+            color: var(--gray);
+            text-decoration: line-through;
+            margin-right: 6px;
+            font-weight: 400;
+        }
+        .section-divider {
+            width: 80px;
+            height: 2px;
+            background: var(--gold-light);
+            margin: 48px auto;
+            border-radius: 2px;
+        }
+        .cta-box {
+            background: linear-gradient(135deg, #241E2E, #1A1722);
+            border: 1px solid rgba(212,175,55,0.25);
+            border-radius: var(--radius);
+            padding: 34px;
+            text-align: center;
+            margin: 40px 0;
+        }
+        .cta-box h3 {
+            color: #fff;
+            margin-bottom: 10px;
+            font-size: 24px;
+        }
+        .cta-box p {
+            color: var(--gray);
+            font-size: 15px;
+            margin-bottom: 22px;
+        }
+        .btn-gold {
+            display: inline-block;
+            background: var(--gold);
+            color: var(--black-deep);
+            padding: 14px 34px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 14px;
+            letter-spacing: 0.6px;
+            transition: var(--transition);
+        }
+        .btn-gold:hover {
+            background: var(--gold-light);
+            transform: translateY(-2px);
+            box-shadow: var(--shadow);
+        }
+        footer {
+            border-top: 1px solid rgba(212,175,55,0.12);
+            padding: 48px 0;
+            text-align: center;
+            color: var(--gray);
+            font-size: 14px;
+        }
+        footer a {
+            color: var(--gold);
+            text-decoration: none;
+        }
+        @media(max-width: 768px) {
+            .product-grid { grid-template-columns: 1fr; }
+            .post-hero-inner h1 { font-size: 26px; }
+            .post-hero { height: 300px; padding: 0 22px; }
+            .deal-table { font-size: 13px; }
+            .deal-table th, .deal-table td { padding: 8px 6px; }
+            .verdict, .cta-box { padding: 24px 20px; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">LuxCurate</a>
+        <nav class="nav-links">
+            <a href="../index.html#featured">Reviews</a>
+            <a href="../index.html#categories">Categories</a>
+            <a href="../index.html#subscribe">Subscribe</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="breadcrumb"><a href="../index.html">Home</a> &mdash; <a href="../index.html#featured">Supplements</a> &mdash; Nutrilifeshop</div>
+
+    <div class="post-hero">
+        <div class="post-hero-inner">
+            <div class="brand-tag">Nutrilifeshop</div>
+            <h1>Nutrilife : choisir ses compléments par objectif, pas par rayon</h1>
+        </div>
+    </div>
+
+    <div class="post-meta">
+        <span class="rating">&#9733;&#9733;&#9733;&#9733;&#9734;</span>
+        <span class="cat">Supplements</span>
+        <span class="date">October 17, 2026 &middot; 7 min read</span>
+    </div>
+
+    <div class="post-body">
+        <p>La première question que pose la boutique n'est pas « quel produit » mais « que souhaitez-vous améliorer ». Elle est écrite sur la page d'accueil, sous forme de choix par besoin — vision, équilibre masculin, digestion et microbiote, énergie — et c'est la seule entrée qui tienne, parce que le catalogue est court et que chaque référence répond à un objectif nommé. Partir du rayon ou du prix revient à acheter deux fois : une première fois pour essayer, une seconde pour trouver ce qui correspondait vraiment à ce que vous cherchiez.</p>
+        <h2>Une poignée de références, des objectifs nommés</h2>
+        <p>Le catalogue lisible tient en une poignée de produits, de <strong>12,25 €</strong> à <strong>43,00 €</strong>, et il se range presque tout seul : la vision avec la lutéine et la zéaxanthine, l'équilibre masculin avec le palmier nain et l'ortie piquante, la digestion avec le mastic de Chios, la peau avec le collagène en poudre, l'énergie et le stress avec l'éleuthérocoque, le cœur avec la co-enzyme Q10, et l'immunité avec la vitamine C. La page cite aussi d'autres références, comme Transpi Stop ou la L-tyrosine, sans prix dans la liste que nous avons pu lire ; les sept du tableau ci-dessous sont celles dont le prix est affiché. Elle ajoute une précision qui compte pour tout le reste : ingrédients sélectionnés et fabrication en Europe.</p>
+        <h2>Le catalogue par objectif</h2>
+        <table class="deal-table">
+            <thead><tr><th>Objectif</th><th>Référence</th><th>Prix</th><th>Ce que le nom indique</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Vision</td><td>Lutéine 20 mg avec zéaxanthine</td><td>27,50 €</td><td>le dosage est dans le nom</td></tr>
+            <tr>
+            <td>Équilibre masculin</td><td>Palmier nain + ortie piquante</td><td>31,50 €</td><td>deux plantes associées</td></tr>
+            <tr>
+            <td>Digestion</td><td>Mastic de Chios 1050 mg, 90 gélules</td><td>34,50 €</td><td>dosage et nombre de gélules</td></tr>
+            <tr>
+            <td>Peau</td><td>Skin'Boost Collagen, collagène en poudre</td><td>37,60 €</td><td>forme poudre</td></tr>
+            <tr>
+            <td>Énergie, stress</td><td>Éleuthérocoque, ginseng de Sibérie</td><td>12,25 €</td><td>la référence la moins chère</td></tr>
+            <tr>
+            <td>Cœur</td><td>Co-enzyme Q10, ubiquinone</td><td>43,00 €</td><td>la référence la plus chère</td></tr>
+            <tr>
+            <td>Immunité</td><td>Vitamine C 500 mg</td><td>37,50 €</td><td>dosage indiqué</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=1a6b2xl9ymWWuXENLLWqEl0aeRKSt6jvEuozG6py4j7ERdHzeHHPVKhKT1yFNEPCGX4hP1e4_asVJfFAXgMsH43hMIcfRT1_buiLsWRA_c_c&new=https%3A%2F%2Fwww.nutrilifeshop.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Nutrilifeshop</a>.</p>
+        <h2>Comparer au conditionnement, pas à l'euro</h2>
+        <p>Un prix de 12,25 € face à 43,00 € ne dit rien tant que le nombre de gélules n'est pas connu, et une seule fiche l'annonce dans le titre — le mastic de Chios, 90 gélules. Pour les autres, le format est sur la fiche produit, pas dans le nom : ouvrez-la avant de comparer, sinon vous mettez en face une boîte d'un mois et une boîte de trois mois et vous concluez à l'envers. La vitamine C à <strong>37,50 €</strong> et le collagène à <strong>37,60 €</strong> sont, eux, au même niveau de prix : si vous hésitez entre les deux, la question est l'objectif, pas le budget.</p>
+        <h2>Ne pas empiler deux produits du même axe</h2>
+        <p>La page range la digestion et le microbiote dans un même axe, l'équilibre masculin dans un autre, et la vision dans un troisième. Acheter deux références du même axe dans une même commande n'ajoute pas de l'effet, cela ajoute deux boîtes ouvertes en même temps. La règle simple : un axe par commande, deux seulement si les axes ne se recoupent pas — vision et digestion, par exemple, ne se recoupent pas. Cela règle aussi la question du panier, dont le montant est le vrai sujet.</p>
+        <h2>La livraison offerte décide de la taille du panier</h2>
+        <p>Le panier affiche en clair la somme qui manque pour obtenir la livraison offerte — <strong>54,00 €</strong> au moment de notre visite. Autrement dit le seuil est assez haut pour qu'une seule boîte ne suffise pas toujours, et il vaut mieux composer une commande de deux références (27,50 € et 34,50 €, par exemple) que payer deux fois des frais de port pour deux commandes séparées. La page parle par ailleurs de coupons et d'offres disponibles, et son titre annonce un produit offert : ces mécaniques changent d'un mois sur l'autre, vérifiez-les dans le panier plutôt que de compter dessus.</p>
+        <h2>Les avis visibles parlent de livraison</h2>
+        <p>Les commentaires affichés sur la page disent « commande prise en compte, délais de livraison rapide » et « tout s'est bien passé et la livraison a été rapide ». Ce sont des avis sur l'expédition, pas sur l'effet des produits, et il faut les lire comme tels : ils renseignent sur le sérieux de l'envoi, ce qui n'est pas rien pour un complément commandé tous les deux mois, mais ils ne remplacent pas la lecture de la composition ni celle du dosage.</p>
+        <p>Reste une question de rythme, que la page ne tranche pas : un complément se juge sur plusieurs semaines, pas sur une boîte. Un axe à la fois, donc, et une commande par mois plutôt qu'un panier de six boîtes le même jour — c'est aussi la façon la plus simple de savoir ce qui vous fait du bien, puisque rien d'autre ne change en même temps. Le format des boîtes doit suivre ce rythme, pas l'inverse.</p>
+        <h2>Avant de valider</h2>
+        <ul>
+            <li>Choisissez d'abord l'axe — vision, digestion, équilibre masculin, peau, énergie, cœur — puis la référence à l'intérieur de cet axe.</li>
+            <li>Ouvrez la fiche produit pour connaître le conditionnement : le titre ne le donne que pour le mastic de Chios.</li>
+            <li>Évitez deux références du même axe dans la même commande ; l'axe suivant attend le mois suivant.</li>
+            <li>Regardez le montant restant pour la livraison offerte avant de valider : ajouter une deuxième boîte coûte souvent moins cher que deux expéditions.</li>
+            <li>Le catalogue de décembre est annoncé sur la page ; les prix et les offres d'un mois ne sont pas ceux du suivant.</li>
+        </ul>
+        <blockquote><p>Un complément ne se choisit pas au prix de la boîte mais à l'objectif qu'on peut nommer en une phrase.</p></blockquote>
+        <h2>Une commande type</h2>
+        <p>Pour un premier panier, prenez l'éleuthérocoque à <strong>12,25 €</strong> comme test de la maison — c'est la référence la moins engageante — et ajoutez l'axe qui vous concerne vraiment, par exemple le mastic de Chios à 34,50 € pour la digestion ou la lutéine à 27,50 € pour la vision. Vous obtenez un panier de deux références, un axe par produit, et un montant qui se rapproche du seuil de livraison offerte sans acheter trois boîtes que vous n'ouvrirez pas en même temps.</p>
+        <div class="cta-box">
+            <p><a class="btn-gold" href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=1a6b2xl9ymWWuXENLLWqEl0aeRKSt6jvEuozG6py4j7ERdHzeHHPVKhKT1yFNEPCGX4hP1e4_asVJfFAXgMsH43hMIcfRT1_buiLsWRA_c_c&new=https%3A%2F%2Fwww.nutrilifeshop.com%2F" target="_blank" rel="sponsored nofollow noopener">Voir la boutique Nutrilife</a></p>
+        </div>
+        <p>La suite est une question de rythme : une boîte à la fois, un axe à la fois, et le renouvellement décidé quand la précédente est finie. Le catalogue est assez court pour être lu en entier avant le premier achat, ce qui est rare, et c'est justement ce qui permet d'éviter le panier de six références dont trois resteront fermées.</p>
+        <p style="font-size:13px;color:#888;">Nutrilifeshop 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=1a6b2xl9ymWWuXENLLWqEl0aeRKSt6jvEuozG6py4j7ERdHzeHHPVKhKT1yFNEPCGX4hP1e4_asVJfFAXgMsH43hMIcfRT1_buiLsWRA_c_c&new=https%3A%2F%2Fwww.nutrilifeshop.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer>
+    <div class="container">
+        <p><a href="../index.html">LuxCurate Reviews</a> &mdash; Independent reviews of premium lifestyle goods. &copy; 2026</p>
+    </div>
+</footer>
+
+</body>
+</html>

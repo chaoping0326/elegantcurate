@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Monnalisa: comporre l'outfit da cerimonia per bambina | LuxCurate Reviews</title>
+    <meta name="description" content="Come costruire un outfit Monnalisa partendo dalle scarpe: quali pezzi tartan scegliere, come spendere per livelli e cosa fare quando una taglia è esaurita.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        :root {
+            --black-deep: #110F17; --black-light: #1A1722; --gold: #D4AF37; --gold-light: #E8CB88;
+            --cream: #F8F5F0; --gray: #77727A; --shadow: 0 8px 24px rgba(0,0,0,0.25);
+            --transition: all 0.35s ease; --radius: 10px;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background: var(--black-deep);
+            color: var(--cream);
+            line-height: 1.8;
+            background-image: radial-gradient(rgba(212,175,55,0.04) 1px, transparent 1px);
+            background-size: 30px 30px;
+        }
+        h1, h2, h3, h4 {
+            font-family: 'Playfair Display', serif;
+            font-weight: 500;
+        }
+        .container {
+            max-width: 1260px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 999;
+            background: rgba(17,15,23,0.92);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(212,175,55,0.12);
+        }
+        .nav-wrap {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 76px;
+        }
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 24px;
+            color: var(--gold);
+            text-decoration: none;
+        }
+        .nav-links a {
+            color: var(--cream);
+            text-decoration: none;
+            margin-left: 32px;
+            font-size: 15px;
+            transition: var(--transition);
+        }
+        .nav-links a:hover {
+            color: var(--gold);
+        }
+        .article-wrap {
+            max-width: 840px;
+            margin: 60px auto;
+        }
+        .breadcrumb {
+            color: var(--gray);
+            font-size: 13px;
+            margin-bottom: 16px;
+        }
+        .breadcrumb a {
+            color: var(--gray);
+            text-decoration: none;
+        }
+        .breadcrumb a:hover {
+            color: var(--gold);
+        }
+        .post-meta {
+            color: var(--gold);
+            font-size: 14px;
+            margin-bottom: 20px;
+            display: flex;
+            gap: 16px;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+        .post-meta .date {
+            color: var(--gray);
+        }
+        .post-hero {
+            width: 100%;
+            border-radius: var(--radius);
+            overflow: hidden;
+            margin-bottom: 40px;
+            position: relative;
+            background: linear-gradient(135deg, #2A2435 0%, #1F1B28 50%, #252030 100%);
+            height: 340px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .post-hero-inner {
+            text-align: center;
+            z-index: 1;
+        }
+        .post-hero-inner .brand-tag {
+            font-size: 13px;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: var(--gold);
+            margin-bottom: 12px;
+            font-family: 'Inter', sans-serif;
+            font-weight: 600;
+        }
+        .post-hero-inner h1 {
+            font-size: 36px;
+            color: #fff;
+            line-height: 1.25;
+            max-width: 620px;
+            margin: 0 auto;
+        }
+        .post-hero::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(ellipse at center, transparent 30%, var(--black-deep) 100%);
+        }
+        .post-body h2 {
+            font-size: 28px;
+            margin: 44px 0 18px;
+            color: var(--gold);
+        }
+        .post-body h3 {
+            font-size: 22px;
+            margin: 32px 0 14px;
+            color: #fff;
+        }
+        .post-body p {
+            color: var(--cream);
+            margin-bottom: 18px;
+            font-size: 16px;
+        }
+        .post-body ul, .post-body ol {
+            margin: 0 0 22px 20px;
+            color: var(--cream);
+        }
+        .post-body li {
+            margin-bottom: 10px;
+        }
+        .post-body li strong, .post-body p strong {
+            color: var(--gold);
+        }
+        .post-body a:not(.btn-gold) {
+            color: var(--gold-light);
+        }
+        .callout {
+            background: rgba(212,175,55,0.08);
+            border-left: 3px solid var(--gold);
+            padding: 22px 26px;
+            margin: 32px 0;
+            border-radius: 0 var(--radius) var(--radius) 0;
+        }
+        .callout p {
+            margin-bottom: 0;
+            color: var(--cream);
+        }
+        .callout strong {
+            color: var(--gold);
+        }
+        .verdict {
+            background: var(--black-light);
+            border: 1px solid rgba(212,175,55,0.2);
+            border-radius: var(--radius);
+            padding: 32px;
+            margin: 40px 0;
+            text-align: center;
+        }
+        .verdict h3 {
+            color: var(--gold);
+            margin-bottom: 12px;
+        }
+        .verdict .score {
+            font-size: 48px;
+            font-weight: 600;
+            background: var(--gold-light);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin: 12px 0;
+        }
+        .verdict p {
+            font-size: 15px;
+        }
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+            margin: 28px 0;
+        }
+        .product-card {
+            background: var(--black-light);
+            border: 1px solid rgba(212,175,55,0.12);
+            border-radius: var(--radius);
+            padding: 22px;
+            transition: var(--transition);
+        }
+        .product-card:hover {
+            border-color: var(--gold);
+            transform: translateY(-4px);
+        }
+        .product-card h4 {
+            color: #fff;
+            font-size: 17px;
+            margin-bottom: 8px;
+        }
+        .product-card .price {
+            color: var(--gold);
+            font-size: 18px;
+            font-weight: 600;
+            margin-bottom: 6px;
+        }
+        .product-card .price .was {
+            color: var(--gray);
+            text-decoration: line-through;
+            font-size: 14px;
+            margin-right: 8px;
+            font-weight: 400;
+        }
+        .product-card .off {
+            display: inline-block;
+            font-size: 11px;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            color: var(--black-deep);
+            background: var(--gold);
+            border-radius: 3px;
+            padding: 2px 8px;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+        .product-card p {
+            color: var(--gray);
+            font-size: 14px;
+        }
+        .product-card a {
+            color: var(--gold);
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 600;
+            display: inline-block;
+            margin-top: 10px;
+        }
+        .product-card a:hover {
+            color: var(--gold-light);
+        }
+        .deal-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 15px;
+            margin: 26px 0;
+        }
+        .deal-table th {
+            text-align: left;
+            font-size: 11px;
+            letter-spacing: 1.4px;
+            text-transform: uppercase;
+            color: var(--gold);
+            border-bottom: 1px solid rgba(212,175,55,0.25);
+            padding: 10px 12px;
+            font-weight: 600;
+        }
+        .deal-table td {
+            padding: 12px;
+            border-bottom: 1px solid rgba(212,175,55,0.1);
+            color: var(--cream);
+        }
+        .deal-table td.num {
+            color: var(--gold);
+            font-weight: 600;
+            white-space: nowrap;
+        }
+        .deal-table td .strike {
+            color: var(--gray);
+            text-decoration: line-through;
+            margin-right: 6px;
+            font-weight: 400;
+        }
+        .section-divider {
+            width: 80px;
+            height: 2px;
+            background: var(--gold-light);
+            margin: 48px auto;
+            border-radius: 2px;
+        }
+        .cta-box {
+            background: linear-gradient(135deg, #241E2E, #1A1722);
+            border: 1px solid rgba(212,175,55,0.25);
+            border-radius: var(--radius);
+            padding: 34px;
+            text-align: center;
+            margin: 40px 0;
+        }
+        .cta-box h3 {
+            color: #fff;
+            margin-bottom: 10px;
+            font-size: 24px;
+        }
+        .cta-box p {
+            color: var(--gray);
+            font-size: 15px;
+            margin-bottom: 22px;
+        }
+        .btn-gold {
+            display: inline-block;
+            background: var(--gold);
+            color: var(--black-deep);
+            padding: 14px 34px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 14px;
+            letter-spacing: 0.6px;
+            transition: var(--transition);
+        }
+        .btn-gold:hover {
+            background: var(--gold-light);
+            transform: translateY(-2px);
+            box-shadow: var(--shadow);
+        }
+        footer {
+            border-top: 1px solid rgba(212,175,55,0.12);
+            padding: 48px 0;
+            text-align: center;
+            color: var(--gray);
+            font-size: 14px;
+        }
+        footer a {
+            color: var(--gold);
+            text-decoration: none;
+        }
+        @media(max-width: 768px) {
+            .product-grid { grid-template-columns: 1fr; }
+            .post-hero-inner h1 { font-size: 26px; }
+            .post-hero { height: 300px; padding: 0 22px; }
+            .deal-table { font-size: 13px; }
+            .deal-table th, .deal-table td { padding: 8px 6px; }
+            .verdict, .cta-box { padding: 24px 20px; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">LuxCurate</a>
+        <nav class="nav-links">
+            <a href="../index.html#featured">Reviews</a>
+            <a href="../index.html#categories">Categories</a>
+            <a href="../index.html#subscribe">Subscribe</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="breadcrumb"><a href="../index.html">Home</a> &mdash; <a href="../index.html#featured">Kidswear</a> &mdash; Monnalisa</div>
+
+    <div class="post-hero">
+        <div class="post-hero-inner">
+            <div class="brand-tag">Monnalisa</div>
+            <h1>Monnalisa: comporre l'outfit da cerimonia per bambina</h1>
+        </div>
+    </div>
+
+    <div class="post-meta">
+        <span class="rating">&#9733;&#9733;&#9733;&#9733;&#9734;</span>
+        <span class="cat">Kidswear</span>
+        <span class="date">September 23, 2026 &middot; 7 min read</span>
+    </div>
+
+    <div class="post-body">
+        <p>La tentazione, davanti alla pagina di Monnalisa, è comprare il completo: gonna, blusa e cerchietto nello stesso tartan, tutto coordinato, tutto pronto. È anche il modo più costoso di vestire una bambina per una cerimonia, perché un completo si vede una volta e poi resta nell'armadio. L'ordine giusto è un altro: prima le scarpe, poi il pezzo tartan che si combina con quello che c'è già, e solo alla fine l'accessorio che tiene insieme il resto. Costa meno e si porta più spesso.</p>
+        <h2>Partire dalle scarpe, non dal vestito</h2>
+        <p>Le <strong>Ankle Boots with Fur Bow</strong> sono il punto di partenza più sensato, per un motivo pratico: sono l'unico pezzo dell'elenco che una bambina può indossare anche con i jeans, quindi non si esauriscono in una sera. Con un paio di stivaletti scuri si può scendere sul tartan rosso senza che l'insieme diventi una divisa scolastica. Le <strong>Slippers with Soft Pom Pom</strong> stanno invece su un altro piano: sono la scelta per una festa in casa o per il mattino di Natale, non per una cerimonia, e comprarle al posto degli stivaletti è l'errore più comune.</p>
+        <h2>Il tartan: quale pezzo scegliere per primo</h2>
+        <p>Nella famiglia tartan ci sono cinque pezzi: il <strong>Tartan Dress with Ruffles</strong>, la <strong>Monnalisa Tartan Skirt</strong>, i <strong>Tartan Frou Frou Shorts</strong>, la <strong>Monnalisa Tartan Bow Blouse</strong> e il <strong>Monnalisa Tartan Bow Headband</strong>. Il criterio per scegliere non è l'età ma il numero di occasioni: il vestito è il pezzo con il prezzo più alto e il minor numero di uscite possibili, la gonna e la blusa insieme coprono una cerimonia e una cena, i shorts sono l'unico pezzo che si porta anche in primavera. Se l'obiettivo è un solo acquisto, la gonna è la scelta più elastica; se l'obiettivo è una sola sera, il vestito è più diretto.</p>
+        <p>Un dettaglio che sfugge: il tartan è già un motivo forte, quindi il resto dell'outfit deve stare zitto. Calze bianche, dolcevita panna, cardigan navy: tutto funziona. Un secondo motivo, anche piccolo, trasforma la mise in un costume. La sezione <em>Get the look</em> propone abbinamenti completi: utile per le proporzioni, non come lista della spesa.</p>
+        <h2>L'accessorio che salva un outfit che hai già</h2>
+        <p>Il <strong>Monnalisa Tartan Bow Headband</strong> costa meno di ogni altro pezzo della famiglia tartan e ha la funzione più interessante: rende festivo un vestito semplice che la bambina ha già. È il classico acquisto da fare per primo quando il budget è basso, perché sposta l'attenzione sulla testa e lascia libero il resto. Nella stessa logica sta la <strong>Hello Kitty rhinestone T-shirt</strong>: non è un capo da cerimonia, ma è il regalo che una bambina sceglierebbe da sola, e serve a rendere il pacco meno formale.</p>
+        <h2>Quanto spendere: tre livelli, non una cifra</h2>
+        <p>I prezzi della selezione si distribuiscono su tre livelli molto netti. Il livello basso comprende slipper, T-shirt e cerchietto, tutti sotto la metà del pezzo più caro. Il livello medio comprende stivaletti, pigiama di raso, felpa con capretta e fiocchi, gonna e shorts: sono i pezzi che si indossano più di una volta. Il livello alto è quello del vestito con volant, che da solo costa più della gonna. Sapere in quale livello si sta comprando aiuta più del confronto tra sconti, perché il «fino al 55%» della pagina non dice quale prezzo avrà il singolo pezzo.</p>
+        <table class="deal-table">
+            <thead><tr><th>Pezzo</th><th>Ruolo nell'outfit</th><th>Quando comprarlo</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Ankle Boots with Fur Bow</td><td>La scarpa che regge tutto il resto</td><td>Per primo, se l'outfit deve durare oltre una sera</td></tr>
+            <tr>
+            <td>Monnalisa Tartan Skirt</td><td>Il pezzo tartan più versatile</td><td>Quando serve un solo acquisto a tema</td></tr>
+            <tr>
+            <td>Tartan Dress with Ruffles</td><td>La soluzione completa per una sera</td><td>Solo se la cerimonia è già fissata</td></tr>
+            <tr>
+            <td>Monnalisa Tartan Bow Blouse</td><td>Il pezzo che alleggerisce la gonna</td><td>In coppia con la gonna, non da sola</td></tr>
+            <tr>
+            <td>Tartan Frou Frou Shorts</td><td>La variante per la bella stagione</td><td>Se la festa è di giorno o in primavera</td></tr>
+            <tr>
+            <td>Monnalisa Tartan Bow Headband</td><td>L'accessorio che salva un vestito esistente</td><td>Per primo, se il budget è ridotto</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=a159HWUFPBm_aIa78pVxJhJTK9J78VUyXmmPm44tTbNF6t7VDJGad7hYPcaK3zPENnbFkdD_abDpc3wSHn69P_aSonx6vWZUiQSQMV3fw_c_c&new=https%3A%2F%2Fwww.monnalisa.com%2Fit-it%2F" target="_blank" rel="sponsored nofollow noopener">Shop Monnalisa</a>.</p>
+        <h2>Taglie: cosa controllare nella scheda</h2>
+        <p>Monnalisa è un marchio italiano e le taglie seguono l'età e l'altezza, ma la misura che conta è quella scritta nella scheda del singolo prodotto: tra un vestito e una felpa dello stesso numero la vestibilità cambia. Due controlli prima di pagare: la composizione, che spiega quanto il capo cede, e la lunghezza dichiarata, che sui vestiti con volant è la differenza tra un vestito da cerimonia e uno che sembra corto. Se la bambina è a cavallo tra due numeri e il capo è di tessuto rigido, conviene il numero più grande.</p>
+        <h2>Quando il pezzo è esaurito</h2>
+        <p>Sulla pagina diversi articoli riportano <em>Sold out</em>: non ha senso aspettare un ulteriore sconto su un pezzo non più disponibile nella taglia giusta. Se il pezzo che serve è esaurito, la sostituzione più semplice è nella stessa famiglia tartan: al posto del vestito, gonna e blusa; al posto degli stivaletti, le slipper se la festa è in casa. Le sezioni <em>Don't Miss out</em> e <em>Magazine</em> della pagina servono più a scoprire alternative che a trovare lo stesso articolo altrove.</p>
+        <h2>Cosa non comprare</h2>
+        <p>Tre acquisti da evitare. Il primo è il completo tartan intero, che si vede in una foto e poi non si ripete. Il secondo è il pigiama di raso comprato come regalo di Natale per una bambina che a Natale riceve già abiti da cerimonia: diventa il terzo cambio della sera. Il terzo è qualunque pezzo comprato perché il prezzo è scontato, senza una taglia verificata: sulle taglie dei bambini il reso è la parte più fastidiosa dell'acquisto, conviene evitarla in partenza.</p>
+        <ul>
+            <li>Scegli prima la scarpa, poi il pezzo tartan, poi l'accessorio.</li>
+            <li>Un solo motivo forte per outfit: se c'è il tartan, il resto resta tinta unita.</li>
+            <li>Verifica la taglia nella scheda del singolo prodotto, non nella tabella generale.</li>
+            <li>Se un pezzo è esaurito, sostituisci dentro la stessa famiglia tartan invece di cambiare stile.</li>
+            <li>Il cerchietto è il primo acquisto quando il budget è basso: costa meno e si usa di più.</li>
+        </ul>
+        <blockquote><p>Un outfit da cerimonia riuscito non è quello con più pezzi coordinati, ma quello in cui la bambina può correre, sedersi e sporcarsi senza che nessuno le dica di stare ferma.</p></blockquote>
+        <div class="cta-box">
+            <p><a class="btn-gold" href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=a159HWUFPBm_aIa78pVxJhJTK9J78VUyXmmPm44tTbNF6t7VDJGad7hYPcaK3zPENnbFkdD_abDpc3wSHn69P_aSonx6vWZUiQSQMV3fw_c_c&new=https%3A%2F%2Fwww.monnalisa.com%2Fit-it%2F" target="_blank" rel="sponsored nofollow noopener">Vai a Monnalisa</a></p>
+        </div>
+        <p>Riassumendo: stivaletti o cerchietto come primo acquisto, un solo pezzo tartan scelto in base alle occasioni reali, e il vestito con volant solo quando la data è già sul calendario. Le taglie vanno lette sulla scheda, i pezzi esauriti vanno sostituiti dentro la stessa famiglia, e i prezzi si confermano nel carrello.</p>
+        <p style="font-size:13px;color:#888;">Monnalisa 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=a159HWUFPBm_aIa78pVxJhJTK9J78VUyXmmPm44tTbNF6t7VDJGad7hYPcaK3zPENnbFkdD_abDpc3wSHn69P_aSonx6vWZUiQSQMV3fw_c_c&new=https%3A%2F%2Fwww.monnalisa.com%2Fit-it%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer>
+    <div class="container">
+        <p><a href="../index.html">LuxCurate Reviews</a> &mdash; Independent reviews of premium lifestyle goods. &copy; 2026</p>
+    </div>
+</footer>
+
+</body>
+</html>

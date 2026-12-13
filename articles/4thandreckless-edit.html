@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop 4th & Reckless by the Date, Not by the New-In Page | LuxCurate Reviews</title>
+    <meta name="description" content="A practical way to buy 4th & Reckless: match the dress to the invitation, judge satin and sequins honestly, and use the listed prices before you commit.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        :root {
+            --black-deep: #110F17; --black-light: #1A1722; --gold: #D4AF37; --gold-light: #E8CB88;
+            --cream: #F8F5F0; --gray: #77727A; --shadow: 0 8px 24px rgba(0,0,0,0.25);
+            --transition: all 0.35s ease; --radius: 10px;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background: var(--black-deep);
+            color: var(--cream);
+            line-height: 1.8;
+            background-image: radial-gradient(rgba(212,175,55,0.04) 1px, transparent 1px);
+            background-size: 30px 30px;
+        }
+        h1, h2, h3, h4 {
+            font-family: 'Playfair Display', serif;
+            font-weight: 500;
+        }
+        .container {
+            max-width: 1260px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 999;
+            background: rgba(17,15,23,0.92);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(212,175,55,0.12);
+        }
+        .nav-wrap {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 76px;
+        }
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 24px;
+            color: var(--gold);
+            text-decoration: none;
+        }
+        .nav-links a {
+            color: var(--cream);
+            text-decoration: none;
+            margin-left: 32px;
+            font-size: 15px;
+            transition: var(--transition);
+        }
+        .nav-links a:hover {
+            color: var(--gold);
+        }
+        .article-wrap {
+            max-width: 840px;
+            margin: 60px auto;
+        }
+        .breadcrumb {
+            color: var(--gray);
+            font-size: 13px;
+            margin-bottom: 16px;
+        }
+        .breadcrumb a {
+            color: var(--gray);
+            text-decoration: none;
+        }
+        .breadcrumb a:hover {
+            color: var(--gold);
+        }
+        .post-meta {
+            color: var(--gold);
+            font-size: 14px;
+            margin-bottom: 20px;
+            display: flex;
+            gap: 16px;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+        .post-meta .date {
+            color: var(--gray);
+        }
+        .post-hero {
+            width: 100%;
+            border-radius: var(--radius);
+            overflow: hidden;
+            margin-bottom: 40px;
+            position: relative;
+            background: linear-gradient(135deg, #2A2435 0%, #1F1B28 50%, #252030 100%);
+            height: 340px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .post-hero-inner {
+            text-align: center;
+            z-index: 1;
+        }
+        .post-hero-inner .brand-tag {
+            font-size: 13px;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: var(--gold);
+            margin-bottom: 12px;
+            font-family: 'Inter', sans-serif;
+            font-weight: 600;
+        }
+        .post-hero-inner h1 {
+            font-size: 36px;
+            color: #fff;
+            line-height: 1.25;
+            max-width: 620px;
+            margin: 0 auto;
+        }
+        .post-hero::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(ellipse at center, transparent 30%, var(--black-deep) 100%);
+        }
+        .post-body h2 {
+            font-size: 28px;
+            margin: 44px 0 18px;
+            color: var(--gold);
+        }
+        .post-body h3 {
+            font-size: 22px;
+            margin: 32px 0 14px;
+            color: #fff;
+        }
+        .post-body p {
+            color: var(--cream);
+            margin-bottom: 18px;
+            font-size: 16px;
+        }
+        .post-body ul, .post-body ol {
+            margin: 0 0 22px 20px;
+            color: var(--cream);
+        }
+        .post-body li {
+            margin-bottom: 10px;
+        }
+        .post-body li strong, .post-body p strong {
+            color: var(--gold);
+        }
+        .post-body a:not(.btn-gold) {
+            color: var(--gold-light);
+        }
+        .callout {
+            background: rgba(212,175,55,0.08);
+            border-left: 3px solid var(--gold);
+            padding: 22px 26px;
+            margin: 32px 0;
+            border-radius: 0 var(--radius) var(--radius) 0;
+        }
+        .callout p {
+            margin-bottom: 0;
+            color: var(--cream);
+        }
+        .callout strong {
+            color: var(--gold);
+        }
+        .verdict {
+            background: var(--black-light);
+            border: 1px solid rgba(212,175,55,0.2);
+            border-radius: var(--radius);
+            padding: 32px;
+            margin: 40px 0;
+            text-align: center;
+        }
+        .verdict h3 {
+            color: var(--gold);
+            margin-bottom: 12px;
+        }
+        .verdict .score {
+            font-size: 48px;
+            font-weight: 600;
+            background: var(--gold-light);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin: 12px 0;
+        }
+        .verdict p {
+            font-size: 15px;
+        }
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+            margin: 28px 0;
+        }
+        .product-card {
+            background: var(--black-light);
+            border: 1px solid rgba(212,175,55,0.12);
+            border-radius: var(--radius);
+            padding: 22px;
+            transition: var(--transition);
+        }
+        .product-card:hover {
+            border-color: var(--gold);
+            transform: translateY(-4px);
+        }
+        .product-card h4 {
+            color: #fff;
+            font-size: 17px;
+            margin-bottom: 8px;
+        }
+        .product-card .price {
+            color: var(--gold);
+            font-size: 18px;
+            font-weight: 600;
+            margin-bottom: 6px;
+        }
+        .product-card .price .was {
+            color: var(--gray);
+            text-decoration: line-through;
+            font-size: 14px;
+            margin-right: 8px;
+            font-weight: 400;
+        }
+        .product-card .off {
+            display: inline-block;
+            font-size: 11px;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            color: var(--black-deep);
+            background: var(--gold);
+            border-radius: 3px;
+            padding: 2px 8px;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+        .product-card p {
+            color: var(--gray);
+            font-size: 14px;
+        }
+        .product-card a {
+            color: var(--gold);
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 600;
+            display: inline-block;
+            margin-top: 10px;
+        }
+        .product-card a:hover {
+            color: var(--gold-light);
+        }
+        .deal-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 15px;
+            margin: 26px 0;
+        }
+        .deal-table th {
+            text-align: left;
+            font-size: 11px;
+            letter-spacing: 1.4px;
+            text-transform: uppercase;
+            color: var(--gold);
+            border-bottom: 1px solid rgba(212,175,55,0.25);
+            padding: 10px 12px;
+            font-weight: 600;
+        }
+        .deal-table td {
+            padding: 12px;
+            border-bottom: 1px solid rgba(212,175,55,0.1);
+            color: var(--cream);
+        }
+        .deal-table td.num {
+            color: var(--gold);
+            font-weight: 600;
+            white-space: nowrap;
+        }
+        .deal-table td .strike {
+            color: var(--gray);
+            text-decoration: line-through;
+            margin-right: 6px;
+            font-weight: 400;
+        }
+        .section-divider {
+            width: 80px;
+            height: 2px;
+            background: var(--gold-light);
+            margin: 48px auto;
+            border-radius: 2px;
+        }
+        .cta-box {
+            background: linear-gradient(135deg, #241E2E, #1A1722);
+            border: 1px solid rgba(212,175,55,0.25);
+            border-radius: var(--radius);
+            padding: 34px;
+            text-align: center;
+            margin: 40px 0;
+        }
+        .cta-box h3 {
+            color: #fff;
+            margin-bottom: 10px;
+            font-size: 24px;
+        }
+        .cta-box p {
+            color: var(--gray);
+            font-size: 15px;
+            margin-bottom: 22px;
+        }
+        .btn-gold {
+            display: inline-block;
+            background: var(--gold);
+            color: var(--black-deep);
+            padding: 14px 34px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 14px;
+            letter-spacing: 0.6px;
+            transition: var(--transition);
+        }
+        .btn-gold:hover {
+            background: var(--gold-light);
+            transform: translateY(-2px);
+            box-shadow: var(--shadow);
+        }
+        footer {
+            border-top: 1px solid rgba(212,175,55,0.12);
+            padding: 48px 0;
+            text-align: center;
+            color: var(--gray);
+            font-size: 14px;
+        }
+        footer a {
+            color: var(--gold);
+            text-decoration: none;
+        }
+        @media(max-width: 768px) {
+            .product-grid { grid-template-columns: 1fr; }
+            .post-hero-inner h1 { font-size: 26px; }
+            .post-hero { height: 300px; padding: 0 22px; }
+            .deal-table { font-size: 13px; }
+            .deal-table th, .deal-table td { padding: 8px 6px; }
+            .verdict, .cta-box { padding: 24px 20px; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">LuxCurate</a>
+        <nav class="nav-links">
+            <a href="../index.html#featured">Reviews</a>
+            <a href="../index.html#categories">Categories</a>
+            <a href="../index.html#subscribe">Subscribe</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="breadcrumb"><a href="../index.html">Home</a> &mdash; <a href="../index.html#featured">Fashion</a> &mdash; 4thandreckless</div>
+
+    <div class="post-hero">
+        <div class="post-hero-inner">
+            <div class="brand-tag">4thandreckless</div>
+            <h1>Shop 4th & Reckless by the Date, Not by the New-In Page</h1>
+        </div>
+    </div>
+
+    <div class="post-meta">
+        <span class="rating">&#9733;&#9733;&#9733;&#9733;&#9734;</span>
+        <span class="cat">Fashion</span>
+        <span class="date">September 17, 2026 &middot; 7 min read</span>
+    </div>
+
+    <div class="post-body">
+        <p>A wedding in September, an office party in December, a birthday dinner where somebody photographs the table: three nights, three outfits, and one wardrobe that has to absorb all of them without consuming a month's rent. 4th & Reckless arranges its range around that overlap — sequins where the invitation asks for them, satin where it does not, and a dress section sorted by occasion rather than by whatever the feed is pushing this week. The sensible way in is to start from the diary and work backwards, because the piece you regret is almost always the one bought for a night that never quite happened in the way you imagined.</p>
+        <h2>Read the Invitation Before the Size Chart</h2>
+        <p>Occasion is the only useful filter here. The site splits its dresses into going-out, occasion, wedding-guest, holiday and knitted groups, which is a far better starting point than colour, because the same black dress behaves completely differently at a registry office and at a 1am bar. Ask three questions of each event: what time does it start, will there be photographs with flash, and how long will you be standing up? A structured mini dress survives a work party where you are on your feet for four hours; a thin satin slip is happier at a dinner where you sit down within twenty minutes of arriving. Length is the second filter: a maxi resolves warm-weather weddings and garden venues, a mini resolves rooms where a long hem will be stepped on all night.</p>
+        <h2>Three Pieces Cover Most of the Calendar</h2>
+        <p>After a few seasons of buying one dress per invite, most people end up with a rail of near-identical black minis and nothing to wear to the event that actually matters. A smaller, harder-working set is easier: one sequinned mini such as the Louise Sequin Mini Dress for the nights that genuinely ask for shine; one satin separate, either the Mamie Sequin Maxi Skirt or the Peyton Satin Maxi Skirt, to be worn with a knit in winter and a cami top such as the Jane Sheer Chiffon Cami Top in summer; and one tailored shape, the Jasmine Structured Mini Dress or the Amelia Cape Mini Dress, for anything with a guest list and a seating plan. The Lucinda Satin Jacket is the piece that makes the satin skirt work in December: same outfit, different season.</p>
+        <table class="deal-table">
+            <thead><tr><th>The night</th><th>Build it around</th><th>Why it works</th><th>Check first</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Office party, early evening</td><td>Jasmine Structured Mini Dress</td><td>Smart without a blazer</td><td>Shoulder room over a knit</td></tr>
+            <tr>
+            <td>Wedding, evening reception</td><td>Louise Sequin Mini Dress</td><td>Occasion wear under low light</td><td>How it photographs with flash</td></tr>
+            <tr>
+            <td>Cold-weather dinner</td><td>Peyton Satin Maxi Skirt, Lucinda Satin Jacket</td><td>One layer makes satin work in December</td><td>That the jacket closes over a base layer</td></tr>
+            <tr>
+            <td>Summer garden wedding</td><td>Mia Halterneck Maxi Dress</td><td>Length handles sun and grass</td><td>Halter tension; bra or not</td></tr>
+            <tr>
+            <td>City break, one dinner</td><td>Adaylnn Satin Bomber, Lucinda Satin Shorts</td><td>Splits into two outfits</td><td>That the shorts rise sits under the hem</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=b288cVxvGy7h23RCOdPluMjR6aC3bAAUbW5oDpT5tK3OCRC7Bp3Yokplf8wwr9BTc5nWxuzMxyppHX0QfVzpFUA6OmpNxxbhrfp57Q_c_c&new=http%3A%2F%2F4thandreckless.com" target="_blank" rel="sponsored nofollow noopener">Shop 4thandreckless</a>.</p>
+        <h2>Satin Is a Fabric You Have to Manage</h2>
+        <p>Satin is the reason a £60 skirt can look like a £200 one in a photograph and like a crumpled receipt by dessert. It creases where you sit, it holds a mark where a hand has been, and it shows every fold of whatever is underneath. None of that is a defect, but it does change how you wear it: steam it rather than ironing a hard crease into the fold, sit down on the chair rather than sliding into it, and put a smooth base layer under a bias-cut skirt so seams and edges do not print through. A satin bomber such as the Adaylnn Satin Bomber Jacket is the exception that proves the rule — worn open over a plain base, its creases read as texture rather than damage. In practice the satin pieces are the ones to buy only after you have thought about the hour of the evening you will spend seated.</p>
+        <h2>Sequins: What the Photographs Hide</h2>
+        <p>Sequins look weightless on a screen and feel like armour in a changing room, which is why they deserve more scrutiny than anything else in the range. Turn the piece inside out and look at how the sequins are anchored: a lined body with a smooth inner face sits comfortably against skin, while a raw grid of threads will scratch under the arm within an hour. Then move — sit, cross your arms, lift both hands above your head — and watch the hem, because a sequinned mini that rides up when you raise an arm will need pulling down all night. Weight matters too. Heavier embellishment such as the Ayesha Embellished Maxi Skirt hangs better and photographs beautifully, but it is not the piece to pack for a flight in hand luggage.</p>
+        <ul>
+            <li>Sit down in the dress before the tags come off; the mirror never shows the waistband.</li>
+            <li>Lift both arms and check whether the neckline stays where it started.</li>
+            <li>Turn the piece inside out and look at the lining where sequins or beading meet skin.</li>
+            <li>Photograph it with flash on in a dim room, which is closer to how the night will be recorded.</li>
+            <li>Add the delivery note to the calendar: standard delivery is free over £50, so a single £18 scarf will not qualify on its own.</li>
+        </ul>
+        <blockquote><p>Buy for the invitation you actually have, not for the one you are hoping will arrive.</p></blockquote>
+        <h2>Discounts, Delivery and the Price of Saying Yes</h2>
+        <p>The listed prices on the site currently run from £18 for the Jeani Triangle Scarf up to £130 for the most expensive piece, which puts most of the occasion range in the same bracket as a high-street alternative but with a narrower, more party-focused edit. Two discounts are published openly: ten per cent off the first order for signing up to the mailing list, and fifteen per cent for students, which is worth ten minutes of verification if you are buying more than one dress. Delivery and returns are set out on a dedicated UK page, and free standard delivery applies above £50 — a detail that quietly argues for ordering the second piece you were hesitating over rather than paying postage twice. What the site cannot tell you is whether a halterneck suits your shoulders, so order with enough time to try and return.</p>
+        <div class="cta-box">
+            <p><a class="btn-gold" href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=b288cVxvGy7h23RCOdPluMjR6aC3bAAUbW5oDpT5tK3OCRC7Bp3Yokplf8wwr9BTc5nWxuzMxyppHX0QfVzpFUA6OmpNxxbhrfp57Q_c_c&new=http%3A%2F%2F4thandreckless.com" target="_blank" rel="sponsored nofollow noopener">Shop 4th & Reckless</a></p>
+        </div>
+        <p>Sizes, colourways and the exact listing for each piece sit on the product page, and stock moves quickly around party season; confirm the current price and delivery date before you order, then treat the first wear as the real fitting.</p>
+        <p style="font-size:13px;color:#888;">4thandreckless 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=b288cVxvGy7h23RCOdPluMjR6aC3bAAUbW5oDpT5tK3OCRC7Bp3Yokplf8wwr9BTc5nWxuzMxyppHX0QfVzpFUA6OmpNxxbhrfp57Q_c_c&new=http%3A%2F%2F4thandreckless.com" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer>
+    <div class="container">
+        <p><a href="../index.html">LuxCurate Reviews</a> &mdash; Independent reviews of premium lifestyle goods. &copy; 2026</p>
+    </div>
+</footer>
+
+</body>
+</html>
